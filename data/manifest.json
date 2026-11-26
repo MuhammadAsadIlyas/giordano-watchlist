@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-11-26T19:51:21.993794+00:00",
+  "latest_date": "2026-11-26",
+  "latest_month": "2026-11",
+  "daily": [
+    {
+      "date": "2026-11-26",
+      "month": "2026-11",
+      "week_label": "Week of Nov 23 – Nov 29, 2026",
+      "file": "data/daily/2026-11-26.json",
+      "brands_count": 13,
+      "citations_count": 213,
+      "avg_promo": 4.08,
+      "avg_social": 4.23,
+      "avg_sentiment": 3.15,
+      "headline": "Black Friday splits into disciplined 30–40% luxury tiers vs. 50–70% youth/value markdowns while Asia-Pacific leads global growth (+24% to +28% YoY)."
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "status": "preliminary",
+      "file": "data/monthly/2026-11.json",
+      "days_covered": 1,
+      "executive_headline": "Peak Q4 promotional divergence: luxury-adjacent leaders protected 30–40% pricing floors and expanded Asia flagships while mass/heritage peers leaned into 50–70% Black Friday depth amid rising shopper scrutiny over synthetic fabric downgrades."
+    }
+  ]
+}

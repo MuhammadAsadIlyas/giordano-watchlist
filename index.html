@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Giordano Competitive Intelligence Watchlist</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --accent-soft: #e0f2fe;
+      --link: #0369a1;
+      --c-promo: #2563eb;
+      --c-social: #059669;
+      --c-sent: #d97706;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --ok: #059669;
+      --ok-soft: #ecfdf5;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #273449;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: #0c4a6e;
+      --link: #38bdf8;
+      --c-promo: #60a5fa;
+      --c-social: #34d399;
+      --c-sent: #fbbf24;
+      --danger: #f87171;
+      --danger-soft: #450a0a;
+      --ok: #34d399;
+      --ok-soft: #064e3b;
+      --warn: #fbbf24;
+      --warn-soft: #451a03;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      font-size: 14px;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none !important; }
+
+    /* Access Gate */
+    .gate-overlay {
+      position: fixed; inset: 0; z-index: 999; display: flex; align-items: center; justify-content: center;
+      padding: 20px; background: var(--bg);
+    }
+    .gate-card {
+      width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 28px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+    }
+    .gate-card h2 { margin: 6px 0 6px; font-size: 20px; }
+    .gate-card p { margin: 0 0 16px; font-size: 13px; color: var(--muted); }
+    .gate-input {
+      width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 14px; margin-bottom: 10px;
+    }
+    .gate-error { color: var(--danger); font-size: 12.5px; min-height: 18px; margin-bottom: 8px; }
+
+    .container { max-width: 1320px; margin: 0 auto; padding: 20px 20px 56px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 18px;
+    }
+    .brand-kicker {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent);
+    }
+    h1 { margin: 4px 0 4px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; font-size: 13px; color: var(--muted); }
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--surface); font-size: 12px; color: var(--muted);
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 7px 12px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 12.5px; font-weight: 600; cursor: pointer; transition: background 0.15s;
+    }
+    .btn:hover { background: var(--surface-alt); }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    [data-theme="dark"] .btn-primary { color: #0b1120; }
+    .btn-primary:hover { opacity: 0.92; background: var(--accent); }
+    .btn-sm { padding: 4px 9px; font-size: 11.5px; }
+
+    /* Navigation Tabs */
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+      border-bottom: 1px solid var(--border); padding-bottom: 12px;
+    }
+    .tab-btn {
+      padding: 8px 16px; border-radius: 8px; border: 1px solid transparent; background: transparent;
+      color: var(--muted); font-size: 13.5px; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn:hover { background: var(--surface-alt); color: var(--text); }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    [data-theme="dark"] .tab-btn.active { color: #0b1120; }
+
+    .archive-banner {
+      display: none; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      padding: 10px 14px; border-radius: 10px; background: var(--warn-soft); border: 1px solid var(--warn);
+      color: var(--warn); font-size: 13px; font-weight: 600; margin-bottom: 16px;
+    }
+    .archive-banner.show { display: flex; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; box-shadow: var(--shadow);
+    }
+    .kpi-label { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .kpi-val { font-size: 24px; font-weight: 700; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi-sub { font-size: 12px; color: var(--muted); }
+
+    .charts-row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; margin-bottom: 18px; }
+    @media (max-width: 1020px) { .charts-row { grid-template-columns: 1fr; } }
+
+    .pie-layout { display: grid; grid-template-columns: 230px 1fr; gap: 16px; align-items: center; }
+    @media (max-width: 640px) { .pie-layout { grid-template-columns: 1fr; justify-items: center; } }
+    .pie-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; width: 100%; font-size: 11.5px; }
+    .pie-leg-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      padding: 4px 6px; border-radius: 6px; cursor: pointer; border: 1px solid transparent;
+    }
+    .pie-leg-item:hover { background: var(--surface-alt); }
+    .pie-leg-item.active { background: var(--accent-soft); border-color: var(--accent); font-weight: 700; }
+    .pie-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .pie-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .pie-note { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 11.5px; color: var(--muted); }
+
+    .section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+    .section-title { margin: 0; font-size: 15px; font-weight: 700; }
+    .section-sub { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .legend { display: flex; gap: 12px; font-size: 12px; color: var(--muted); }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+
+    .takeaways-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+    .takeaway-item {
+      padding: 11px 12px; border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .takeaway-item strong { display: block; margin-bottom: 4px; color: var(--text); }
+    .takeaway-item span { color: var(--muted); }
+
+    /* Filters + Matrix + Inspector */
+    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .control-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="text"], select {
+      padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 12.5px;
+    }
+    input[type="text"] { min-width: 240px; }
+
+    .matrix-grid { display: grid; grid-template-columns: 1.18fr 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 1060px) { .matrix-grid { grid-template-columns: 1fr; } }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th {
+      text-align: left; padding: 8px 7px; border-bottom: 1px solid var(--border);
+      color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em;
+    }
+    td { padding: 9px 7px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr { cursor: pointer; transition: background 0.12s; }
+    tbody tr:hover { background: var(--surface-alt); }
+    tbody tr.selected { background: var(--accent-soft); }
+    .num { text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+    .inspector { border: 1px solid var(--border); border-radius: 10px; padding: 14px; background: var(--bg); }
+    .insp-head { display: flex; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--border); margin-bottom: 10px; }
+    .insp-title { margin: 0; font-size: 17px; font-weight: 700; }
+    .insp-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .score-badges { display: flex; gap: 6px; flex-wrap: wrap; align-items: flex-start; }
+    .badge {
+      padding: 3px 7px; border-radius: 6px; font-size: 11.5px; font-weight: 700;
+      border: 1px solid var(--border); background: var(--surface); font-variant-numeric: tabular-nums;
+    }
+
+    /* Strategic Marketing Lens Box */
+    .lens-box {
+      padding: 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--accent);
+      margin-bottom: 12px; font-size: 12.5px; display: flex; flex-direction: column; gap: 7px;
+    }
+    .lens-header { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+    .lens-row strong { color: var(--text); }
+    .lens-row span { color: var(--muted); }
+    .lens-play {
+      padding: 8px 10px; border-radius: 6px; background: var(--ok-soft); color: var(--text);
+      border-left: 3px solid var(--ok);
+    }
+
+    .pillars-scroll { max-height: 460px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding-right: 4px; }
+    .pillar-box {
+      padding: 10px 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); font-size: 12.5px;
+    }
+    .pillar-box h4 { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; color: var(--accent); }
+    .pillar-box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 6px; }
+    .item-meta { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+    /* Archives View */
+    .week-group { margin-bottom: 20px; }
+    .week-title { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 10px; }
+    .archive-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
+    .archive-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+      display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow);
+    }
+    .archive-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .archive-date { font-weight: 700; font-size: 14px; }
+    .archive-headline { font-size: 12.5px; color: var(--muted); margin: 0; flex: 1; }
+    .archive-scores { display: flex; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
+
+    /* Month-End View */
+    .exec-hero {
+      padding: 18px 20px; border-radius: 12px; background: var(--surface);
+      border: 1px solid var(--border); border-left: 4px solid var(--accent); margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .status-chip {
+      display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .status-final { background: var(--ok-soft); color: var(--ok); }
+    .status-preliminary { background: var(--warn-soft); color: var(--warn); }
+    .themes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .theme-cat { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--accent); letter-spacing: 0.05em; }
+    .theme-title { font-size: 14.5px; font-weight: 700; margin: 4px 0 6px; }
+    .theme-body { font-size: 12.5px; color: var(--muted); margin: 0; }
+    .movers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .mover-item { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 12.5px; }
+    .mover-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .priority-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; }
+
+    footer {
+      margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border);
+      font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Password Gate -->
+  <div id="accessGate" class="gate-overlay">
+    <form id="gateForm" class="gate-card">
+      <div class="brand-kicker">Giordano Internal Intelligence</div>
+      <h2>Team Watchlist Access</h2>
+      <p>Enter the team password to open the Giordano Competitive Intelligence Watchlist, Canada Market Share Radar, and Archives.</p>
+      <input id="gatePassword" class="gate-input" type="password" placeholder="Enter password" autocomplete="current-password" required />
+      <div id="gateError" class="gate-error"></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:10px;">Unlock Dashboard</button>
+    </form>
+  </div>
+
+  <!-- Main App -->
+  <div id="appShell" class="container hidden">
+    <header>
+      <div>
+        <div class="brand-kicker">Giordano Competitive Intelligence</div>
+        <h1>Watchlist Command Center</h1>
+        <p class="subtitle" id="headerSubtitle">Loading latest verified briefing…</p>
+      </div>
+      <div class="header-actions">
+        <span class="pill" id="liveBadge">13 Competitors · 6 Pillars</span>
+        <button class="btn" id="copyLinkBtn">Copy Share Link</button>
+        <button class="btn" id="themeToggle">Dark Mode</button>
+        <button class="btn" id="lockBtn">Lock</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="daily">Live Daily Radar</button>
+      <button class="tab-btn" data-tab="archives">Daily Archives (<span id="archiveCount">0</span>)</button>
+      <button class="tab-btn" data-tab="monthly">Month-End Highlights (Executive)</button>
+    </nav>
+
+    <!-- TAB 1: LIVE DAILY RADAR -->
+    <section id="tab-daily">
+      <div class="archive-banner" id="archiveBanner">
+        <span id="archiveBannerText">Viewing archived snapshot</span>
+        <button class="btn" id="backToLatestBtn">Return to Latest Day</button>
+      </div>
+
+      <div class="kpi-grid" id="dailyKpis"></div>
+
+      <!-- Visual Analytics Row: Canada Market Share Pie + Competitive Intensity Bar -->
+      <div class="charts-row">
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Canada Apparel Market Share (13 Watchlist Brands)</h2>
+              <p class="section-sub" id="pieSub">Click any brand slice or legend row to inspect its trend &amp; marketing playbook</p>
+            </div>
+            <div class="control-group">
+              <button class="btn btn-sm btn-primary" id="pieModeWatchlist">Watchlist (100%)</button>
+              <button class="btn btn-sm" id="pieModeCanada">Total Canada ($39.9B)</button>
+            </div>
+          </div>
+          <div class="pie-layout">
+            <canvas id="pieCanvas" style="width:225px;height:225px;display:block;cursor:pointer;"></canvas>
+            <div id="pieLegend" class="pie-legend"></div>
+          </div>
+          <div id="pieMethodNote" class="pie-note"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Competitive Intensity Matrix (1–5 Scale)</h2>
+              <p class="section-sub">Promotional depth vs. social velocity vs. community sentiment</p>
+            </div>
+            <div class="legend">
+              <span><i class="swatch" style="background:var(--c-promo)"></i>Promo</span>
+              <span><i class="swatch" style="background:var(--c-social)"></i>Social</span>
+              <span><i class="swatch" style="background:var(--c-sent)"></i>Sentiment</span>
+            </div>
+          </div>
+          <canvas id="dailyCanvas" style="width:100%;height:265px;display:block;"></canvas>
+        </div>
+      </div>
+
+      <!-- Executive Strategic Takeaways Strip -->
+      <div class="card" style="margin-bottom:18px;">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Instant Marketing Strategy &amp; Competitive Takeaways for Giordano</h2>
+            <p class="section-sub" id="takeawayDateLabel">Translating trend shifts and audience migration into immediate campaign actions</p>
+          </div>
+        </div>
+        <div class="takeaways-grid" id="takeawayList"></div>
+      </div>
+
+      <!-- Interactive 13-Brand Table & Marketing Outlook Inspector -->
+      <div class="card">
+        <div class="controls">
+          <div class="control-group">
+            <input type="text" id="searchInput" placeholder="Filter brand, trend, audience shift, promo..." />
+            <select id="tierFilter">
+              <option value="all">All Positioning Tiers</option>
+              <option value="premium">Premium / Upper Mid</option>
+              <option value="mid">Mid-Range / Heritage / Youth</option>
+              <option value="fast">Mass / Fast Fashion</option>
+            </select>
+            <select id="regionFilter">
+              <option value="all">All Regions</option>
+              <option value="North America">North America / Canada</option>
+              <option value="Europe">Europe / UK</option>
+              <option value="Asia">Asia-Pacific</option>
+            </select>
+          </div>
+          <div class="subtitle" id="tableCount">Showing 13 of 13 competitors</div>
+        </div>
+
+        <div class="matrix-grid">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Brand</th>
+                  <th>CA Share</th>
+                  <th>Active Promo</th>
+                  <th class="num">Promo</th>
+                  <th class="num">Social</th>
+                  <th class="num">Sent.</th>
+                </tr>
+              </thead>
+              <tbody id="brandTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="inspector">
+            <div class="insp-head">
+              <div>
+                <h3 class="insp-title" id="inspName">Select a brand</h3>
+                <div class="insp-meta" id="inspMeta"></div>
+              </div>
+              <div class="score-badges" id="inspBadges"></div>
+            </div>
+            <p id="inspHeadline" style="margin:0 0 10px;font-size:13px;"></p>
+            <div id="inspMarketingLens" class="lens-box"></div>
+            <div class="pillars-scroll" id="inspPillars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: DAILY ARCHIVES -->
+    <section id="tab-archives" class="hidden">
+      <div class="card" style="margin-bottom:16px;">
+        <div class="section-head" style="margin-bottom:0;">
+          <div>
+            <h2 class="section-title">Historical Daily Briefings Archive</h2>
+            <p class="section-sub">Browse prior days and weeks. Clicking any snapshot reloads that day's Canada Market Share pie chart, marketing plays, and cited sources.</p>
+          </div>
+          <div class="control-group">
+            <select id="archiveMonthFilter"><option value="all">All Months</option></select>
+          </div>
+        </div>
+      </div>
+      <div id="archiveTrendCard" class="card hidden" style="margin-bottom:16px;">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Daily Market Pulse Over Time</h2>
+            <p class="section-sub">Average promotional intensity, social velocity, and community sentiment across archived days</p>
+          </div>
+          <div class="legend">
+            <span><i class="swatch" style="background:var(--c-promo)"></i>Avg Promo</span>
+            <span><i class="swatch" style="background:var(--c-social)"></i>Avg Social</span>
+            <span><i class="swatch" style="background:var(--c-sent)"></i>Avg Sentiment</span>
+          </div>
+        </div>
+        <canvas id="trendCanvas" style="width:100%;height:210px;display:block;"></canvas>
+      </div>
+      <div id="archiveGroups"></div>
+    </section>
+
+    <!-- TAB 3: MONTH-END HIGHLIGHTS -->
+    <section id="tab-monthly" class="hidden">
+      <div class="controls" style="margin-bottom:14px;">
+        <div>
+          <h2 class="section-title" style="font-size:18px;">Month-End Executive Highlight Summary</h2>
+          <p class="section-sub">Top high-level views only — macro trend trajectory, audience shifts, standout movers, and Giordano priorities.</p>
+        </div>
+        <div class="control-group">
+          <label for="monthSelector" style="font-size:12.5px;color:var(--muted);font-weight:600;">Select Month:</label>
+          <select id="monthSelector"></select>
+        </div>
+      </div>
+
+      <div class="exec-hero" id="monthlyHero"></div>
+      <div class="kpi-grid" id="monthlyKpis"></div>
+
+      <h3 style="margin:6px 0 10px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);">Top Monthly Strategic Themes</h3>
+      <div class="themes-grid" id="monthlyThemes"></div>
+
+      <h3 style="margin:6px 0 10px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);">Competitor Movers of the Month</h3>
+      <div class="movers-grid" id="monthlyMovers"></div>
+
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Giordano Executive Action Priorities</h2>
+            <p class="section-sub">High-level strategic focus for immediate marketing implementation</p>
+          </div>
+        </div>
+        <ol class="priority-list" id="monthlyPriorities"></ol>
+      </div>
+    </section>
+
+    <footer>
+      <span>Giordano Competitive Intelligence Watchlist · Team Dashboard</span>
+      <span id="footerUpdated">Last manifest update: —</span>
+    </footer>
+  </div>
+
+  <script>
+    const PASS_HASH = "1fcddbaecd076c633b814a26cd236ce7633383ea889ae229844992a3856a0866";
+    const AUTH_KEY = "giordano_watchlist_unlocked_v1";
+
+    const PIE_PALETTE = [
+      "#0f4c81", "#2563eb", "#0284c7", "#0891b2", "#0d9488",
+      "#059669", "#16a34a", "#65a30d", "#ca8a04", "#d97706",
+      "#ea580c", "#dc2626", "#9333ea", "#94a3b8"
+    ];
+
+    const PILLAR_LABELS = [
+      ["social_media", "1. Social Media Highlights & Strategies"],
+      ["discounts_promotions", "2. Discounts & Promotions Launched"],
+      ["pr_corporate_expansion", "3. PR, Corporate HQ & Store Expansion"],
+      ["partnerships_collabs", "4. Public Partnerships & Collaborations"],
+      ["industry_insights", "5. Industry Insight News"],
+      ["community_sentiment", "6. Community Sentiment & Viral Posts"]
+    ];
+
+    let manifest = null;
+    let currentDaily = null;
+    let currentMonthData = null;
+    let selectedBrandSlug = "aritzia";
+    let pieMode = "watchlist"; // "watchlist" | "canada"
+    let pieSlices = [];
+
+    const $ = id => document.getElementById(id);
+    const cssVar = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    async function sha256Hex(text) {
+      if (window.crypto && window.crypto.subtle) {
+        const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+      }
+      // Minimal fallback for non-secure local preview
+      const K = [1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298];
+      const r = (n, x) => (x >>> n) | (x << (32 - n));
+      const b = Array.from(new TextEncoder().encode(text));
+      const l = b.length * 8;
+      b.push(0x80);
+      while ((b.length % 64) !== 56) b.push(0);
+      for (let i = 7; i >= 0; i--) b.push((l / Math.pow(2, i * 8)) & 255);
+      let H = [1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225];
+      for (let o = 0; o < b.length; o += 64) {
+        const W = new Array(64);
+        for (let i = 0; i < 16; i++) W[i] = (b[o+4*i]<<24)|(b[o+4*i+1]<<16)|(b[o+4*i+2]<<8)|b[o+4*i+3];
+        for (let i = 16; i < 64; i++) {
+          const s0 = r(7,W[i-15])^r(18,W[i-15])^(W[i-15]>>>3);
+          const s1 = r(17,W[i-2])^r(19,W[i-2])^(W[i-2]>>>10);
+          W[i] = (W[i-16]+s0+W[i-7]+s1)>>>0;
+        }
+        let [a,c,d,e,f,g,h,j] = H;
+        for (let i = 0; i < 64; i++) {
+          const S1 = r(6,f)^r(11,f)^r(25,f), ch = (f&g)^(~f&h);
+          const t1 = (j+S1+ch+K[i]+W[i])>>>0;
+          const S0 = r(2,a)^r(13,a)^r(22,a), maj = (a&c)^(a&d)^(c&d);
+          const t2 = (S0+maj)>>>0;
+          j=h; h=g; g=f; f=(e+t1)>>>0; e=d; d=c; c=a; a=(t1+t2)>>>0;
+        }
+        H = H.map((v,i)=>(v+[a,c,d,e,f,g,h,j][i])>>>0);
+      }
+      return H.map(v => v.toString(16).padStart(8,"0")).join("");
+    }
+
+    function unlockUI() {
+      $("accessGate").classList.add("hidden");
+      $("appShell").classList.remove("hidden");
+      init().catch(err => {
+        $("headerSubtitle").textContent = `Error loading watchlist data: ${err.message}`;
+      });
+    }
+
+    $("gateForm").onsubmit = async (e) => {
+      e.preventDefault();
+      const val = $("gatePassword").value.trim();
+      const digest = await sha256Hex(val);
+      if (digest === PASS_HASH) {
+        sessionStorage.setItem(AUTH_KEY, "1");
+        $("gateError").textContent = "";
+        unlockUI();
+      } else {
+        $("gateError").textContent = "Incorrect password. Please try again.";
+        $("gatePassword").focus();
+      }
+    };
+
+    $("lockBtn").onclick = () => {
+      sessionStorage.removeItem(AUTH_KEY);
+      $("gatePassword").value = "";
+      $("appShell").classList.add("hidden");
+      $("accessGate").classList.remove("hidden");
+      $("gatePassword").focus();
+    };
+
+    function setTab(tabName) {
+      ["daily", "archives", "monthly"].forEach(t => $(`tab-${t}`).classList.toggle("hidden", t !== tabName));
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.tab === tabName));
+      if (tabName === "daily" && currentDaily) { drawPieChart(); drawDailyChart(); }
+      if (tabName === "archives" && manifest) drawTrendChart();
+    }
+
+    async function fetchJson(path) {
+      const res = await fetch(`${path}?v=${Date.now()}`);
+      if (!res.ok) throw new Error(`Failed to load ${path} (${res.status})`);
+      return res.json();
+    }
+
+    async function loadDaily(dateStr) {
+      const entry = manifest.daily.find(d => d.date === dateStr) || manifest.daily[0];
+      if (!entry) return;
+      currentDaily = await fetchJson(entry.file);
+      const isLatest = entry.date === manifest.latest_date;
+
+      $("headerSubtitle").textContent = `${currentDaily.display_date} · ${currentDaily.event_tag || "Daily Watchlist"}`;
+      $("liveBadge").textContent = `${currentDaily.brands.length} Competitors · ${currentDaily.citations_count} Verified Citations`;
+      $("takeawayDateLabel").textContent = `Instant marketing plays for ${currentDaily.display_date}`;
+
+      const banner = $("archiveBanner");
+      if (!isLatest) {
+        $("archiveBannerText").textContent = `Viewing Archived Briefing: ${currentDaily.display_date} (${currentDaily.date})`;
+        banner.classList.add("show");
+      } else {
+        banner.classList.remove("show");
+      }
+
+      const url = new URL(window.location.href);
+      if (isLatest) url.searchParams.delete("date");
+      else url.searchParams.set("date", entry.date);
+      window.history.replaceState({}, "", url.toString());
+
+      renderDailyKpis();
+      renderTakeaways();
+      renderTable();
+      drawPieChart();
+      drawDailyChart();
+    }
+
+    function renderDailyKpis() {
+      const brands = currentDaily.brands;
+      const n = Math.max(brands.length, 1);
+      const avgP = (brands.reduce((s, b) => s + b.promotional_intensity, 0) / n).toFixed(2);
+      const avgS = (brands.reduce((s, b) => s + b.social_activity_level, 0) / n).toFixed(2);
+      const avgC = (brands.reduce((s, b) => s + b.sentiment_score, 0) / n).toFixed(2);
+      const cm = currentDaily.canada_market_summary || {};
+
+      $("dailyKpis").innerHTML = `
+        <div class="card">
+          <div class="kpi-label">Watchlist Share of Canada Market</div>
+          <div class="kpi-val">${cm.watchlist_share_of_canada_pct || "12.9"}%</div>
+          <div class="kpi-sub">~$${((cm.watchlist_combined_cad_millions || 5150)/1000).toFixed(2)}B of $${cm.total_canada_apparel_market_cad_billions || 39.9}B CAD</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Avg. Promotional Intensity</div>
+          <div class="kpi-val">${avgP} / 5</div>
+          <div class="kpi-sub">Peak 5/5: ${escapeHtml(brands.filter(b => b.promotional_intensity === 5).map(b => b.brand).join(", ") || "None")}</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Avg. Social Velocity</div>
+          <div class="kpi-val">${avgS} / 5</div>
+          <div class="kpi-sub">Peak 5/5: ${escapeHtml(brands.filter(b => b.social_activity_level === 5).map(b => b.brand).join(", ") || "None")}</div>
+        </div>
+        <div class="card">
+          <div class="kpi-label">Avg. Community Sentiment</div>
+          <div class="kpi-val">${avgC} / 5</div>
+          <div class="kpi-sub">${escapeHtml(currentDaily.fastest_growth_region || "Asia-Pacific leads growth")}</div>
+        </div>
+      `;
+    }
+
+    function drawPieChart() {
+      const canvas = $("pieCanvas");
+      if (!canvas || !currentDaily) return;
+      const sorted = [...currentDaily.brands].sort((a, b) =>
+        (b.canada_market?.est_cad_millions || 0) - (a.canada_market?.est_cad_millions || 0)
+      );
+      const cm = currentDaily.canada_market_summary || {};
+
+      const slices = sorted.map((b, i) => ({
+        slug: b.slug,
+        label: b.brand,
+        pct: pieMode === "watchlist"
+          ? (b.canada_market?.share_of_watchlist_pct || 0)
+          : (b.canada_market?.share_of_canada_total_pct || 0),
+        cad: b.canada_market?.est_cad_millions || 0,
+        color: PIE_PALETTE[i % 13],
+      }));
+      if (pieMode === "canada") {
+        slices.push({
+          slug: null,
+          label: "Rest of Canada Market",
+          pct: cm.rest_of_market_pct || 87.1,
+          cad: Math.round(((cm.total_canada_apparel_market_cad_billions || 39.9) * 1000) - (cm.watchlist_combined_cad_millions || 5150)),
+          color: PIE_PALETTE[13],
+        });
+      }
+
+      const dpr = window.devicePixelRatio || 1;
+      const size = 225;
+      canvas.width = size * dpr;
+      canvas.height = size * dpr;
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, size, size);
+
+      const cx = size / 2, cy = size / 2, rOuter = 96, rInner = 52;
+      const total = slices.reduce((s, x) => s + x.pct, 0) || 100;
+      let start = -Math.PI / 2;
+      pieSlices = [];
+
+      slices.forEach(sl => {
+        const angle = (sl.pct / total) * Math.PI * 2;
+        const end = start + angle;
+        const isSel = sl.slug && sl.slug === selectedBrandSlug;
+        const offset = isSel ? 6 : 0;
+        const mid = (start + end) / 2;
+        const ox = Math.cos(mid) * offset;
+        const oy = Math.sin(mid) * offset;
+
+        ctx.beginPath();
+        ctx.moveTo(cx + ox, cy + oy);
+        ctx.arc(cx + ox, cy + oy, rOuter, start, end);
+        ctx.closePath();
+        ctx.fillStyle = sl.color;
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = cssVar("--surface");
+        ctx.stroke();
+
+        pieSlices.push({ ...sl, start, end });
+        start = end;
+      });
+
+      // Donut center cutout
+      ctx.beginPath();
+      ctx.arc(cx, cy, rInner, 0, Math.PI * 2);
+      ctx.fillStyle = cssVar("--surface");
+      ctx.fill();
+
+      const selBrand = sorted.find(b => b.slug === selectedBrandSlug) || sorted[0];
+      ctx.textAlign = "center";
+      ctx.fillStyle = cssVar("--text");
+      ctx.font = "bold 13px sans-serif";
+      ctx.fillText(selBrand ? selBrand.brand : "Canada", cx, cy - 4);
+      ctx.fillStyle = cssVar("--accent");
+      ctx.font = "bold 15px sans-serif";
+      const centerPct = pieMode === "watchlist"
+        ? `${selBrand?.canada_market?.share_of_watchlist_pct || 0}%`
+        : `${selBrand?.canada_market?.share_of_canada_total_pct || 0}%`;
+      ctx.fillText(centerPct, cx, cy + 15);
+      ctx.fillStyle = cssVar("--muted");
+      ctx.font = "10px sans-serif";
+      ctx.fillText(pieMode === "watchlist" ? "of 13-Brand Set" : "of $39.9B CAD", cx, cy + 29);
+
+      // Legend
+      $("pieLegend").innerHTML = slices.map(sl => `
+        <div class="pie-leg-item ${sl.slug === selectedBrandSlug ? 'active' : ''}" data-slug="${escapeHtml(sl.slug || '')}">
+          <span class="pie-dot" style="background:${sl.color}"></span>
+          <span class="pie-name" title="${escapeHtml(sl.label)}">${escapeHtml(sl.label)}</span>
+          <span style="font-variant-numeric:tabular-nums;color:var(--muted)">${sl.pct}%</span>
+        </div>
+      `).join("");
+
+      $("pieLegend").querySelectorAll(".pie-leg-item").forEach(el => {
+        if (!el.dataset.slug) return;
+        el.onclick = () => {
+          selectedBrandSlug = el.dataset.slug;
+          renderTable();
+          drawPieChart();
+          drawDailyChart();
+        };
+      });
+
+      $("pieMethodNote").innerHTML = `
+        <strong>Methodology:</strong> ${escapeHtml(cm.methodology || "")}
+        ${cm.market_size_source_url ? ` · <a href="${escapeHtml(cm.market_size_source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(cm.market_size_source_title)} ↗</a>` : ""}
+      `;
+    }
+
+    $("pieCanvas").onclick = (e) => {
+      const rect = $("pieCanvas").getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+      const dist = Math.hypot(x, y);
+      if (dist < 45 || dist > 105) return;
+      let ang = Math.atan2(y, x);
+      if (ang < -Math.PI / 2) ang += Math.PI * 2;
+      const hit = pieSlices.find(s => ang >= s.start && ang <= s.end && s.slug);
+      if (hit) {
+        selectedBrandSlug = hit.slug;
+        renderTable();
+        drawPieChart();
+        drawDailyChart();
+      }
+    };
+
+    $("pieModeWatchlist").onclick = () => {
+      pieMode = "watchlist";
+      $("pieModeWatchlist").classList.add("btn-primary");
+      $("pieModeCanada").classList.remove("btn-primary");
+      drawPieChart();
+    };
+    $("pieModeCanada").onclick = () => {
+      pieMode = "canada";
+      $("pieModeCanada").classList.add("btn-primary");
+      $("pieModeWatchlist").classList.remove("btn-primary");
+      drawPieChart();
+    };
+
+    function renderTakeaways() {
+      $("takeawayList").innerHTML = (currentDaily.top_takeaways || []).map((t, i) => `
+        <div class="takeaway-item">
+          <strong>${i + 1}. ${escapeHtml(t.title)}</strong>
+          <span>${escapeHtml(t.detail)}</span>
+        </div>
+      `).join("");
+    }
+
+    function drawDailyChart() {
+      const canvas = $("dailyCanvas");
+      if (!canvas || !currentDaily) return;
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width) return;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+
+      const W = rect.width, H = rect.height;
+      const padL = 26, padR = 10, padT = 14, padB = 64;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      ctx.clearRect(0, 0, W, H);
+
+      const borderCol = cssVar("--border"), mutedCol = cssVar("--muted"), fgCol = cssVar("--text");
+      const c1 = cssVar("--c-promo"), c2 = cssVar("--c-social"), c3 = cssVar("--c-sent");
+
+      ctx.font = "11px sans-serif";
+      for (let v = 0; v <= 5; v++) {
+        const y = padT + plotH - (v / 5) * plotH;
+        ctx.strokeStyle = borderCol; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+        ctx.fillStyle = mutedCol; ctx.textAlign = "right";
+        ctx.fillText(String(v), padL - 6, y + 4);
+      }
+
+      const brands = currentDaily.brands;
+      const groupW = plotW / brands.length;
+      const barW = Math.max(3.5, Math.min(10, (groupW - 8) / 3));
+
+      brands.forEach((b, i) => {
+        const cx = padL + i * groupW + groupW / 2;
+        const vals = [
+          { v: b.promotional_intensity, c: c1 },
+          { v: b.social_activity_level, c: c2 },
+          { v: b.sentiment_score, c: c3 }
+        ];
+        const totalW = vals.length * barW + 4;
+        vals.forEach((it, j) => {
+          const bh = (it.v / 5) * plotH;
+          ctx.fillStyle = it.c;
+          ctx.fillRect(cx - totalW / 2 + j * (barW + 2), padT + plotH - bh, barW, bh);
+        });
+        ctx.save();
+        ctx.translate(cx, padT + plotH + 9);
+        ctx.rotate(-Math.PI / 5);
+        const sel = b.slug === selectedBrandSlug;
+        ctx.fillStyle = sel ? fgCol : mutedCol;
+        ctx.font = sel ? "bold 10.5px sans-serif" : "10px sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillText(b.brand, 0, 0);
+        ctx.restore();
+      });
+    }
+
+    function renderTable() {
+      if (!currentDaily) return;
+      const q = $("searchInput").value.trim().toLowerCase();
+      const tier = $("tierFilter").value;
+      const reg = $("regionFilter").value;
+
+      const filtered = currentDaily.brands.filter(b => {
+        if (tier !== "all" && b.tier !== tier) return false;
+        if (reg !== "all" && !(b.filter_regions || []).includes(reg)) return false;
+        if (q && !JSON.stringify(b).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      $("tableCount").textContent = `Showing ${filtered.length} of ${currentDaily.brands.length} competitors`;
+      const tbody = $("brandTableBody");
+      tbody.innerHTML = "";
+
+      if (filtered.length && !filtered.some(b => b.slug === selectedBrandSlug)) {
+        selectedBrandSlug = filtered[0].slug;
+      }
+
+      filtered.forEach(b => {
+        const tr = document.createElement("tr");
+        if (b.slug === selectedBrandSlug) tr.className = "selected";
+        const cm = b.canada_market || {};
+        tr.innerHTML = `
+          <td><strong>${escapeHtml(b.brand)}</strong><div style="font-size:11px;color:var(--muted)">${escapeHtml(b.positioning)}</div></td>
+          <td style="white-space:nowrap;"><strong>${cm.share_of_watchlist_pct || 0}%</strong><div style="font-size:11px;color:var(--muted)">~$${cm.est_cad_millions || 0}M CAD</div></td>
+          <td>${escapeHtml(b.promo_short || "")}</td>
+          <td class="num">${b.promotional_intensity}/5</td>
+          <td class="num">${b.social_activity_level}/5</td>
+          <td class="num">${b.sentiment_score}/5</td>
+        `;
+        tr.onclick = () => { selectedBrandSlug = b.slug; renderTable(); drawPieChart(); drawDailyChart(); };
+        tbody.appendChild(tr);
+      });
+
+      renderInspector();
+    }
+
+    function renderInspector() {
+      const b = currentDaily.brands.find(x => x.slug === selectedBrandSlug) || currentDaily.brands[0];
+      if (!b) return;
+      const cm = b.canada_market || {};
+      const mo = b.marketing_outlook || {};
+
+      $("inspName").textContent = b.brand;
+      $("inspMeta").textContent = `${b.positioning} · Canada: ${cm.canada_stores || "N/A"} (~$${cm.est_cad_millions || 0}M CAD · ${cm.basis || ""})`;
+      $("inspBadges").innerHTML = `
+        <span class="badge" style="color:var(--c-promo)">Promo ${b.promotional_intensity}/5</span>
+        <span class="badge" style="color:var(--c-social)">Social ${b.social_activity_level}/5</span>
+        <span class="badge" style="color:var(--c-sent)">Sent ${b.sentiment_score}/5</span>
+      `;
+      $("inspHeadline").textContent = b.headline_signal;
+
+      $("inspMarketingLens").innerHTML = `
+        <div class="lens-header">Strategic Marketing Outlook — Instant Implementation</div>
+        <div class="lens-row"><strong>Trend Trajectory:</strong> <span>${escapeHtml(mo.trend_trajectory || "—")}</span></div>
+        <div class="lens-row"><strong>Audience Formation &amp; Shift:</strong> <span>${escapeHtml(mo.audience_shift || "—")}</span></div>
+        <div class="lens-play"><strong>Instant Giordano Play:</strong> ${escapeHtml(mo.giordano_play || "—")}</div>
+        ${cm.source_url ? `<div style="font-size:11.5px;color:var(--muted)">Canada Market Basis: ${escapeHtml(cm.note)} · <a href="${escapeHtml(cm.source_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(cm.source_title)} ↗</a></div>` : ""}
+      `;
+
+      $("inspPillars").innerHTML = PILLAR_LABELS.map(([key, label]) => {
+        const p = b[key] || { status: "no_major_activity", note: "No major new activity detected.", items: [] };
+        if (!p.items || !p.items.length) {
+          return `<div class="pillar-box"><h4>${label}</h4><p style="margin:0;color:var(--muted)">${escapeHtml(p.note || "No major new activity detected.")}</p></div>`;
+        }
+        const itemsHtml = p.items.map(it => `
+          <li>
+            ${escapeHtml(it.summary)}
+            <span class="item-meta">
+              ${escapeHtml(it.date_or_window)} · <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.source_title)} ↗</a>
+            </span>
+          </li>
+        `).join("");
+        return `<div class="pillar-box"><h4>${label}</h4><ul>${itemsHtml}</ul></div>`;
+      }).join("");
+    }
+
+    function renderArchives() {
+      $("archiveCount").textContent = manifest.daily.length;
+      const monthSelect = $("archiveMonthFilter");
+      const months = [...new Set(manifest.daily.map(d => d.month))];
+      monthSelect.innerHTML = `<option value="all">All Months (${manifest.daily.length} day${manifest.daily.length === 1 ? "" : "s"})</option>` +
+        months.map(m => `<option value="${m}">${m}</option>`).join("");
+
+      const drawGroups = () => {
+        const mf = monthSelect.value;
+        const list = manifest.daily.filter(d => mf === "all" || d.month === mf);
+        const byWeek = new Map();
+        list.forEach(d => {
+          const wk = d.week_label || d.month;
+          if (!byWeek.has(wk)) byWeek.set(wk, []);
+          byWeek.get(wk).push(d);
+        });
+        const container = $("archiveGroups");
+        container.innerHTML = "";
+        byWeek.forEach((days, wk) => {
+          const sec = document.createElement("div");
+          sec.className = "week-group";
+          sec.innerHTML = `
+            <h3 class="week-title">${escapeHtml(wk)}</h3>
+            <div class="archive-cards">
+              ${days.map(d => `
+                <div class="archive-card">
+                  <div class="archive-card-top">
+                    <span class="archive-date">${escapeHtml(d.date)} ${d.date === manifest.latest_date ? '<span class="status-chip status-final" style="margin-left:4px">Latest</span>' : ''}</span>
+                    <span style="font-size:11.5px;color:var(--muted)">${d.citations_count} citations</span>
+                  </div>
+                  <p class="archive-headline">${escapeHtml(d.headline)}</p>
+                  <div class="archive-scores">
+                    <span>Promo <strong>${d.avg_promo}/5</strong></span>
+                    <span>Social <strong>${d.avg_social}/5</strong></span>
+                    <span>Sentiment <strong>${d.avg_sentiment}/5</strong></span>
+                  </div>
+                  <button class="btn btn-primary open-archive-btn" data-date="${escapeHtml(d.date)}">Open Full Snapshot</button>
+                </div>
+              `).join("")}
+            </div>
+          `;
+          container.appendChild(sec);
+        });
+        container.querySelectorAll(".open-archive-btn").forEach(btn => {
+          btn.onclick = async () => {
+            await loadDaily(btn.dataset.date);
+            setTab("daily");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          };
+        });
+      };
+
+      monthSelect.onchange = drawGroups;
+      drawGroups();
+
+      if (manifest.daily.length >= 2) {
+        $("archiveTrendCard").classList.remove("hidden");
+        drawTrendChart();
+      }
+    }
+
+    function drawTrendChart() {
+      if (!manifest || manifest.daily.length < 2) return;
+      const canvas = $("trendCanvas");
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width) return;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+
+      const W = rect.width, H = rect.height;
+      const padL = 32, padR = 16, padT = 14, padB = 34;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      ctx.clearRect(0, 0, W, H);
+
+      const days = [...manifest.daily].reverse().slice(-30);
+      const borderCol = cssVar("--border"), mutedCol = cssVar("--muted");
+      ctx.font = "11px sans-serif";
+      for (let v = 1; v <= 5; v++) {
+        const y = padT + plotH - ((v - 1) / 4) * plotH;
+        ctx.strokeStyle = borderCol; ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+        ctx.fillStyle = mutedCol; ctx.textAlign = "right"; ctx.fillText(String(v), padL - 6, y + 4);
+      }
+
+      [
+        ["avg_promo", cssVar("--c-promo")],
+        ["avg_social", cssVar("--c-social")],
+        ["avg_sentiment", cssVar("--c-sent")]
+      ].forEach(([key, col]) => {
+        ctx.strokeStyle = col; ctx.lineWidth = 2.2; ctx.beginPath();
+        days.forEach((d, idx) => {
+          const x = padL + (idx / Math.max(days.length - 1, 1)) * plotW;
+          const y = padT + plotH - ((d[key] - 1) / 4) * plotH;
+          if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+      });
+
+      ctx.fillStyle = mutedCol; ctx.textAlign = "center";
+      days.forEach((d, idx) => {
+        if (days.length > 10 && idx % Math.ceil(days.length / 8) !== 0 && idx !== days.length - 1) return;
+        const x = padL + (idx / Math.max(days.length - 1, 1)) * plotW;
+        ctx.fillText(d.date.slice(5), x, H - 10);
+      });
+    }
+
+    async function loadMonthly(monthId) {
+      const entry = manifest.monthly.find(m => m.month === monthId) || manifest.monthly[0];
+      if (!entry) return;
+      currentMonthData = await fetchJson(entry.file);
+      const m = currentMonthData;
+      const isFinal = m.status === "final";
+
+      $("monthlyHero").innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <strong style="font-size:17px;">${escapeHtml(m.label)} — Executive Rollup</strong>
+          <span class="status-chip ${isFinal ? 'status-final' : 'status-preliminary'}">${isFinal ? 'Final Month-End Summary' : 'Month-to-Date Preview'}</span>
+        </div>
+        <p style="margin:0 0 6px;font-size:14px;font-weight:500;">${escapeHtml(m.executive_headline)}</p>
+        <div style="font-size:12px;color:var(--muted)">${escapeHtml(m.status_note || '')} · Coverage: ${escapeHtml(m.date_range)} (${m.days_covered} day${m.days_covered === 1 ? '' : 's'})</div>
+      `;
+
+      $("monthlyKpis").innerHTML = (m.kpis || []).map(k => `
+        <div class="card">
+          <div class="kpi-label">${escapeHtml(k.label)}</div>
+          <div class="kpi-val" style="font-size:21px;">${escapeHtml(k.value)}</div>
+          <div class="kpi-sub">${escapeHtml(k.sub)}</div>
+        </div>
+      `).join("");
+
+      $("monthlyThemes").innerHTML = (m.top_themes || []).map(t => `
+        <div class="card">
+          <div class="theme-cat">${escapeHtml(t.category)}</div>
+          <div class="theme-title">${escapeHtml(t.title)}</div>
+          <p class="theme-body">${escapeHtml(t.summary)}</p>
+        </div>
+      `).join("");
+
+      const movers = m.brand_movers || {};
+      const renderMoverCol = (title, items, colorVar) => `
+        <div class="card">
+          <h4 style="margin:0 0 8px;font-size:13.5px;color:${colorVar};">${title}</h4>
+          ${(items || []).map(x => `
+            <div class="mover-item">
+              <strong>${escapeHtml(x.brand)}:</strong> <span style="color:var(--muted)">${escapeHtml(x.reason)}</span>
+            </div>
+          `).join("")}
+        </div>
+      `;
+      $("monthlyMovers").innerHTML =
+        renderMoverCol("Highest Strategic Momentum", movers.highest_momentum, "var(--ok)") +
+        renderMoverCol("Heaviest Promotional Pressure", movers.heaviest_discounting, "var(--c-promo)") +
+        renderMoverCol("Top Brand & Execution Risks", movers.watch_risks, "var(--danger)");
+
+      $("monthlyPriorities").innerHTML = (m.giordano_executive_priorities || [])
+        .map(p => `<li>${escapeHtml(p)}</li>`).join("");
+    }
+
+    async function init() {
+      manifest = await fetchJson("data/manifest.json");
+      $("footerUpdated").textContent = `Last manifest update: ${new Date(manifest.updated_at).toLocaleString()}`;
+
+      const params = new URLSearchParams(window.location.search);
+      const initialDate = params.get("date") || manifest.latest_date;
+      await loadDaily(initialDate);
+      renderArchives();
+
+      const mSel = $("monthSelector");
+      mSel.innerHTML = manifest.monthly.map(m => `<option value="${m.month}">${escapeHtml(m.label)} (${m.status})</option>`).join("");
+      mSel.onchange = () => loadMonthly(mSel.value);
+      if (manifest.latest_month) await loadMonthly(manifest.latest_month);
+
+      if (params.get("tab") === "monthly") setTab("monthly");
+      else if (params.get("tab") === "archives") setTab("archives");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => btn.onclick = () => setTab(btn.dataset.tab));
+    $("backToLatestBtn").onclick = () => loadDaily(manifest.latest_date);
+    $("searchInput").oninput = renderTable;
+    $("tierFilter").onchange = renderTable;
+    $("regionFilter").onchange = renderTable;
+
+    $("themeToggle").onclick = () => {
+      const html = document.documentElement;
+      const dark = html.dataset.theme === "dark";
+      html.dataset.theme = dark ? "light" : "dark";
+      $("themeToggle").textContent = dark ? "Dark Mode" : "Light Mode";
+      drawPieChart();
+      drawDailyChart();
+      drawTrendChart();
+    };
+
+    $("copyLinkBtn").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        $("copyLinkBtn").textContent = "Link Copied!";
+        setTimeout(() => { $("copyLinkBtn").textContent = "Copy Share Link"; }, 1800);
+      } catch {
+        $("copyLinkBtn").textContent = "Copy from URL bar";
+      }
+    };
+
+    window.addEventListener("resize", () => { drawPieChart(); drawDailyChart(); drawTrendChart(); });
+
+    if (sessionStorage.getItem(AUTH_KEY) === "1") {
+      unlockUI();
+    } else {
+      $("gatePassword").focus();
+    }
+  </script>
+</body>
+</html>

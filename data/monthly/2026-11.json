@@ -1,0 +1,107 @@
+{
+  "month": "2026-11",
+  "label": "November 2026",
+  "status": "preliminary",
+  "status_note": "Month-to-date executive preview seeded from Nov 26 baseline. Full month-end highlight rollup auto-finalizes on Nov 30, 2026.",
+  "days_covered": 1,
+  "date_range": "Nov 26, 2026 (Baseline)",
+  "executive_headline": "Peak Q4 promotional divergence: luxury-adjacent leaders protected 30–40% pricing floors and expanded Asia flagships while mass/heritage peers leaned into 50–70% Black Friday depth amid rising shopper scrutiny over synthetic fabric downgrades.",
+  "kpis": [
+    {
+      "label": "Avg. Promo Intensity",
+      "value": "4.08 / 5",
+      "sub": "Peak Black Friday / Cyber Week"
+    },
+    {
+      "label": "Avg. Social Velocity",
+      "value": "4.23 / 5",
+      "sub": "Holiday campaigns & pop-ups"
+    },
+    {
+      "label": "Avg. Community Sentiment",
+      "value": "3.15 / 5",
+      "sub": "Material & exclusion friction"
+    },
+    {
+      "label": "Leading Growth Region",
+      "value": "Asia-Pacific",
+      "sub": "RL +28% · ANF/Hollister +24%"
+    }
+  ],
+  "top_themes": [
+    {
+      "category": "Pricing & Margin",
+      "title": "Two-Tier Black Friday Strategy",
+      "summary": "Aspirational peers (Ralph Lauren 30%, Massimo Dutti 40%, Aritzia 20–40% outerwear) guarded AUR and gross margins, whereas Roots, H&M, and American Eagle pushed 50–70% sitewide/tiered cuts."
+    },
+    {
+      "category": "Product & Sentiment",
+      "title": "Natural-Fiber Trust Gap Opens for Giordano",
+      "summary": "Recurring Reddit and TikTok pushback targeted synthetic blends (polyester knits, synthetic down alternatives) across UNIQLO, Zara, H&M, AE, and RW & Co—creating white space for Giordano's down outerwear and natural fibers."
+    },
+    {
+      "category": "Regional Expansion",
+      "title": "Asia-Pacific Flagships & Hospitality Retail Surge",
+      "summary": "Lacoste (Clubhouse Seongsu + Café Lacoste), Massimo Dutti (900 sqm Shanghai), Ralph Lauren (Singapore/Sydney Holiday Experiences), and Banana Republic (Osaka) anchored physical growth in Asia."
+    },
+    {
+      "category": "Operations & Tech",
+      "title": "Tariff Re-Routing, Unified Fintech & AI Supply Chains",
+      "summary": "Aritzia moved US fulfillment to Ohio post-de minimis, Roots standardized NA stores/web on Adyen + Klarna, and Inditex/H&M backed multi-hundred-million supplier decarbonization funds."
+    },
+    {
+      "category": "Marketing & Risk",
+      "title": "Micro-Creator Entertainment vs. Ad Backlash",
+      "summary": "Narrative social series (Banana Republic) and micro-creator hubs (Hollister) outperformed legacy ads, while Mango faced UK ASA body-standard complaints and H&M battled AI-generated scam ads."
+    }
+  ],
+  "brand_movers": {
+    "highest_momentum": [
+      {
+        "brand": "Ralph Lauren",
+        "reason": "Q2 FY27 beat ($2.19B, +28% Asia), ~70% gross margins, 7+ global Holiday Experience pop-ups."
+      },
+      {
+        "brand": "Hollister",
+        "reason": "ANF Q3 beat with Hollister +11% YoY, APAC +24%, and new Nov Creator Community Hub."
+      },
+      {
+        "brand": "Lacoste",
+        "reason": "Clubhouse Seongsu + Café Lacoste Seoul launch, Godzilla-0.0 drop, and F1 Pierre Gasly onboarding."
+      }
+    ],
+    "heaviest_discounting": [
+      {
+        "brand": "H&M",
+        "reason": "Up to 50%–70% off Black Friday / Cyber Week starting Nov 26 early access."
+      },
+      {
+        "brand": "Roots",
+        "reason": "Up to 60% off + extra 30% select styles post-Oct 26 go-private close."
+      },
+      {
+        "brand": "American Eagle",
+        "reason": "40%–50% off sitewide and all jeans + up to 70% clearance."
+      }
+    ],
+    "watch_risks": [
+      {
+        "brand": "Mango",
+        "reason": "Late-Nov UK ASA complaints & disabled TikTok comments on 'Last Night' holiday campaign."
+      },
+      {
+        "brand": "Banana Republic",
+        "reason": "Q3 net/comp sales dipped 3% on women's fall assortment & warm weather despite strong creative."
+      },
+      {
+        "brand": "UNIQLO & Zara",
+        "reason": "Vocal community criticism over synthetic blends (UNIQLO) and Black Friday app crashes (Zara)."
+      }
+    ]
+  },
+  "giordano_executive_priorities": [
+    "Hold mid-luxury AUR discipline in Q4: replace blanket 50%+ cuts with tiered bundles and high-utility GWPs.",
+    "Lead winter creative with verified Goose/Duck Down & 100% natural-fiber durability to capture fast-fashion defectors.",
+    "Pair Canada/Asia winter retail with localized community pop-ups and stress-tested mobile checkout + BNPL."
+  ]
+}
