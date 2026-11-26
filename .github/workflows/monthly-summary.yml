@@ -1,0 +1,77 @@
+name: Month-End Executive Highlight Summary (Cloud)
+
+on:
+  schedule:
+    # Runs on the 1st of every month at 15:30 UTC (summarizing the full completed prior month)
+    - cron: "30 15 1 * *"
+  workflow_dispatch:
+    inputs:
+      target_month:
+        description: "Optional YYYY-MM month to summarize (defaults to previous completed month)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  month-end-rollup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile High-Level Month-End Executive Summary
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          TARGET_MONTH: ${{ github.event.inputs.target_month }}
+        run: |
+          python3 scripts/cloud_monthly_summary.py
+          python3 scripts/rebuild_manifest.py
+
+      - name: Commit and Push Month-End Summary
+        run: |
+          git config user.name "Giordano Watchlist Cloud Bot"
+          git config user.email "watchlist-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No monthly changes to commit."
+          else
+            git commit -m "Month-end executive summary ($(date -u +%Y-%m))"
+            git push origin main
+          fi
+
+  deploy:
+    needs: month-end-rollup
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout updated main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

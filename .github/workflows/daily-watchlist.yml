@@ -1,0 +1,78 @@
+name: Daily Giordano Watchlist Auto-Update (Cloud)
+
+on:
+  schedule:
+    # Runs every day at 15:00 UTC (8:00 AM Mountain / 7:00 AM Pacific in winter)
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+    inputs:
+      override_date:
+        description: "Optional YYYY-MM-DD override (leave empty for today UTC)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-watchlist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Cloud Daily Competitive Research
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          META_AD_LIBRARY_TOKEN: ${{ secrets.META_AD_LIBRARY_TOKEN }}
+          OVERRIDE_DATE: ${{ github.event.inputs.override_date }}
+        run: |
+          python3 scripts/cloud_daily_update.py
+          python3 scripts/rebuild_manifest.py
+
+      - name: Commit and Push Daily Archive Update
+        run: |
+          git config user.name "Giordano Watchlist Cloud Bot"
+          git config user.email "watchlist-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Daily watchlist cloud update ($(date -u +%Y-%m-%d))"
+            git push origin main
+          fi
+
+  deploy:
+    needs: update-watchlist
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout updated main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
