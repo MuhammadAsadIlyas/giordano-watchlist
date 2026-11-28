@@ -120,7 +120,12 @@ def call_gemini(prompt: str, use_search: bool = True, retries: int = 3):
                 if web.get("uri"):
                     sources.append({"title": web.get("title", "Source"), "url": web["uri"]})
             return text, sources
-        except (urllib.error.HTTPError, urllib.error.URLError, KeyError, TimeoutError) as exc:
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="ignore")[:300]
+            wait = 4 * (attempt + 1)
+            print(f"[retry {attempt+1}/{retries}] Gemini HTTP {exc.code}: {err_body}; sleeping {wait}s", file=sys.stderr)
+            time.sleep(wait)
+        except (urllib.error.URLError, KeyError, TimeoutError) as exc:
             wait = 4 * (attempt + 1)
             print(f"[retry {attempt+1}/{retries}] Gemini error: {exc}; sleeping {wait}s", file=sys.stderr)
             time.sleep(wait)
