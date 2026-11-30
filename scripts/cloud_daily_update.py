@@ -22,12 +22,17 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 
 SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DAILY_DIR = os.path.join(SITE_DIR, "data", "daily")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
+FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
 META_AD_LIBRARY_TOKEN = os.environ.get("META_AD_LIBRARY_TOKEN", "").strip()
+
+# Flipped to False automatically if the API key is on Free Tier (0 quota for Google Search grounding)
+SEARCH_GROUNDING_AVAILABLE = True
 
 PILLARS = [
     "social_media",
@@ -94,42 +99,138 @@ def fetch_meta_ads_context(brand_name: str) -> str:
         return ""
 
 
-def call_gemini(prompt: str, use_search: bool = True, retries: int = 3):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2},
-    }
-    if use_search:
-        payload["tools"] = [{"google_search": {}}]
-    else:
-        payload["generationConfig"]["responseMimeType"] = "application/json"
+class GroundingQuotaError(RuntimeError):
+    """Raised when Gemini API key lacks quota for Google Search grounding (e.g., Free Tier)."""
 
-    body = json.dumps(payload).encode("utf-8")
-    for attempt in range(retries):
-        try:
-            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            cand = data["candidates"][0]
-            text = "".join(p.get("text", "") for p in cand["content"]["parts"])
-            chunks = cand.get("groundingMetadata", {}).get("groundingChunks", []) or []
-            sources = []
-            for ch in chunks:
-                web = ch.get("web") or {}
-                if web.get("uri"):
-                    sources.append({"title": web.get("title", "Source"), "url": web["uri"]})
-            return text, sources
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="ignore")[:300]
-            wait = 4 * (attempt + 1)
-            print(f"[retry {attempt+1}/{retries}] Gemini HTTP {exc.code}: {err_body}; sleeping {wait}s", file=sys.stderr)
-            time.sleep(wait)
-        except (urllib.error.URLError, KeyError, TimeoutError) as exc:
-            wait = 4 * (attempt + 1)
-            print(f"[retry {attempt+1}/{retries}] Gemini error: {exc}; sleeping {wait}s", file=sys.stderr)
-            time.sleep(wait)
-    raise RuntimeError("Gemini API call failed after retries")
+
+def get_model_candidates():
+    seen = set()
+    models = []
+    for m in [GEMINI_MODEL, *FALLBACK_MODELS]:
+        if m and m not in seen:
+            seen.add(m)
+            models.append(m)
+    return models
+
+
+def fetch_google_news_rss(query: str, gl: str = "US", limit: int = 8) -> list:
+    """Fetch live public news articles via Google News RSS (free, no API key required)."""
+    ceid = f"{gl}:en"
+    params = urllib.parse.urlencode({"q": query, "hl": "en-US", "gl": gl, "ceid": ceid})
+    url = f"https://news.google.com/rss/search?{params}"
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; GiordanoWatchlist/1.0)"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            xml_bytes = resp.read()
+        root = ET.fromstring(xml_bytes)
+        articles = []
+        for item in root.findall("./channel/item")[:limit]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub_date = (item.findtext("pubDate") or "").strip()
+            source_el = item.find("source")
+            source_name = (source_el.text or "").strip() if source_el is not None and source_el.text else "News"
+            if title and link:
+                articles.append({
+                    "title": title,
+                    "source": source_name,
+                    "pub_date": pub_date,
+                    "url": link,
+                })
+        return articles
+    except Exception as exc:
+        print(f"[warn] Google News RSS failed for query={query!r}: {exc}", file=sys.stderr)
+        return []
+
+
+def gather_rss_sources_for_brand(meta: dict) -> list:
+    """Gather deduplicated recent public news, promos, and social/viral coverage for a brand."""
+    brand = meta["brand"]
+    # Quote multi-word or short ambiguous names carefully
+    q_brand = f'"{brand}"' if (" " in brand or brand in {"Roots", "Mango", "H&M", "Zara"}) else brand
+    ca_focus = "Canada" in meta["regions_label"] or meta["slug"] in {"rw_and_co", "roots", "aritzia"}
+    gl_primary = "CA" if ca_focus else "US"
+
+    queries = [
+        (f'{q_brand} (fashion OR apparel OR store OR campaign OR collab OR earnings OR expansion) when:14d', gl_primary, 8),
+        (f'{q_brand} (sale OR discount OR promo OR "black friday" OR "cyber monday" OR "off") when:14d', gl_primary, 6),
+        (f'{q_brand} (TikTok OR Instagram OR viral OR Reddit OR collection OR trend) when:14d', "US", 6),
+    ]
+    seen_titles = set()
+    articles = []
+    for q, gl, lim in queries:
+        for art in fetch_google_news_rss(q, gl=gl, limit=lim):
+            key = re.sub(r"\W+", "", art["title"].lower())[:60]
+            if key and key not in seen_titles:
+                seen_titles.add(key)
+                articles.append(art)
+    return articles[:18]
+
+
+def call_gemini(prompt: str, use_search: bool = True, retries: int = 3):
+    models = get_model_candidates()
+    last_exc = None
+
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.2},
+        }
+        if use_search:
+            payload["tools"] = [{"google_search": {}}]
+        else:
+            payload["generationConfig"]["responseMimeType"] = "application/json"
+
+        body = json.dumps(payload).encode("utf-8")
+        for attempt in range(retries):
+            try:
+                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}, method="POST")
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                cand = data["candidates"][0]
+                text = "".join(p.get("text", "") for p in cand["content"]["parts"])
+                chunks = cand.get("groundingMetadata", {}).get("groundingChunks", []) or []
+                sources = []
+                for ch in chunks:
+                    web = ch.get("web") or {}
+                    if web.get("uri"):
+                        sources.append({"title": web.get("title", "Source"), "url": web["uri"]})
+                return text, sources
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="ignore")[:800]
+                last_exc = exc
+                print(f"[{model} attempt {attempt+1}/{retries}] Gemini HTTP {exc.code}: {err_body}", file=sys.stderr)
+                # Free-tier keys return immediate 429 on google_search grounding; fail fast to RSS fallback
+                if exc.code == 429 and use_search:
+                    raise GroundingQuotaError(f"Search grounding quota exceeded on {model}")
+                # Model retired/unavailable -> switch immediately to next fallback model
+                if exc.code in (404, 503):
+                    if attempt == 0 and exc.code == 503:
+                        time.sleep(3)
+                        continue
+                    break
+                if exc.code == 429:
+                    if "limit: 0" in err_body:
+                        break
+                    # Respect RPM limit on free tier before retrying or trying next model
+                    wait = 15 * (attempt + 1)
+                    print(f"  Rate limited (429); sleeping {wait}s...", file=sys.stderr)
+                    time.sleep(wait)
+                    continue
+                wait = 4 * (attempt + 1)
+                time.sleep(wait)
+            except (urllib.error.URLError, KeyError, TimeoutError) as exc:
+                last_exc = exc
+                wait = 4 * (attempt + 1)
+                print(f"[{model} attempt {attempt+1}/{retries}] Gemini error: {exc}; sleeping {wait}s", file=sys.stderr)
+                time.sleep(wait)
+        print(f"[info] Switching from {model} to next fallback model...", file=sys.stderr)
+
+    raise RuntimeError(f"Gemini API call failed across models {models}: {last_exc}")
 
 
 def extract_json_block(text: str):
@@ -144,15 +245,28 @@ def extract_json_block(text: str):
     return json.loads(cleaned)
 
 
-def research_single_brand(meta: dict, today_str: str, prev_brand: dict | None):
-    ad_ctx = fetch_meta_ads_context(meta["brand"])
-    prev_ca = (prev_brand or {}).get("canada_market", {})
+def build_brand_prompt(meta: dict, today_str: str, prev_ca: dict, ad_ctx: str, rss_articles: list | None = None) -> str:
+    rss_block = ""
+    if rss_articles is not None:
+        if rss_articles:
+            lines = [
+                f"[{i}] ({a['pub_date']} | {a['source']}) {a['title']}"
+                for i, a in enumerate(rss_articles)
+            ]
+            rss_block = (
+                "\nVerified Live Web/News Articles (ONLY cite facts supported by these articles, "
+                "and set source_idx to the exact matching integer index [0..N]):\n"
+                + "\n".join(lines)
+                + "\n"
+            )
+        else:
+            rss_block = "\nNo recent live news articles were retrieved; mark pillars without verified items as no_major_activity.\n"
 
-    prompt = f"""Today is {today_str}. Compile verified competitive intelligence for {meta['brand']} prioritizing the last 24-72 hours and active current campaigns/promos in its main regions ({meta['regions_label']}).
+    return f"""Today is {today_str}. Compile verified competitive intelligence for {meta['brand']} prioritizing the last 24-72 hours and active current campaigns/promos in its main regions ({meta['regions_label']}).
 Positioning: {meta['positioning']} | Core: {meta['core_categories']}.
 Prioritize public social media signals (Instagram, TikTok, Facebook, YouTube, Xiaohongshu, Reddit) alongside verified promos, store/PR news, collabs, and industry shifts.
 {ad_ctx}
-
+{rss_block}
 Previous Canada Market baseline (keep unchanged unless a brand-new verified Canadian filing or store count update was published):
 {json.dumps(prev_ca, ensure_ascii=False)}
 
@@ -190,25 +304,49 @@ Return STRICT JSON ONLY (no markdown prose outside the JSON object) matching thi
 
 CRITICAL RULES:
 - Never fabricate facts or URLs. If a pillar has no verified recent update, set status="no_major_activity", note="No major new activity detected", items=[].
-- Include 1-3 concrete, verified items per active pillar. Do NOT invent URLs; leave "url" empty if unsure and the script will attach verified Google Search grounding URLs."""
+- Include 1-3 concrete, verified items per active pillar. Set "source_idx" to the matching verified article index (or leave "url" empty if using Search grounding)."""
 
-    text, grounding_sources = call_gemini(prompt, use_search=True)
+
+def research_single_brand(meta: dict, today_str: str, prev_brand: dict | None):
+    global SEARCH_GROUNDING_AVAILABLE
+    ad_ctx = fetch_meta_ads_context(meta["brand"])
+    prev_ca = (prev_brand or {}).get("canada_market", {})
+
+    grounding_sources = []
+    if SEARCH_GROUNDING_AVAILABLE:
+        try:
+            prompt = build_brand_prompt(meta, today_str, prev_ca, ad_ctx, rss_articles=None)
+            text, grounding_sources = call_gemini(prompt, use_search=True)
+        except GroundingQuotaError as exc:
+            print(f"[info] {exc} — switching to live Google News RSS + Free-Tier Gemini mode.", file=sys.stderr)
+            SEARCH_GROUNDING_AVAILABLE = False
+
+    if not SEARCH_GROUNDING_AVAILABLE:
+        rss_articles = gather_rss_sources_for_brand(meta)
+        grounding_sources = [{"title": a["source"], "url": a["url"]} for a in rss_articles]
+        prompt = build_brand_prompt(meta, today_str, prev_ca, ad_ctx, rss_articles=rss_articles)
+        text, _ = call_gemini(prompt, use_search=False)
+
     parsed = extract_json_block(text)
 
-    # Attach strictly verified grounding URLs to every item (never allow fabricated URLs)
+    # Attach strictly verified grounding/RSS URLs to every item (never allow fabricated URLs)
     src_pool = grounding_sources or []
     src_cursor = 0
+    valid_grounding_urls = {s["url"] for s in src_pool}
     for p in PILLARS:
         pillar = parsed.get(p) or {"status": "no_major_activity", "note": "No major new activity detected.", "items": []}
         clean_items = []
         for it in pillar.get("items", []):
             url = (it.get("url") or "").strip()
-            # Only keep URL if it matches a real grounding chunk or Meta Ad Library URL
-            valid_grounding_urls = {s["url"] for s in src_pool}
             if url not in valid_grounding_urls and not url.startswith("https://www.facebook.com/ads/library"):
-                if src_pool:
+                idx = it.get("source_idx")
+                chosen = None
+                if isinstance(idx, int) and 0 <= idx < len(src_pool):
+                    chosen = src_pool[idx]
+                elif src_pool:
                     chosen = src_pool[src_cursor % len(src_pool)]
                     src_cursor += 1
+                if chosen:
                     url = chosen["url"]
                     if not it.get("source_title"):
                         it["source_title"] = chosen["title"]
@@ -297,14 +435,44 @@ def main():
 
     print(f"Starting cloud daily research for {today_str} across 13 competitors...")
     results = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futs = {pool.submit(research_single_brand, m, today_str, prev_by_slug.get(m["slug"])): m for m in BRANDS}
-        for fut in concurrent.futures.as_completed(futs):
-            m = futs[fut]
+
+    # Probe the first brand before fanning out so we detect Paid vs. Free Tier cleanly
+    first = BRANDS[0]
+    try:
+        res = research_single_brand(first, today_str, prev_by_slug.get(first["slug"]))
+        results.append(res)
+        print(f"  [OK] {first['brand']} (mode={'search-grounding' if SEARCH_GROUNDING_AVAILABLE else 'rss+gemini'})")
+    except Exception as exc:
+        print(f"  [FALLBACK] {first['brand']} failed ({exc}); carrying forward prior baseline.", file=sys.stderr)
+        if first["slug"] in prev_by_slug:
+            results.append(prev_by_slug[first["slug"]])
+        else:
+            raise
+
+    remaining = BRANDS[1:]
+    if SEARCH_GROUNDING_AVAILABLE:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            futs = {pool.submit(research_single_brand, m, today_str, prev_by_slug.get(m["slug"])): m for m in remaining}
+            for fut in concurrent.futures.as_completed(futs):
+                m = futs[fut]
+                try:
+                    res = fut.result()
+                    results.append(res)
+                    print(f"  [OK] {m['brand']}")
+                except Exception as exc:
+                    print(f"  [FALLBACK] {m['brand']} failed ({exc}); carrying forward prior baseline.", file=sys.stderr)
+                    if m["slug"] in prev_by_slug:
+                        results.append(prev_by_slug[m["slug"]])
+                    else:
+                        raise
+    else:
+        # Free-tier pacing: sequential with a short delay to stay comfortably under RPM limits
+        for m in remaining:
+            time.sleep(2.5)
             try:
-                res = fut.result()
+                res = research_single_brand(m, today_str, prev_by_slug.get(m["slug"]))
                 results.append(res)
-                print(f"  [OK] {m['brand']}")
+                print(f"  [OK] {m['brand']} (rss+gemini)")
             except Exception as exc:
                 print(f"  [FALLBACK] {m['brand']} failed ({exc}); carrying forward prior baseline.", file=sys.stderr)
                 if m["slug"] in prev_by_slug:

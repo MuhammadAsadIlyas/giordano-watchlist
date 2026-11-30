@@ -11,6 +11,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +20,7 @@ DAILY_DIR = os.path.join(SITE_DIR, "data", "daily")
 MONTHLY_DIR = os.path.join(SITE_DIR, "data", "monthly")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
+FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
 
 
 def resolve_target_month() -> str:
@@ -32,24 +35,48 @@ def resolve_target_month() -> str:
 
 
 def call_gemini_json(prompt: str) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
-    }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]).strip()
-    m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
-    if m:
-        text = m.group(1)
-    return json.loads(text)
+    models = []
+    for m in [GEMINI_MODEL, *FALLBACK_MODELS]:
+        if m and m not in models:
+            models.append(m)
+    last_exc = None
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+        }
+        body = json.dumps(payload).encode("utf-8")
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    data=body,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]).strip()
+                m_obj = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
+                if m_obj:
+                    text = m_obj.group(1)
+                return json.loads(text)
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="ignore")[:800]
+                last_exc = exc
+                print(f"[{model} attempt {attempt+1}/3] Gemini HTTP {exc.code}: {err_body}", file=sys.stderr)
+                if exc.code in (404, 503):
+                    if attempt == 0 and exc.code == 503:
+                        time.sleep(3)
+                        continue
+                    break
+                time.sleep(10 * (attempt + 1))
+            except Exception as exc:
+                last_exc = exc
+                print(f"[{model} attempt {attempt+1}/3] Gemini error: {exc}", file=sys.stderr)
+                time.sleep(4 * (attempt + 1))
+    raise RuntimeError(f"Gemini monthly synthesis failed across {models}: {last_exc}")
 
 
 def main():
