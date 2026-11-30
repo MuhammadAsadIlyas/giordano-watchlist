@@ -17,7 +17,7 @@ SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DAILY_DIR = os.path.join(SITE_DIR, "data", "daily")
 MONTHLY_DIR = os.path.join(SITE_DIR, "data", "monthly")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
 
 
 def resolve_target_month() -> str:
