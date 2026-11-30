@@ -27,12 +27,16 @@ import xml.etree.ElementTree as ET
 SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DAILY_DIR = os.path.join(SITE_DIR, "data", "daily")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
-FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash").strip()
+FALLBACK_MODELS = ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.8-flash"]
 META_AD_LIBRARY_TOKEN = os.environ.get("META_AD_LIBRARY_TOKEN", "").strip()
 
 # Flipped to False automatically if the API key is on Free Tier (0 quota for Google Search grounding)
 SEARCH_GROUNDING_AVAILABLE = True
+# Models that hit daily quota (RPD) or 404 during this run are skipped immediately for remaining brands
+EXHAUSTED_MODELS = set()
+# Models currently returning 503 high demand are pushed to the back of the list
+DEGRADED_MODELS = set()
 
 PILLARS = [
     "social_media",
@@ -105,12 +109,16 @@ class GroundingQuotaError(RuntimeError):
 
 def get_model_candidates():
     seen = set()
-    models = []
+    healthy = []
+    degraded = []
     for m in [GEMINI_MODEL, *FALLBACK_MODELS]:
-        if m and m not in seen:
+        if m and m not in seen and m not in EXHAUSTED_MODELS:
             seen.add(m)
-            models.append(m)
-    return models
+            if m in DEGRADED_MODELS:
+                degraded.append(m)
+            else:
+                healthy.append(m)
+    return healthy + degraded
 
 
 def fetch_google_news_rss(query: str, gl: str = "US", limit: int = 8) -> list:
@@ -161,7 +169,9 @@ def gather_rss_sources_for_brand(meta: dict) -> list:
     ]
     seen_titles = set()
     articles = []
-    for q, gl, lim in queries:
+    for idx_q, (q, gl, lim) in enumerate(queries):
+        if idx_q > 0:
+            time.sleep(0.6)
         for art in fetch_google_news_rss(q, gl=gl, limit=lim):
             key = re.sub(r"\W+", "", art["title"].lower())[:60]
             if key and key not in seen_titles:
@@ -203,22 +213,28 @@ def call_gemini(prompt: str, use_search: bool = True, retries: int = 3):
             except urllib.error.HTTPError as exc:
                 err_body = exc.read().decode("utf-8", errors="ignore")[:800]
                 last_exc = exc
-                print(f"[{model} attempt {attempt+1}/{retries}] Gemini HTTP {exc.code}: {err_body}", file=sys.stderr)
+                print(f"[{model} attempt {attempt+1}/{retries}] Gemini HTTP {exc.code}: {err_body}", file=sys.stderr, flush=True)
                 # Free-tier keys return immediate 429 on google_search grounding; fail fast to RSS fallback
                 if exc.code == 429 and use_search:
                     raise GroundingQuotaError(f"Search grounding quota exceeded on {model}")
-                # Model retired/unavailable -> switch immediately to next fallback model
-                if exc.code in (404, 503):
-                    if attempt == 0 and exc.code == 503:
-                        time.sleep(3)
+                if exc.code == 404:
+                    EXHAUSTED_MODELS.add(model)
+                    break
+                if exc.code == 503:
+                    DEGRADED_MODELS.add(model)
+                    if attempt == 0:
+                        time.sleep(2)
                         continue
                     break
                 if exc.code == 429:
-                    if "limit: 0" in err_body:
+                    lower_err = err_body.lower()
+                    if "limit: 0" in lower_err or "per day" in lower_err or "requests per day" in lower_err:
+                        EXHAUSTED_MODELS.add(model)
+                        print(f"  Daily/zero quota on {model}; marking exhausted and switching models.", file=sys.stderr, flush=True)
                         break
                     # Respect RPM limit on free tier before retrying or trying next model
-                    wait = 15 * (attempt + 1)
-                    print(f"  Rate limited (429); sleeping {wait}s...", file=sys.stderr)
+                    wait = 12 * (attempt + 1)
+                    print(f"  Rate limited (429 RPM); sleeping {wait}s...", file=sys.stderr, flush=True)
                     time.sleep(wait)
                     continue
                 wait = 4 * (attempt + 1)
@@ -226,9 +242,9 @@ def call_gemini(prompt: str, use_search: bool = True, retries: int = 3):
             except (urllib.error.URLError, KeyError, TimeoutError) as exc:
                 last_exc = exc
                 wait = 4 * (attempt + 1)
-                print(f"[{model} attempt {attempt+1}/{retries}] Gemini error: {exc}; sleeping {wait}s", file=sys.stderr)
+                print(f"[{model} attempt {attempt+1}/{retries}] Gemini error: {exc}; sleeping {wait}s", file=sys.stderr, flush=True)
                 time.sleep(wait)
-        print(f"[info] Switching from {model} to next fallback model...", file=sys.stderr)
+        print(f"[info] Switching from {model} to next fallback model...", file=sys.stderr, flush=True)
 
     raise RuntimeError(f"Gemini API call failed across models {models}: {last_exc}")
 

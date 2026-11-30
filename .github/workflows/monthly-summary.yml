@@ -37,7 +37,7 @@ jobs:
       - name: Compile High-Level Month-End Executive Summary
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
           TARGET_MONTH: ${{ github.event.inputs.target_month }}
         run: |
           python3 scripts/cloud_monthly_summary.py
