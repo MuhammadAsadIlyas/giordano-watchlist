@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-11-26T19:51:21.993794+00:00",
-  "latest_date": "2026-11-26",
+  "updated_at": "2026-12-01T00:00:19.836724+00:00",
+  "latest_date": "2026-11-30",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "week_label": "Week of Nov 30 – Dec 06, 2026",
+      "file": "data/daily/2026-11-30.json",
+      "brands_count": 13,
+      "citations_count": 93,
+      "avg_promo": 4.54,
+      "avg_social": 3.92,
+      "avg_sentiment": 4.08,
+      "headline": "Competitors dominate the Cyber Week landscape with aggressive 30-50% markdowns and high-profile celebrity capsules, forcing Giordano to pivot toward refined heritage knitwear, quiet luxury essentials, and smart-casual bundled promotions to capture holiday shoppers."
+    },
     {
       "date": "2026-11-26",
       "month": "2026-11",
