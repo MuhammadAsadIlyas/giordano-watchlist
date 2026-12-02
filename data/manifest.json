@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-01T05:44:33.281866+00:00",
-  "latest_date": "2026-12-01",
+  "updated_at": "2026-12-02T13:02:46.884752+00:00",
+  "latest_date": "2026-12-02",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-02",
+      "month": "2026-12",
+      "week_label": "Week of Nov 30 – Dec 06, 2026",
+      "file": "data/daily/2026-12-02.json",
+      "brands_count": 13,
+      "citations_count": 84,
+      "avg_promo": 4.38,
+      "avg_social": 3.92,
+      "avg_sentiment": 4.0,
+      "headline": "Post-Black Friday retail is dominated by aggressive discounting and regional flagship expansions, requiring Giordano to pivot toward non-discounted value, longevity, and smart-casual layering."
+    },
     {
       "date": "2026-12-01",
       "month": "2026-12",
