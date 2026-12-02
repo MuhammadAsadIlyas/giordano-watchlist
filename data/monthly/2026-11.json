@@ -1,107 +1,86 @@
 {
   "month": "2026-11",
   "label": "November 2026",
-  "status": "preliminary",
-  "status_note": "Month-to-date executive preview seeded from Nov 26 baseline. Full month-end highlight rollup auto-finalizes on Nov 30, 2026.",
-  "days_covered": 1,
-  "date_range": "Nov 26, 2026 (Baseline)",
-  "executive_headline": "Peak Q4 promotional divergence: luxury-adjacent leaders protected 30–40% pricing floors and expanded Asia flagships while mass/heritage peers leaned into 50–70% Black Friday depth amid rising shopper scrutiny over synthetic fabric downgrades.",
+  "status": "final",
+  "status_note": "Finalized month-end executive rollup compiled automatically from 2 archived daily briefings.",
+  "days_covered": 2,
+  "date_range": "2026-11-26 to 2026-11-30",
+  "executive_headline": "November 2026 closed with a high-stakes Black Friday and Cyber Week landscape, characterized by disciplined 30-40% luxury tier markdowns sitting alongside aggressive 50-70% mass-market promotions.",
   "kpis": [
     {
       "label": "Avg. Promo Intensity",
-      "value": "4.08 / 5",
-      "sub": "Peak Black Friday / Cyber Week"
+      "value": "4.31 / 5",
+      "sub": "Across 2 daily snapshots"
     },
     {
       "label": "Avg. Social Velocity",
-      "value": "4.23 / 5",
-      "sub": "Holiday campaigns & pop-ups"
+      "value": "4.08 / 5",
+      "sub": "Campaign & creator tempo"
     },
     {
       "label": "Avg. Community Sentiment",
-      "value": "3.15 / 5",
-      "sub": "Material & exclusion friction"
+      "value": "3.62 / 5",
+      "sub": "Shopper & forum pulse"
     },
     {
-      "label": "Leading Growth Region",
+      "label": "Leading Growth Vector",
       "value": "Asia-Pacific",
-      "sub": "RL +28% · ANF/Hollister +24%"
+      "sub": "+24% to +28% YoY expansion led by regional flagships, localized pop-ups, and sport-culture collaborations."
     }
   ],
   "top_themes": [
     {
       "category": "Pricing & Margin",
-      "title": "Two-Tier Black Friday Strategy",
-      "summary": "Aspirational peers (Ralph Lauren 30%, Massimo Dutti 40%, Aritzia 20–40% outerwear) guarded AUR and gross margins, whereas Roots, H&M, and American Eagle pushed 50–70% sitewide/tiered cuts."
+      "title": "Bifurcated Holiday Discounting",
+      "summary": "Brands sharply split between preserving gross margins via disciplined 30-40% caps (Ralph Lauren, Massimo Dutti) and aggressive clearance velocity up to 50-70% (H&M, American Eagle, Roots) to capture value-driven shoppers. Promotional intensity averaged 4.31 out of 5 across the market."
     },
     {
       "category": "Product & Sentiment",
-      "title": "Natural-Fiber Trust Gap Opens for Giordano",
-      "summary": "Recurring Reddit and TikTok pushback targeted synthetic blends (polyester knits, synthetic down alternatives) across UNIQLO, Zara, H&M, AE, and RW & Co—creating white space for Giordano's down outerwear and natural fibers."
+      "title": "Quiet Luxury & High-Fashion Crossovers",
+      "summary": "Consumer demand concentrated on elevated heritage knitwear, structured outerwear, and tactile cold-weather tech (HEATTECH, fleece, cashmere). High-profile designer collaborations (UNIQLO x Cecilie Bahnsen, Zara x Kolor) successfully elevated brand equity despite rising consumer pushback against synthetic blends."
     },
     {
-      "category": "Regional Expansion",
-      "title": "Asia-Pacific Flagships & Hospitality Retail Surge",
-      "summary": "Lacoste (Clubhouse Seongsu + Café Lacoste), Massimo Dutti (900 sqm Shanghai), Ralph Lauren (Singapore/Sydney Holiday Experiences), and Banana Republic (Osaka) anchored physical growth in Asia."
-    },
-    {
-      "category": "Operations & Tech",
-      "title": "Tariff Re-Routing, Unified Fintech & AI Supply Chains",
-      "summary": "Aritzia moved US fulfillment to Ohio post-de minimis, Roots standardized NA stores/web on Adyen + Klarna, and Inditex/H&M backed multi-hundred-million supplier decarbonization funds."
-    },
-    {
-      "category": "Marketing & Risk",
-      "title": "Micro-Creator Entertainment vs. Ad Backlash",
-      "summary": "Narrative social series (Banana Republic) and micro-creator hubs (Hollister) outperformed legacy ads, while Mango faced UK ASA body-standard complaints and H&M battled AI-generated scam ads."
+      "category": "Marketing & Audience",
+      "title": "Experiential Pop-Ups & Creator Ecosystems",
+      "summary": "Foot traffic and digital engagement surged through immersive physical experiences (Lacoste Seongsu, Ralph Lauren holiday pop-ups, Guinness Tiny Pub) and always-on K-pop/TikTok creator partnerships. Community sentiment remained stable at a 3.62 monthly average, anchored by strong millennial and Gen Z conversions."
     }
   ],
   "brand_movers": {
     "highest_momentum": [
       {
-        "brand": "Ralph Lauren",
-        "reason": "Q2 FY27 beat ($2.19B, +28% Asia), ~70% gross margins, 7+ global Holiday Experience pop-ups."
-      },
-      {
-        "brand": "Hollister",
-        "reason": "ANF Q3 beat with Hollister +11% YoY, APAC +24%, and new Nov Creator Community Hub."
+        "brand": "Mango",
+        "reason": "Generated massive viral fashion momentum and 70s trend influence after celebrity sightings like Bella Hadid in Aspen wearing its faux-fur coat."
       },
       {
         "brand": "Lacoste",
-        "reason": "Clubhouse Seongsu + Café Lacoste Seoul launch, Godzilla-0.0 drop, and F1 Pierre Gasly onboarding."
+        "reason": "Successfully rejuvenated millennial and Gen Z appeal by blending sport-heritage tennis-core with pop-culture capsules, F1 ambassadors, and Seoul flagships."
       }
     ],
     "heaviest_discounting": [
       {
         "brand": "H&M",
-        "reason": "Up to 50%–70% off Black Friday / Cyber Week starting Nov 26 early access."
+        "reason": "Drove aggressive early-access Black Friday and Cyber Week markdowns of up to 50-70% off to clear mass-market inventory."
       },
       {
         "brand": "Roots",
-        "reason": "Up to 60% off + extra 30% select styles post-Oct 26 go-private close."
-      },
-      {
-        "brand": "American Eagle",
-        "reason": "40%–50% off sitewide and all jeans + up to 70% clearance."
+        "reason": "Leveraged deep seasonal promotions up to 60% off plus an extra 30% alongside a go-private transition and omnichannel payment rollout."
       }
     ],
     "watch_risks": [
       {
-        "brand": "Mango",
-        "reason": "Late-Nov UK ASA complaints & disabled TikTok comments on 'Last Night' holiday campaign."
-      },
-      {
         "brand": "Banana Republic",
-        "reason": "Q3 net/comp sales dipped 3% on women's fall assortment & warm weather despite strong creative."
+        "reason": "Navigates a 3% Q3 sales dip and broader Gap Inc. weakness despite strong TikTok marketing and deep holiday promotions."
       },
       {
-        "brand": "UNIQLO & Zara",
-        "reason": "Vocal community criticism over synthetic blends (UNIQLO) and Black Friday app crashes (Zara)."
+        "brand": "Mango",
+        "reason": "Faced UK ASA scrutiny over body standards in holiday advertising, threatening brand trust among younger demographics."
       }
     ]
   },
   "giordano_executive_priorities": [
-    "Hold mid-luxury AUR discipline in Q4: replace blanket 50%+ cuts with tiered bundles and high-utility GWPs.",
-    "Lead winter creative with verified Goose/Duck Down & 100% natural-fiber durability to capture fast-fashion defectors.",
-    "Pair Canada/Asia winter retail with localized community pop-ups and stress-tested mobile checkout + BNPL."
+    "Anchor holiday assortments in refined heritage knitwear, quiet luxury essentials, and tactile cold-weather fabrics to capture mature shoppers.",
+    "Deploy smart-casual bundled promotions and targeted value bundles rather than engaging in destructive margin-eroding sitewide clearance.",
+    "Elevate brand storytelling through experiential retail concepts and regional lifestyle collaborations rather than relying solely on price-driven discounts.",
+    "Optimize digital checkout friction points and ensure high-velocity inventory allocation across core staples to maximize conversion during peak retail windows."
   ]
 }

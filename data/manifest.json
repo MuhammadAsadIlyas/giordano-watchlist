@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:02:46.884752+00:00",
+  "updated_at": "2026-12-02T13:14:55.146406+00:00",
   "latest_date": "2026-12-02",
   "latest_month": "2026-11",
   "daily": [
@@ -56,10 +56,10 @@
     {
       "month": "2026-11",
       "label": "November 2026",
-      "status": "preliminary",
+      "status": "final",
       "file": "data/monthly/2026-11.json",
-      "days_covered": 1,
-      "executive_headline": "Peak Q4 promotional divergence: luxury-adjacent leaders protected 30–40% pricing floors and expanded Asia flagships while mass/heritage peers leaned into 50–70% Black Friday depth amid rising shopper scrutiny over synthetic fabric downgrades."
+      "days_covered": 2,
+      "executive_headline": "November 2026 closed with a high-stakes Black Friday and Cyber Week landscape, characterized by disciplined 30-40% luxury tier markdowns sitting alongside aggressive 50-70% mass-market promotions."
     }
   ]
 }
