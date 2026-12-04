@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-03T17:16:09.931371+00:00",
-  "latest_date": "2026-12-03",
+  "updated_at": "2026-12-04T22:29:08.349400+00:00",
+  "latest_date": "2026-12-04",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-04",
+      "month": "2026-12",
+      "week_label": "Week of Nov 30 – Dec 06, 2026",
+      "file": "data/daily/2026-12-04.json",
+      "brands_count": 13,
+      "citations_count": 79,
+      "avg_promo": 3.77,
+      "avg_social": 3.62,
+      "avg_sentiment": 3.69,
+      "headline": "Competitors leverage quiet luxury, high-fill outerwear, and tailored workwear coming out of Cyber Week, creating an immediate window for Giordano to capture premium casual demand across Asia and North America."
+    },
     {
       "date": "2026-12-03",
       "month": "2026-12",
