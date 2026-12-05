@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-04T22:29:08.349400+00:00",
-  "latest_date": "2026-12-04",
+  "updated_at": "2026-12-05T22:17:51.029142+00:00",
+  "latest_date": "2026-12-05",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-05",
+      "month": "2026-12",
+      "week_label": "Week of Nov 30 – Dec 06, 2026",
+      "file": "data/daily/2026-12-05.json",
+      "brands_count": 13,
+      "citations_count": 80,
+      "avg_promo": 3.77,
+      "avg_social": 3.54,
+      "avg_sentiment": 3.69,
+      "headline": "As global rivals drive peak Cyber Week volume through quiet-luxury positioning, outerwear promos, and youth repositioning, Giordano must aggressively leverage its premium fabrications and accessible smart-casual suiting across North America and Asia."
+    },
     {
       "date": "2026-12-04",
       "month": "2026-12",
