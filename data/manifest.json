@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-05T22:17:51.029142+00:00",
-  "latest_date": "2026-12-05",
+  "updated_at": "2026-12-06T22:20:31.162998+00:00",
+  "latest_date": "2026-12-06",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-06",
+      "month": "2026-12",
+      "week_label": "Week of Nov 30 – Dec 06, 2026",
+      "file": "data/daily/2026-12-06.json",
+      "brands_count": 13,
+      "citations_count": 82,
+      "avg_promo": 3.38,
+      "avg_social": 3.77,
+      "avg_sentiment": 3.77,
+      "headline": "Competitors aggressively leverage post-Cyber promotions and store expansions, creating a prime window for Giordano to capture value-conscious shoppers through premium everyday essentials and smart-casual bundles."
+    },
     {
       "date": "2026-12-05",
       "month": "2026-12",
