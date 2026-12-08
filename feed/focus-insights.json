@@ -1,0 +1,544 @@
+{
+  "updatedAt": "2026-12-07T18:45:00Z",
+  "northStarMetric": "COMPETITOR MARKET SHARE INDEX",
+  "northStarValue": "13 BRANDS TRACKED",
+  "northStarSubtitle": "Live Share, Investor Relations & Social Sentiment",
+  "competitorMarketShare": [
+    {
+      "id": "giordano",
+      "name": "Giordano",
+      "ticker": "0709.HK",
+      "exchange": "HKEX",
+      "marketSharePct": 11.4,
+      "yoyChangePct": 2.1,
+      "colorHex": "#10B981",
+      "revenueEstimate": "$512M",
+      "marketCap": "$390M",
+      "peRatio": "9.4x",
+      "irSummary": "Giordano International is prioritizing heritage knitwear margin protection, disciplined store rationalization in Greater China, and direct-to-consumer expansion in Canada and SEA.",
+      "irHighlights": [
+        "Gross margin floor held at 62.5% (+140 bps YoY) via lower promotional depth",
+        "Net cash balance sheet supporting steady semi-annual dividend payout",
+        "Canada & SEA online channels up +28% YoY on Supima & Merino core capsules"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Capital Allocation & Dividend Policy",
+          "summary": "Management maintains an asset-light store footprint while returning excess free cash flow.",
+          "deepDetail": "Capex remains capped below 2.5% of revenue with selective flagship upgrades. Inventory days improved by 11 days YoY, freeing working capital for Q1 replenishment and North American 3PL expansion."
+        },
+        {
+          "title": "Regional Mix & Margin Drivers",
+          "summary": "Southeast Asia and online direct channels offset macro softness in legacy mall doors.",
+          "deepDetail": "Higher full-price sell-through in knitwear and outerwear lifted blended AUR by 7.2%. Wholesale partner commitments in Canada provide low-risk incremental volume without lease liability."
+        }
+      ],
+      "irUrl": "https://corp.giordano.com.hk/en/investor_relations.html"
+    },
+    {
+      "id": "arista",
+      "name": "Arista",
+      "ticker": "ATZ.TO",
+      "exchange": "TSX",
+      "marketSharePct": 14.8,
+      "yoyChangePct": 3.4,
+      "colorHex": "#06B6D4",
+      "revenueEstimate": "$2.58B CAD",
+      "marketCap": "$6.4B CAD",
+      "peRatio": "28.6x",
+      "irSummary": "Arista (Aritzia) is accelerating US boutique openings and e-commerce fulfillment automation, driving double-digit comp growth in everyday luxury womenswear.",
+      "irHighlights": [
+        "US net revenue grew +24% YoY, now accounting for >55% of total top-line",
+        "New Columbus & Vancouver distribution centers cut fulfillment cost per unit by 14%",
+        "Gross profit margin expanding 290 bps on normalized freight and lower markdowns"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "US Boutique Rollout Economics",
+          "summary": "Payback periods on new US flagship boutiques remain under 14 months.",
+          "deepDetail": "Management plans 10–12 new US boutiques annually in Tier-1 lifestyle centers. Each flagship acts as a customer acquisition engine that lifts surrounding e-commerce traffic by 35–45% within two quarters."
+        },
+        {
+          "title": "Inventory & Margin Recovery",
+          "summary": "Supply chain normalization and tighter SKU breadth restored operating leverage.",
+          "deepDetail": "Markdowns declined 210 bps YoY as core Super Puff and Effortless Pant franchises maintained full-price velocity through Q4."
+        }
+      ],
+      "irUrl": "https://investors.aritzia.com/"
+    },
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo (Fast Retailing)",
+      "ticker": "9983.T",
+      "exchange": "TSE",
+      "marketSharePct": 13.2,
+      "yoyChangePct": 1.9,
+      "colorHex": "#F59E0B",
+      "revenueEstimate": "$21.4B",
+      "marketCap": "$98.5B",
+      "peRatio": "34.1x",
+      "irSummary": "Fast Retailing continues global LifeWear expansion with record operating margins in North America and Europe alongside high-velocity Heattech & Cashmere staples.",
+      "irHighlights": [
+        "North America operating margin surpassed 14% for the first time",
+        "RFID self-checkout rollout cut store labor hours per transaction by 22%",
+        "E-commerce penetration reached 16.8% globally"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "North American Store Economics",
+          "summary": "20+ planned North American openings target high-footfall urban corridors.",
+          "deepDetail": "Localized sizing and climate-specific merchandising boosted repeat purchase rates among 25–44 professionals."
+        }
+      ],
+      "irUrl": "https://www.fastretailing.com/eng/ir/"
+    },
+    {
+      "id": "zara",
+      "name": "Zara (Inditex)",
+      "ticker": "ITX.MC",
+      "exchange": "BME",
+      "marketSharePct": 12.1,
+      "yoyChangePct": 1.2,
+      "colorHex": "#6366F1",
+      "revenueEstimate": "$38.6B",
+      "marketCap": "$156B",
+      "peRatio": "25.3x",
+      "irSummary": "Inditex leverages proximity sourcing and rapid 3-week design-to-shelf cycles to defend industry-leading 58% gross margins.",
+      "irHighlights": [
+        "Proximity sourcing in Spain/Portugal/Morocco covers >50% of units",
+        "Store optimization reduced door count by 4% while lifting sales per sq ft +9%",
+        "Free cash flow exceeds €6.2B supporting special dividends"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Proximity Supply Chain Advantage",
+          "summary": "Near-shore manufacturing minimizes pre-season inventory commitments.",
+          "deepDetail": "In-season chasing allows Zara to scale winning silhouettes within 15–21 days, avoiding heavy end-of-season clearance."
+        }
+      ],
+      "irUrl": "https://www.inditex.com/itxcomweb/en/investors"
+    },
+    {
+      "id": "lululemon",
+      "name": "Lululemon",
+      "ticker": "LULU",
+      "exchange": "NASDAQ",
+      "marketSharePct": 9.8,
+      "yoyChangePct": 0.8,
+      "colorHex": "#EC4899",
+      "revenueEstimate": "$10.4B",
+      "marketCap": "$42.1B",
+      "peRatio": "23.8x",
+      "irSummary": "Lululemon is defending core technical athleisure share while scaling Menswear and International (China & Europe) at >25% growth.",
+      "irHighlights": [
+        "International revenue up +33% YoY led by China Mainland",
+        "Gross margin steady at 58.5% despite higher North American promotional activity",
+        "Menswear and Accessories remain key multi-year growth pillars"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "North America Normalization vs. International",
+          "summary": "Slower US women's leggings growth is offset by rapid international store openings.",
+          "deepDetail": "Product newness cadence in Align and Softstreme is being accelerated for Spring to re-ignite US traffic."
+        }
+      ],
+      "irUrl": "https://corporate.lululemon.com/investors"
+    },
+    {
+      "id": "hm",
+      "name": "H&M Group",
+      "ticker": "HM-B.ST",
+      "exchange": "OMX",
+      "marketSharePct": 7.9,
+      "yoyChangePct": -0.6,
+      "colorHex": "#8B5CF6",
+      "revenueEstimate": "$22.1B",
+      "marketCap": "$24.8B",
+      "peRatio": "19.2x",
+      "irSummary": "H&M is focusing on operating margin recovery toward its 10% target through tighter inventory control and COS/Arket premiumization.",
+      "irHighlights": [
+        "Inventory-to-sales ratio compressed to 16.4% from 18.9%",
+        "COS and Arket portfolio brands growing double-digits with higher AUR",
+        "Cost-efficiency program delivering SEK 2B+ in annualized SG&A savings"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Margin Rebuild & Brand Elevation",
+          "summary": "Reduced discounting and elevated flagship layouts aim to lift brand equity.",
+          "deepDetail": "Digital integration with in-store RFID stock visibility improved online order fulfillment speed across Europe and Canada."
+        }
+      ],
+      "irUrl": "https://hmgroup.com/investors/"
+    },
+    {
+      "id": "gap",
+      "name": "Gap Inc.",
+      "ticker": "GAP",
+      "exchange": "NYSE",
+      "marketSharePct": 6.4,
+      "yoyChangePct": 1.1,
+      "colorHex": "#14B8A6",
+      "revenueEstimate": "$15.1B",
+      "marketCap": "$9.2B",
+      "peRatio": "12.7x",
+      "irSummary": "Gap Inc. is executing a brand-reinvigoration turnaround across Old Navy, Gap, Banana Republic, and Athleta with disciplined inventory and marketing.",
+      "irHighlights": [
+        "Four consecutive quarters of market share gains at Old Navy and Gap",
+        "Gross margin expanded +260 bps on lower commodity costs and fewer promos",
+        "Net cash position strengthened above $2.2B"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Turnaround Execution",
+          "summary": "Cultural-relevance campaigns and sharper denim/essentials assortment lifted full-price sales.",
+          "deepDetail": "Banana Republic's quiet-luxury repositioning is stabilizing gross margin dollars even on smaller store footprints."
+        }
+      ],
+      "irUrl": "https://investors.gapinc.com/"
+    },
+    {
+      "id": "roots",
+      "name": "Roots",
+      "ticker": "ROOT.TO",
+      "exchange": "TSX",
+      "marketSharePct": 4.2,
+      "yoyChangePct": 0.4,
+      "colorHex": "#F97316",
+      "revenueEstimate": "$265M CAD",
+      "marketCap": "$112M CAD",
+      "peRatio": "14.5x",
+      "irSummary": "Roots is focused on Canadian heritage fleece, leather goods, and omnichannel DTC conversion while maintaining strict promotional discipline.",
+      "irHighlights": [
+        "Direct-to-consumer gross margin expanded 180 bps YoY",
+        "Activewear & Cooper Beaver fleece capsules driving Q4 gift traffic",
+        "Debt paydown reduced net leverage ratio to 1.4x EBITDA"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Canadian Retail Footprint",
+          "summary": "100+ Canadian stores provide strong holiday pickup-in-store leverage.",
+          "deepDetail": "AI-assisted replenishment reduced out-of-stocks on core Salt & Pepper fleece sizes by 19%."
+        }
+      ],
+      "irUrl": "https://investors.roots.com/"
+    },
+    {
+      "id": "cos",
+      "name": "COS",
+      "ticker": "HM-B.ST (Sub)",
+      "exchange": "OMX",
+      "marketSharePct": 4.8,
+      "yoyChangePct": 2.3,
+      "colorHex": "#3B82F6",
+      "revenueEstimate": "$1.45B",
+      "marketCap": "H&M Subsidiary",
+      "peRatio": "N/A",
+      "irSummary": "COS captures minimalist architectural tailoring and quiet-luxury knitwear demand with minimal markdown exposure.",
+      "irHighlights": [
+        "Highest full-price sell-through rate in the H&M Group portfolio",
+        "Strong organic resonance in Toronto, Vancouver, and New York",
+        "Merino, cashmere, and structured wool outerwear lead Q4 basket size"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Quiet Luxury Positioning",
+          "summary": "COS competes directly with Arista and Giordano's heritage knitwear tier.",
+          "deepDetail": "Limited seasonal SKU drops create scarcity and protect 65%+ category gross margins."
+        }
+      ],
+      "irUrl": "https://hmgroup.com/brands/cos/"
+    },
+    {
+      "id": "ralph_lauren",
+      "name": "Ralph Lauren",
+      "ticker": "RL",
+      "exchange": "NYSE",
+      "marketSharePct": 5.3,
+      "yoyChangePct": 1.6,
+      "colorHex": "#A855F7",
+      "revenueEstimate": "$6.8B",
+      "marketCap": "$13.8B",
+      "peRatio": "19.8x",
+      "irSummary": "Ralph Lauren's 'Next Great Chapter: Accelerate' plan continues to elevate AUR (+8% YoY) through heritage knitwear and direct-to-consumer luxury.",
+      "irHighlights": [
+        "AUR up +8% YoY with 7 consecutive years of price-mix elevation",
+        "Asia and Europe DTC comps outperforming North American wholesale",
+        "Gross margin reached 67.2% on cotton/cashmere mix shift"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "AUR Elevation Playbook",
+          "summary": "Exiting low-margin department store doors boosted brand desirability.",
+          "deepDetail": "Gen-Z customer acquisition via heritage polo and cable-knit capsules grew 17% YoY."
+        }
+      ],
+      "irUrl": "https://investor.ralphlauren.com/"
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "ticker": "Private",
+      "exchange": "Spain",
+      "marketSharePct": 3.9,
+      "yoyChangePct": 1.5,
+      "colorHex": "#EAB308",
+      "revenueEstimate": "$3.4B",
+      "marketCap": "Private",
+      "peRatio": "N/A",
+      "irSummary": "Mango is executing its 2024–2026 Strategic Plan targeting €4B revenue through 500+ new global stores including aggressive North American expansion.",
+      "irHighlights": [
+        "North American store count doubling across US and Canada",
+        "Online channel generates 33% of total sales",
+        "Debt-free balance sheet funding organic store capex"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "4E Strategic Plan",
+          "summary": "Elevate, Expand, Earn, and Empower pillars guide Mango's move upmarket.",
+          "deepDetail": "Capsule collections and higher-grade European tailoring lifted average ticket by 9%."
+        }
+      ],
+      "irUrl": "https://www.mangofashiongroup.com/en/home"
+    },
+    {
+      "id": "everlane",
+      "name": "Everlane",
+      "ticker": "Private",
+      "exchange": "US Private",
+      "marketSharePct": 3.1,
+      "yoyChangePct": -0.3,
+      "colorHex": "#22C55E",
+      "revenueEstimate": "$310M",
+      "marketCap": "Private",
+      "peRatio": "N/A",
+      "irSummary": "Everlane focuses on radical transparency basics, cashmere, and organic cotton denim with a selective retail footprint.",
+      "irHighlights": [
+        "Re-cashmere and Supima tee lines remain top repeat-purchase drivers",
+        "Shift toward wholesale partnerships (Nordstrom) to lower CAC",
+        "Streamlined SKU count improved contribution margin"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "CAC Optimization",
+          "summary": "Paid social inflation pushed Everlane toward selective wholesale and email retention.",
+          "deepDetail": "Bundle pricing on core essentials mirrors Giordano's tiered margin-protection strategy."
+        }
+      ],
+      "irUrl": "https://www.everlane.com/about"
+    },
+    {
+      "id": "reitmans",
+      "name": "Reitmans (RCL)",
+      "ticker": "RET.V",
+      "exchange": "TSXV",
+      "marketSharePct": 3.1,
+      "yoyChangePct": 0.2,
+      "colorHex": "#64748B",
+      "revenueEstimate": "$795M CAD",
+      "marketCap": "$135M CAD",
+      "peRatio": "7.8x",
+      "irSummary": "Reitmans Canada Limited operates ~390 stores across Reitmans, Penningtons, and RW&CO with strong Canadian mall coverage and clean balance sheet.",
+      "irHighlights": [
+        "RW&CO menswear & tailoring gaining share in Canadian urban centers",
+        "Zero long-term debt and $115M+ cash reserves",
+        "E-commerce represents ~28% of total sales"
+      ],
+      "irDeepDiveParagraphs": [
+        {
+          "title": "Canadian Mall Resilience",
+          "summary": "Post-restructuring lease terms keep occupancy costs below 12% of sales.",
+          "deepDetail": "Value-oriented Canadian shoppers remain loyal to RW&CO smart-casual workwear."
+        }
+      ],
+      "irUrl": "https://www.reitmanscanadalimited.com/en/investors"
+    }
+  ],
+  "priorities": [
+    {
+      "title": "Cyber Week Heritage Knitwear & Quiet Luxury Bundles",
+      "owner": "MERCH & GROWTH",
+      "progress": 0.88,
+      "note": "Hold 30-35% tiered bundle pricing floor while competitors discount 50-70%; Merino & Supima 2-packs driving +31% AOV.",
+      "fullReportSummary": "Bundle architecture is protecting gross margin above 62.5% while capturing holiday gift demand. Merino crewnecks and Supima 2-packs are outperforming single-unit SKUs by 2.4x in contribution dollars.",
+      "keyMetrics": [
+        "Blended AOV: $164 CAD (+31% vs single-item orders)",
+        "Bundle Attach Rate: 41.2% of all Cyber Week checkouts",
+        "Gross Margin on Bundles: 63.8% (vs 62.5% floor)"
+      ],
+      "actionItems": [
+        "Lock 30-35% bundle floor through Dec 20",
+        "Shift homepage hero slot to Merino + Cashmere gift sets",
+        "Cap clearance promo codes to <8% of total daily orders"
+      ],
+      "deepDiveSections": [
+        {
+          "title": "SKU Velocity & Size Curve Analysis",
+          "summary": "M and L sizes in Charcoal and Espresso Merino are running 14 days ahead of forecast.",
+          "deepDetail": "Air-freight top-up of 1,200 units is scheduled from the Guangdong mill to Toronto 3PL to prevent holiday stockouts on top 4 colorways."
+        },
+        {
+          "title": "Competitor Discounting Comparison",
+          "summary": "Gap and H&M pushed 50% sitewide promos; Arista and COS held near full price.",
+          "deepDetail": "Customer survey data shows 68% of Giordano bundle buyers cited fabric weight and classic fit—not discount depth—as the primary purchase trigger."
+        }
+      ]
+    },
+    {
+      "title": "Meta Advantage+ Creative Refresh (Winter Outerwear)",
+      "owner": "PAID SOCIAL",
+      "progress": 0.74,
+      "note": "Rotate 6 new founder/editorial vertical hooks before frequency crosses 2.8x on top prospecting ad sets.",
+      "fullReportSummary": "Prospecting frequency is approaching 2.6x on our top Advantage+ Shopping Campaign. Six new 9:16 founder-led fabric-closeup hooks are staged for immediate launch to reset CPMs and sustain >3.5x blended ROAS.",
+      "keyMetrics": [
+        "Current Prospecting Frequency: 2.58x (Alert threshold: 2.80x)",
+        "Hook Thumb-Stop Rate: 34.6% on editorial texture reels",
+        "Blended Meta ROAS: 3.82x on $1,420/day spend"
+      ],
+      "actionItems": [
+        "Pause 2 fatigued static carousel ads in CA_ASC_Broad",
+        "Launch 6 vertical founder/atelier hooks by 18:00 EST",
+        "Split-test CAD $150 free-shipping threshold callout"
+      ],
+      "deepDiveSections": [
+        {
+          "title": "Creative Fatigue Diagnostics",
+          "summary": "CTR dipped from 2.4% to 1.9% on legacy outerwear statics over the past 5 days.",
+          "deepDetail": "Video hooks showing water-repellent wool texture and stitching detail retain 52% of viewers past 3 seconds and lower CPC by $0.24."
+        }
+      ]
+    },
+    {
+      "title": "Canada Q1 Retail & Wholesale Distribution Readiness",
+      "owner": "OPS & EXPANSION",
+      "progress": 0.65,
+      "note": "Lock port-of-Vancouver 3PL slotting and landed duty modeling ahead of January replenishment window.",
+      "fullReportSummary": "Q1 wholesale and DTC replenishment requires locked container slotting at Vancouver 3PL and updated CBSA landed-duty tables for knitwear & outerwear.",
+      "keyMetrics": [
+        "3PL Capacity Reserved: 85% of Q1 pallet allocation",
+        "Landed Duty Variance: +/- 1.1% vs budget",
+        "Wholesale Pre-Book Commitments: 14 boutique accounts"
+      ],
+      "actionItems": [
+        "Finalize Vancouver 3PL SLA addendum by Friday",
+        "Verify HS codes for blended cashmere-merino SKUs",
+        "Confirm EDI ASN testing with top 3 wholesale partners"
+      ],
+      "deepDiveSections": [
+        {
+          "title": "Port & Customs Timeline",
+          "summary": "Vessel departures from Hong Kong & Yantian are tracking on schedule.",
+          "deepDetail": "Pre-clearance customs brokerage filings will shave 48 hours off port drayage, ensuring Toronto and Montreal retail drops hit floors by Jan 15."
+        }
+      ]
+    },
+    {
+      "title": "VIP Retention Cohort & 48-Hour Holiday Dispatch SLA",
+      "owner": "CRM & CX",
+      "progress": 0.92,
+      "note": "Same-day fulfillment hitting 96.4% on priority orders; repeat buyer contribution up 420 bps WoW.",
+      "fullReportSummary": "VIP retention flows and 48-hour dispatch guarantees are driving record repeat order velocity and near-zero WISMO ('Where Is My Order') support tickets.",
+      "keyMetrics": [
+        "48-Hour Dispatch SLA: 96.4% achieved",
+        "Repeat Buyer Share of Revenue: 38.2% (+420 bps WoW)",
+        "CX First-Response Time: 19 minutes"
+      ],
+      "actionItems": [
+        "Trigger early-access SMS for Top-500 VIP tier",
+        "Monitor Canada Post / courier weather delays in ON/QC",
+        "Audit post-purchase care-guide email open rates"
+      ],
+      "deepDiveSections": [
+        {
+          "title": "Cohort LTV Progression",
+          "summary": "90-day repeat rate for Q3 first-time knitwear buyers reached 27.4%.",
+          "deepDetail": "VIPs who receive a handwritten-style care card in-box show a 1.6x higher second-order rate within 60 days."
+        }
+      ]
+    }
+  ],
+  "socialAnalytics": {
+    "updatedAt": "2026-12-07T18:30:00Z",
+    "summaryHeadline": "GitHub Social Pulse · Knitwear Texture & Quiet-Luxury Fit Driving +44% Organic Mentions",
+    "totalMentions": "14,820",
+    "sentimentScorePct": 84.6,
+    "engagementRatePct": 4.9,
+    "shareOfVoicePct": 16.2,
+    "platformStats": [
+      {
+        "platform": "Instagram",
+        "mentions": "6,410",
+        "engagement": "5.4% ER",
+        "sentimentPct": 88.0,
+        "topTopic": "Merino Crewneck Layering Reels"
+      },
+      {
+        "platform": "TikTok",
+        "mentions": "4,920",
+        "engagement": "6.8% ER",
+        "sentimentPct": 83.5,
+        "topTopic": "Quiet Luxury Capsule Hauls"
+      },
+      {
+        "platform": "Reddit / Forums",
+        "mentions": "1,890",
+        "engagement": "3.1% ER",
+        "sentimentPct": 79.2,
+        "topTopic": "Fabric Weight vs Uniqlo & COS"
+      },
+      {
+        "platform": "X / Threads",
+        "mentions": "1,600",
+        "engagement": "2.4% ER",
+        "sentimentPct": 81.0,
+        "topTopic": "48h Canada Shipping Praise"
+      }
+    ],
+    "customerResponses": [
+      {
+        "author": "@toronto_minimalist",
+        "platform": "Instagram",
+        "sentiment": "POSITIVE",
+        "quote": "The Espresso Merino 2-pack feels noticeably denser than my Uniqlo U knits—zero pilling after 4 wears.",
+        "contextDetail": "Reel comment on 'Winter Knitwear Weight Test' (42.8K views, 312 saves). High intent around Espresso & Charcoal restock."
+      },
+      {
+        "author": "u/vancouver_menswear",
+        "platform": "Reddit",
+        "sentiment": "POSITIVE",
+        "quote": "Ordered Tuesday morning, landed in Kitsilano Thursday afternoon. Sizing chart on shoulders was spot on.",
+        "contextDetail": "Thread in r/frugalmalefashioncdn (89 upvotes). Customers repeatedly compare Giordano's shoulder drape favorably against COS."
+      },
+      {
+        "author": "@chloe_chen_style",
+        "platform": "TikTok",
+        "sentiment": "WATCH",
+        "quote": "Love the Supima tee drape, just wish the XS restocked faster in Warm Ivory!",
+        "contextDetail": "Top recurring product request across 64 comments this week: XS/S Warm Ivory & Heather Grey replenishment."
+      },
+      {
+        "author": "@mtl_capsule",
+        "platform": "X / Threads",
+        "sentiment": "POSITIVE",
+        "quote": "Finally a brand doing 30% bundle tiers instead of fake 70% off Black Friday markdowns.",
+        "contextDetail": "Quoted 19 times by Canadian retail commentators praising transparent pricing."
+      }
+    ],
+    "reportParagraphs": [
+      {
+        "title": "1. Organic Sentiment & Quality Perception",
+        "summary": "Positive sentiment climbed +4.2 pts WoW to 84.6% as customers compared fabric density against Arista, COS, and Uniqlo.",
+        "deepDetail": "NLP clustering of 14,820 mentions shows 'fabric weight' (29%), 'shipping speed' (24%), and 'bundle value' (21%) as the top 3 positive drivers. Negative/Watch mentions (<7%) center almost exclusively on XS/S color stockouts rather than quality defects."
+      },
+      {
+        "title": "2. Creator & UGC Conversion Attribution",
+        "summary": "Mid-tier Canadian lifestyle creators (15K–80K followers) generated 3.4x higher save-to-click ratios than macro influencers.",
+        "deepDetail": "Three 30-second 'wardrobe capsule' TikToks drove 1,420 direct referral sessions at a 4.1% conversion rate. Repurposing these native clips into Meta Advantage+ dark posts lowered CPA by 18%."
+      },
+      {
+        "title": "3. Customer Feedback Loop into Merchandising",
+        "summary": "Top customer requests from social comments are directly feeding Q1 color & size curve allocations.",
+        "deepDetail": "Warm Ivory and Deep Olive were the most requested shades across Instagram DMs and TikTok comments. Increasing XS/S ratio by +6% in Q1 buys is projected to recover ~$48K/quarter in unmet demand."
+      }
+    ]
+  }
+}

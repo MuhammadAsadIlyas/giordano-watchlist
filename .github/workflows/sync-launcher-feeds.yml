@@ -1,0 +1,47 @@
+name: Sync CommandLauncher Feeds
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commandos-sync-all-feeds
+  cancel-in-progress: false
+
+jobs:
+  update-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull Live Meta Ads Insights (v21.0)
+        if: ${{ secrets.META_SYSTEM_USER_TOKEN != '' && secrets.META_AD_ACCOUNT_ID != '' }}
+        env:
+          META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+        run: |
+          if [ -f scripts/fetch_meta_pulse.py ]; then
+            python3 scripts/fetch_meta_pulse.py --output feed/meta-pulse.json
+          else
+            python3 github-feed-pipeline/scripts/fetch_meta_pulse.py --output feed/meta-pulse.json
+          fi
+
+      - name: Aggregate Canadian F&B Industry RSS
+        run: |
+          python3 -m pip install feedparser
+          if [ -f scripts/fetch_fnb_canada.py ]; then
+            python3 scripts/fetch_fnb_canada.py --output feed/fnb-canada.json
+          else
+            python3 github-feed-pipeline/scripts/fetch_fnb_canada.py --output feed/fnb-canada.json
+          fi
+
+      - name: Commit Updated Feeds
+        run: |
+          git config user.name "CommandOS Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add feed/*.json
+          git diff --quiet && git diff --staged --quiet || (git pull --rebase --autostash && git commit -m "chore(feed): refresh launcher telemetry [skip ci]" && git push)
