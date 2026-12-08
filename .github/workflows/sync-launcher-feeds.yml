@@ -8,8 +8,9 @@ on:
 permissions:
   contents: write
 
+# Every workflow that writes into feed/ shares one group so pushes never race.
 concurrency:
-  group: commandos-sync-all-feeds
+  group: commandos-feed-writes
   cancel-in-progress: false
 
 jobs:
@@ -18,30 +19,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pull Live Meta Ads Insights (v21.0)
-        if: ${{ secrets.META_SYSTEM_USER_TOKEN != '' && secrets.META_AD_ACCOUNT_ID != '' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # `secrets` is not allowed in a step-level `if:` (that made this workflow invalid).
+      # fetch_meta_pulse.py exits 0 without touching the feed when the secrets are unset.
+      - name: Pull Live Meta Ads Insights (v27.0)
         env:
           META_AD_ACCOUNT_ID: ${{ secrets.META_AD_ACCOUNT_ID }}
           META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
-        run: |
-          if [ -f scripts/fetch_meta_pulse.py ]; then
-            python3 scripts/fetch_meta_pulse.py --output feed/meta-pulse.json
-          else
-            python3 github-feed-pipeline/scripts/fetch_meta_pulse.py --output feed/meta-pulse.json
-          fi
+        run: python3 scripts/fetch_meta_pulse.py --output feed/meta-pulse.json
 
       - name: Aggregate Canadian F&B Industry RSS
+        # A broken RSS source must not block the Meta update from being committed.
+        continue-on-error: true
         run: |
           python3 -m pip install feedparser
-          if [ -f scripts/fetch_fnb_canada.py ]; then
-            python3 scripts/fetch_fnb_canada.py --output feed/fnb-canada.json
-          else
-            python3 github-feed-pipeline/scripts/fetch_fnb_canada.py --output feed/fnb-canada.json
-          fi
+          python3 scripts/fetch_fnb_canada.py --output feed/fnb-canada.json
 
       - name: Commit Updated Feeds
         run: |
           git config user.name "CommandOS Bot"
           git config user.email "bot@users.noreply.github.com"
           git add feed/*.json
-          git diff --quiet && git diff --staged --quiet || (git pull --rebase --autostash && git commit -m "chore(feed): refresh launcher telemetry [skip ci]" && git push)
+          if git diff --staged --quiet; then
+            echo "No feed changes"
+            exit 0
+          fi
+          git commit -m "chore(feed): refresh launcher telemetry [skip ci]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push feed update after 3 attempts"
+          exit 1
