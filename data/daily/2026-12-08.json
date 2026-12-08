@@ -1,0 +1,1271 @@
+{
+  "date": "2026-12-08",
+  "display_date": "Tuesday, December 08, 2026",
+  "event_tag": "Winter Retail & Pre-Holiday Promotional Peak",
+  "headline": "As global retail rivals balance heavy pre-holiday discounting with physical flagship expansions, Giordano must capture mid-luxury demand by positioning natural-fiber knitwear and structured outerwear against fast-fashion synthetic basics.",
+  "citations_count": 51,
+  "unique_urls_count": 31,
+  "fastest_growth_region": "North American Flagship & Boutique Markets",
+  "canada_market_summary": {
+    "total_canada_apparel_market_cad_billions": 39.9,
+    "watchlist_combined_cad_millions": 5150,
+    "watchlist_share_of_canada_pct": 12.9,
+    "rest_of_market_pct": 87.1,
+    "methodology": "Combines reported FY25/FY26 Canadian filings (Aritzia, Reitmans/RW&CO, Roots) with store-footprint and regional-revenue share models for global chains against Canada's ~$39.9B CAD apparel retail market. Updates automatically when new filings or store expansions publish.",
+    "market_size_source_title": "BridgingLocal — Canada Apparel Retail Market ($39.9B CAD)",
+    "market_size_source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnrymL0edJSTYxTSRoR7PPlC5KbSEuNs_Y5O8QKOPX47C8c0ISHj116ulqeDZmFF_lyYqeeM18gKE0vuZ0OE4K0Hlunt4yJ8r-QK3a8d7wzAtZ0J7ZXer2bS0-VRT1d4SBsC7qHI6ILuMtGDb9SldlUryoJyoK5mahzuPO"
+  },
+  "top_takeaways": [
+    {
+      "title": "Counter Synthetic Baselines with Premium Natural Knits",
+      "detail": "Competitors like UNIQLO and Mango are aggressively pushing thermal and synthetic holiday ranges through heavy promotional discounting. Giordano should immediately launch a 'Smart Luxury Heat & Cashmere' campaign highlighting premium merino and natural wool blends at accessible mid-luxury price points."
+    },
+    {
+      "title": "Capture Tailored Workwear and Hero Outerwear Demand",
+      "detail": "Rivals including Aritzia, RW&Co, and Banana Republic are leaning heavily into suiting and outerwear promotions to drive pre-holiday retail momentum. Giordano can deploy a targeted 'Pre-Holiday Premium Outerwear & Smart Tailoring' push featuring high-fill down puffers and sleek coats with guaranteed holiday delivery."
+    },
+    {
+      "title": "Leverage Localized Cultural Capsules and Digital Concierges",
+      "detail": "Heritage powerhouses Ralph Lauren and Lacoste are driving high sentiment through immersive pop-ups and localized cultural collections. Giordano should launch a localized heritage-meets-streetwear capsule alongside interactive digital gift concierges to deliver accessible luxury comfort."
+    },
+    {
+      "title": "Position Luxe Smart-Casuals Against Fast-Fashion Fleece",
+      "detail": "Casual brands like Roots and Hollister are driving Q4 volume with heavy discounts on soft lounge fleece and youth casualwear. Giordano can win over lifestyle shoppers by promoting 'Cozy Premium' merino and extra-fine cotton bundles offering office-to-weekend versatility."
+    },
+    {
+      "title": "Deploy Selective Value-Bundles to Protect Brand Equity",
+      "detail": "With widespread 30-50% off holiday sales sweeping mid-market retailers like American Eagle and Banana Republic, deep sitewide markdowns threaten brand margins. Giordano should launch targeted 30-35% bundle promotions on curated winter essentials rather than broad price slashes to maintain premium positioning while driving volume."
+    }
+  ],
+  "brands": [
+    {
+      "rank": 1,
+      "slug": "lacoste",
+      "brand": "Lacoste",
+      "tier": "premium",
+      "regions_label": "Global (Europe, North America, Asia)",
+      "positioning": "Premium casual / lifestyle",
+      "core_categories": "Polo shirts, casualwear, footwear",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 2,
+      "social_activity_level": 3,
+      "sentiment_score": 4,
+      "promo_short": "Post-holiday promos and active regional collections",
+      "headline_signal": "Lacoste continues to merge its iconic crocodile identity with distinct regional cultural expressions, highlighted by the Club Pilipinas collection.",
+      "marketing_outlook": {
+        "trend_trajectory": "Lacoste leans heavily into lifestyle-infused casualwear, combining heritage sport silhouettes with localized cultural storytelling and creative director Pelagia Kolotouros's design vision.",
+        "audience_shift": "Consumers are increasingly gravitating towards localized, culturally authentic capsule lines and high-profile lifestyle collaborations that elevate classic staples beyond traditional sportswear.",
+        "giordano_play": "Giordano can launch a localized heritage-meets-streetwear capsule featuring regional icons and typography, paired with value-driven bundled polo promotions to capture lifestyle casual shoppers."
+      },
+      "canada_market": {
+        "est_cad_millions": 115,
+        "share_of_watchlist_pct": 2.2,
+        "share_of_canada_total_pct": 0.29,
+        "canada_stores": "~19–20 boutiques/outlets",
+        "basis": "Store & Wholesale Est.",
+        "note": "~19–20 boutiques and outlets across ON, QC, AB, BC plus authorized sports-fashion wholesale.",
+        "source_title": "ScrapeHero — Lacoste Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCOP3nthAcHe5JJ6Y5EkVTAKOOJSrc7XERp61SoXNYJOkFwCG-8T-hsiMbrE4XJ-XiwlxcKY4Jtd1FNxnyUf1jnYBSrOTZMyLGzTxgut1mpAEKJVDn2DTAVjNZaq-oaKyKAsEvA98WoF9SacEHPCmMgQ=="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "Engagement centers on regional lifestyle collections and brand heritage storytelling across international platforms.",
+        "items": [
+          {
+            "summary": "Social platforms highlight the fusion of local Filipino motifs like Jeepneys and Sampaguitas with the classic Lacoste crocodile.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Jeepneys, Sampaguitas, and the Lacoste Crocodile Meet in this Club Pilipinas Collection",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXJCWDExM3JDTjlPcnh4eEp2S1RtVnE4aXRLNHAtdVBMQ01EXzQ3NFoxejdrWXV3QmhhcjllR0s4a0JPSkdVeEc2elRXVUR5d1E3MGRvN0RaMTlNN2dzS1V2TkFYS1BJbjFQaXloektWcjQ2WjRpRlkzN29lcFl4NXRzMA?oc=5"
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Ongoing digital promo code offerings and residual promotional pricing following late-November holiday sales events.",
+        "items": [
+          {
+            "summary": "Aggressive promotional pricing and active promo codes tracked across digital channels following Black Friday and Cyber Monday.",
+            "date_or_window": "Early December 2026",
+            "source_title": "Lacoste promo codes",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnhFMFVyVUsyME05MWFFcFV4NFFsZEVVTExrdjBxQUlfemVqRzIyeWhEdFlQTk9ERlY0dnhlVUJ3TGxpZDc1NVRhenJFa1gzMER6UGNYYnM3dTI4ckU5ZXEtak1kYXJENW44Q2tKdVZKcEZaTm9rYjVQeGRSd3lhb2x3?oc=5"
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Corporate legal milestones protecting brand identity reinforce global market positioning.",
+        "items": [
+          {
+            "summary": "Lacoste secured a historic trademark ruling, successfully outpacing Crocodile International in legal proceedings.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Legal Safari: Lacoste Outpaces Crocodile International In Historic Trademark Ruling",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUU1IV1YwdDFxS0NhWkdncXBYb1lLcDh1bUw3Rk0zejhsdVZrOXhnSDRrWWVwNGFpVUhIV19iQ1pmZnBfcTEzWkNLSGxwUVFSTDFYQTZkYUtfNEljNVJuSnFhQnRmRk5UblZiZ3dWZHpfb1ZQVmNMelpPNkFfNEZ5QW52dmlSQWwxZzBLTFl3Zm9oTTFjeHZUUkxQVWdPY28yYlpTTVNRWlF5WWdUMlU3UndCckthQmtpV0VzNGdSVWhoajZGR0U0OFNHWkFaZ1ptRnM1NzYtbUszclNqS255U013?oc=5"
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Creative direction updates and localized regional capsules drive brand interest.",
+        "items": [
+          {
+            "summary": "The Club Pilipinas collection successfully bridges local Filipino culture with the traditional Lacoste brand identity.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Lacoste’s iconic crocodile meets Filipino icons",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGJEX2xhOHRGeTVlQWU0UXlncnJIVENiMUZoLUdBMFpWNjNnSnVoMXhLYmZnVkRVQVc0cHluWGstSF8xVnpjaGoxNzhXRTlhenJtMl9ZV0Fad2F0eWJ4RU1zb3lfenNmS1VqVHQwbTZZamxpOUVJM18weFNkUnFvMm9pQ0stOVVHa3FaLU5qY3IxSjYtejBNNFVzcDZnUUxIc3ZGbkJsRXJRd0NWb1FidXZ3MDNMYk1xSzlHUWhOSzBVUllzek1R0gHMAUFVX3lxTE1LNm9BdVRnekhHLWNnaFh6RXFaVElsM2dyNV83NWJUOGdKTUk3dXk4Tm1JMVV2TXR2a2pWOU1jS2hkOExLLWhwMTlveWFQV3R0aU1IZDBOWE9FMkFkY2E4TG5Pc2NpcEU3X0FWSDBaRzIwQnp5SDhkOXVBY000eHZSRjdwaFlzcE00LTdSM2drampFTWhBOF9PSlZEWDRudWlXU0RXWTZvM0xOc0RtY1gzTVFVWWZVclJBYUhpb3RmRFhJVDYtblk3NGl4bg?oc=5"
+          },
+          {
+            "summary": "Creative Director Pelagia Kolotouros outlines the ongoing strategic vision and design evolution for Lacoste.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Interview with Pelagia Kolotouros, Creative Director of Lacoste",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN29JN2RaNGUzMkMxczhFbkNTeDNDMmQ4NTd3clhhcFFEX0hRLW1WU3FvMC1LaDYxUmpvUnYxV29hamhPSkNNYU4tUmNxZ1llZXhTUGw4RzNaek5lYlZiV3B1amh0MHRYQ3VqTFBtZTIydFhRdlJpMHVoQ1dHZEJvcGEtbVJ1cXplSV9rNERLMWNacmNCbTdFN1JMUnZlTXJlN2c?oc=5"
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Premium casualwear brands increasingly focus on regional cultural relevance and distinct creative direction.",
+        "items": [
+          {
+            "summary": "Industry analysis highlights the growing importance of regional cultural storytelling in maintaining premium lifestyle positioning.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Lacoste’s iconic crocodile meets Filipino icons",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGJEX2xhOHRGeTVlQWU0UXlncnJIVENiMUZoLUdBMFpWNjNnSnVoMXhLYmZnVkRVQVc0cHluWGstSF8xVnpjaGoxNzhXRTlhenJtMl9ZV0Fad2F0eWJ4RU1zb3lfenNmS1VqVHQwbTZZamxpOUVJM18weFNkUnFvMm9pQ0stOVVHa3FaLU5qY3IxSjYtejBNNFVzcDZnUUxIc3ZGbkJsRXJRd0NWb1FidXZ3MDNMYk1xSzlHUWhOSzBVUllzek1R0gHMAUFVX3lxTE1LNm9BdVRnekhHLWNnaFh6RXFaVElsM2dyNV83NWJUOGdKTUk3dXk4Tm1JMVV2TXR2a2pWOU1jS2hkOExLLWhwMTlveWFQV3R0aU1IZDBOWE9FMkFkY2E4TG5Pc2NpcEU3X0FWSDBaRzIwQnp5SDhkOXVBY000eHZSRjdwaFlzcE00LTdSM2drampFTWhBOF9PSlZEWDRudWlXU0RXWTZvM0xOc0RtY1gzTVFVWWZVclJBYUhpb3RmRFhJVDYtblk3NGl4bg?oc=5"
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "Positive reception regarding creative direction shifts and culturally resonant localized capsule drops.",
+        "items": [
+          {
+            "summary": "Consumers respond favorably to community-driven regional capsule collections that offer unique local twists on heritage pieces.",
+            "date_or_window": "Late November 2026",
+            "source_title": "Jeepneys, Sampaguitas, and the Lacoste Crocodile Meet in this Club Pilipinas Collection",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXJCWDExM3JDTjlPcnh4eEp2S1RtVnE4aXRLNHAtdVBMQ01EXzQ3NFoxejdrWXV3QmhhcjllR0s4a0JPSkdVeEc2elRXVUR5d1E3MGRvN0RaMTlNN2dzS1V2TkFYS1BJbjFQaXloektWcjQ2WjRpRlkzN29lcFl4NXRzMA?oc=5"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "slug": "ralph_lauren",
+      "brand": "Ralph Lauren",
+      "tier": "premium",
+      "regions_label": "Global (US, Europe, Asia)",
+      "positioning": "Premium lifestyle / aspirational",
+      "core_categories": "Apparel, accessories, home",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 2,
+      "social_activity_level": 5,
+      "sentiment_score": 5,
+      "promo_short": "Selective 15% off holiday gift curation",
+      "headline_signal": "Ralph Lauren transformed its London Bond Street flagship facade into an open-air cinema for 'The Polo Bear Chronicles II' while concluding its high-traffic West Hollywood Holiday Experience pop-up.",
+      "marketing_outlook": {
+        "trend_trajectory": "Rugged Adirondack elegance meets classic prep—emphasizing rich textures like shearling, corduroy, tweed, and heritage cable knits paired with warm autumnal and festive earth tones.",
+        "audience_shift": "Aspirational luxury consumers and younger demographic cohorts are rallying around immersive lifestyle activations (open-air projections, Ralph's Coffee, woodland tree farms) rather than standard store visits.",
+        "giordano_play": "Launch an immediate 'Winter Warmth & Heritage' festive activation highlighting premium merino/cashmere blend knits with interactive digital gift concierges or localized holiday pop-ups, contrasting Ralph Lauren's high-lux pricing with accessible luxury comfort."
+      },
+      "canada_market": {
+        "est_cad_millions": 210,
+        "share_of_watchlist_pct": 4.1,
+        "share_of_canada_total_pct": 0.53,
+        "canada_stores": "14+ boutiques/outlets + wholesale",
+        "basis": "Boutique & Wholesale Est.",
+        "note": "Flagships in Yorkdale & Vancouver + ~12 outlets + Holt Renfrew/Simons/Harry Rosen wholesale.",
+        "source_title": "Retail Insider — Ralph Lauren Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI0o39E5HNqzRn7hzSCkII52UNoJQ-bVyBSxatrQx8QqV2lH4IlkpPozVqr4tYlvbGwmjZ7BarsY6x-W6qQL3hTh3sUjwlXFverDJylTDkfHXJhNatNqOCCWt8LdJTDmMVulGh5VIKfuNcqLFKBlfifAKUQLpx3Xc-_S3U52jnt6TWCRhB6Br2Y5FGYFT2WCVaLnwqgNtZssVXug=="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "High engagement surrounding global holiday activations and immersive storytelling.",
+        "items": [
+          {
+            "summary": "Transformed London Bond Street flagship facade into an open-air public cinema screening 'The Polo Bear Chronicles II: The Missing Note' short film.",
+            "date_or_window": "December 6, 2026",
+            "source_title": "A brand delivered the holiday rom-com of the season.",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnvmuwNssdJnLW8mnTG6Ruw33PCbj63r9ImLP9RCamCF9ZLs3eoCCv_zvBdnZJDKaL2F1wjGzMoEk1O5aO0C7wB9AY27eXCCeFox27tu6L7iEX6QZjXEz88xLVYe1NQY3EL4W4-d9gDJEIaphWcqKis-UWhrtQE2tn3mejKHk7ngaIwdEZV9c4Ff1jLVgQrxjC4F-BbotSn5xDDD3p_LFlUL2FSahycBU="
+          },
+          {
+            "summary": "Hosted the 4-day 'Ralph Lauren Holiday Experience' pop-up on Melrose Ave in West Hollywood with Ralph's Coffee, custom embroidery, and VIP appearances.",
+            "date_or_window": "December 3-6, 2026",
+            "source_title": "Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose - TheWrap",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6nXH6yL_fAxN8DH6bT7fF9n3VylGSYC5FHxNAkomnmXATJSeUCt-dsCci6Q-gQa05QobyjOPGTMyndqTAzJSIBLCeFXcen55icREE0ZGpKTnbWmlMefOxGQ90WBRdbQnLGPvWUxUJRF08hzqS7Z_tA3YAGEXy-GAigzPZz262Ee4O6A=="
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Restrained luxury promotional strategy focusing on curated gift guides and selective loyalty perks.",
+        "items": [
+          {
+            "summary": "Promoting Fall/Holiday 2026 curated gift guide with 15% selective discounts for RL Account holders alongside complimentary holiday shipping.",
+            "date_or_window": "December 2026",
+            "source_title": "Ralph Lauren Fall/Holiday 2026 Collection - Particl",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWMKV_gyLLvsegBVesk0GVKZnmkHfRNvsnQpl7Vn3lC0VdiRM1VR7WYXXBQNkA3hzbA3jhqEjD7mUSdkUkkLVbJwDC7Jadn9Z6-6zUsHQe033KYkYUHDd9HXsIvv3k6Tk="
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Major global store expansion in luxury lifestyle categories alongside executive messaging on brand strategy.",
+        "items": [
+          {
+            "summary": "Unveiled the world's first standalone 6,500 sq ft Ralph Lauren Home store on Via della Spiga in Milan, complete with design studios and custom furnishings.",
+            "date_or_window": "December 3, 2026",
+            "source_title": "Ralph Lauren Opens Its First Standalone Ralph Lauren Home Store in Milan - Oui Speak Fashion (OSF)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5MJD31ciD5ZqhvG5Mt0zLkl_H7DnGW5VYIAQJfJ1VW3--usEVIQcK8HBQl3umM8Dg34ojwXhj1HXqEn9N2RoihgVIwcIFJJMEJ78WleoIhyCH0e4It7VJqVYjUAVMmaRxBuaL2xZQLA8="
+          },
+          {
+            "summary": "Chief Branding Officer David Lauren detailed RL's positioning as a 'film studio' creating lifestyle worlds rather than a traditional apparel company.",
+            "date_or_window": "December 7, 2026",
+            "source_title": "Why Ralph Lauren thinks of itself as a film studio, not a fashion company",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6O8hDIc4nmCIAeCQLFz02Imlablze4crwFCdh57cLh4ymTdgAY4tzl1nAZBrzjmGLbT-vCtyG-bzcy5Mh13rYCdLfFZ3B-OriHI1DaV50bw7ExaymYZQtCYhSu1Yp_GsEqmbPSLgq4s5AOAE_W-8udpx29wju7fzKmEY6_f48LZp-n7PrsoIfitJ5-eCWhpIn7CWb2A=="
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Active craft manufacturing partnerships and cause marketing integrations.",
+        "items": [
+          {
+            "summary": "Partnered with Luxury Living Group, Limoges porcelain, and English pottery Burleigh for bespoke craftsmanship in the new Milan Home flagship.",
+            "date_or_window": "December 3, 2026",
+            "source_title": "Ralph Lauren Opens Its First Standalone Ralph Lauren Home Store in Milan - Oui Speak Fashion (OSF)",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnvmuwNssdJnLW8mnTG6Ruw33PCbj63r9ImLP9RCamCF9ZLs3eoCCv_zvBdnZJDKaL2F1wjGzMoEk1O5aO0C7wB9AY27eXCCeFox27tu6L7iEX6QZjXEz88xLVYe1NQY3EL4W4-d9gDJEIaphWcqKis-UWhrtQE2tn3mejKHk7ngaIwdEZV9c4Ff1jLVgQrxjC4F-BbotSn5xDDD3p_LFlUL2FSahycBU="
+          },
+          {
+            "summary": "Collaborated with USC Norris Comprehensive Cancer Center for the Giving Tree initiative at its WeHo pop-up, directing 100% of star sales to cancer prevention.",
+            "date_or_window": "December 3-6, 2026",
+            "source_title": "Ralph Lauren Holiday Pop-Up Draws Crowds and Long Lines in West Hollywood",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6nXH6yL_fAxN8DH6bT7fF9n3VylGSYC5FHxNAkomnmXATJSeUCt-dsCci6Q-gQa05QobyjOPGTMyndqTAzJSIBLCeFXcen55icREE0ZGpKTnbWmlMefOxGQ90WBRdbQnLGPvWUxUJRF08hzqS7Z_tA3YAGEXy-GAigzPZz262Ee4O6A=="
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Strong financial position supported by un-capped experiential marketing investment.",
+        "items": [
+          {
+            "summary": "CEO Patrice Louvet emphasized placing no ceiling on marketing expenditure to 'sell the dream' during holiday gifting rather than participating in heavy Black Friday doorbusters.",
+            "date_or_window": "November/December 2026",
+            "source_title": "Luxury Briefing: Ralph Lauren is putting no ceiling on selling the marketing dream - Glossy",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWMKV_gyLLvsegBVesk0GVKZnmkHfRNvsnQpl7Vn3lC0VdiRM1VR7WYXXBQNkA3hzbA3jhqEjD7mUSdkUkkLVbJwDC7Jadn9Z6-6zUsHQe033KYkYUHDd9HXsIvv3k6Tk="
+          },
+          {
+            "summary": "RL stock traded at $387.79 while maintaining a 92/100 GF Score, backed by a 10.6% YTD surge and strong international revenue growth.",
+            "date_or_window": "December 7, 2026",
+            "source_title": "A Look at Ralph Lauren Corp (RL) After 3.0% Decline -- GF Value $348.69 vs Price $387.79",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5MJD31ciD5ZqhvG5Mt0zLkl_H7DnGW5VYIAQJfJ1VW3--usEVIQcK8HBQl3umM8Dg34ojwXhj1HXqEn9N2RoihgVIwcIFJJMEJ78WleoIhyCH0e4It7VJqVYjUAVMmaRxBuaL2xZQLA8="
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "Extremely warm reception on social channels for experiential pop-ups and holiday visuals.",
+        "items": [
+          {
+            "summary": "Consumers and families expressed high viral enthusiasm on social media for the WeHo woodland pop-up, highlighting long queues for custom pet portraits and family photo ops.",
+            "date_or_window": "December 5, 2026",
+            "source_title": "Ralph Lauren Holiday Pop-Up Draws Crowds and Long Lines in West Hollywood",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6O8hDIc4nmCIAeCQLFz02Imlablze4crwFCdh57cLh4ymTdgAY4tzl1nAZBrzjmGLbT-vCtyG-bzcy5Mh13rYCdLfFZ3B-OriHI1DaV50bw7ExaymYZQtCYhSu1Yp_GsEqmbPSLgq4s5AOAE_W-8udpx29wju7fzKmEY6_f48LZp-n7PrsoIfitJ5-eCWhpIn7CWb2A=="
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "slug": "massimo_dutti",
+      "brand": "Massimo Dutti",
+      "tier": "premium",
+      "regions_label": "Europe, North America, Asia",
+      "positioning": "Upper mid-range, business casual",
+      "core_categories": "Formalwear, workwear, smart casual",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 2,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "Selective winter edits and newsletter savings",
+      "headline_signal": "Massimo Dutti accelerates global flagship expansion while parent Inditex posts 8.4% sales growth driven by strong winter demand.",
+      "marketing_outlook": {
+        "trend_trajectory": "Massimo Dutti is focusing heavily on quiet luxury, featuring elongated wool coats, rich chocolate brown and navy tailoring, and viral tactile knits.",
+        "audience_shift": "Urban professionals are increasingly defecting from traditional fast fashion to elevated high-street smart casuals, prioritizing fabric weight and timeless silhouettes.",
+        "giordano_play": "Launch an immediate 'Elevated Workwear & 100% Cashmere' campaign highlighting premium natural fibers at competitive price points to target quiet luxury seekers."
+      },
+      "canada_market": {
+        "est_cad_millions": 35,
+        "share_of_watchlist_pct": 0.7,
+        "share_of_canada_total_pct": 0.09,
+        "canada_stores": "Primarily E-commerce",
+        "basis": "E-Commerce Footprint Est.",
+        "note": "Minimal physical doors in Canada; serves urban professionals predominantly via massimodutti.com.",
+        "source_title": "Massimo Dutti Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ26bfg7d8XfaSqKws8aHas4IyWkgDBYzZyrVquIsjD2XFhTqMeuWafnY7J39n-1qjAHV9r4FDXQEW4I3qYw_102CnRVJ4hrdaV-8_tw1T5HsoN6o7pvgSH6TCF0RBiAOmEA=="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "High volume of winter try-on hauls, store walkthroughs, and viral knitwear reviews across YouTube, TikTok, and fashion media.",
+        "items": [
+          {
+            "summary": "Fashion creators and reviewers spotlight Massimo Dutti Winter 2026/2027 collection try-on hauls emphasizing elevated outerwear and dark textured jackets.",
+            "date_or_window": "Dec 01 - Dec 04, 2026",
+            "source_title": "Massimo Dutti New Collection Winter 2026 Haul",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDbko-Cs1ly9VLvSqcQnYCGlDR8DWwIWCDaoFetEydZeM6KevckJLd75bBQ0fJ_HZ1w1sidD8n8289Jf20k5WKBe2jYCWMkyW7N0ZmbBj3QHGMMb0EFZI0PsnmTbzepnzMYDDXMhBAOBegqS9l3hcIpkjUkAtCcOn-Ka8dfBtQ_g=="
+          },
+          {
+            "summary": "Fashion media highlights Massimo Dutti's Jacquard Fair Isle jumper with a mock neckline as a viral winter cult item.",
+            "date_or_window": "Dec 03, 2026",
+            "source_title": "Massimo Dutti's Viral Fair Isle Jumper Is Winter's Must-Have Knit | Who What Wear",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA7HXreVc9J3SFUapr1RaJOh8_0Ke6yeD5l6XSewr6X2r55ql9ORjK8nDR29RWU7Ro-pME5wH8LoZgkRRejDUwIy8Zc5KDxltAsCC_I3GnDtGc1Ow54lcbuIgnWWGMjaKhiw=="
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Maintaining a disciplined promotional strategy post-Black Friday, utilizing targeted 10% welcome codes and selective markdowns in the 'Special Prices' tab.",
+        "items": [
+          {
+            "summary": "Active 10% welcome newsletter offer (WELCOMEDUTTI10) and selective markdowns on transitional workwear pieces ahead of the late-December winter clearance.",
+            "date_or_window": "Dec 02 - Dec 08, 2026",
+            "source_title": "Massimo Dutti Discount Codes & Promo Codes | WorthEPenny",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVwT80kgKTKjQ1hAAEFGCTgnoIBt9dQx0hMWo36rj0kZJRAlcvxxJXw1AY-czfybTV46izjeRlctMnNM4sKwnWBVD9j81VSbZ636yDi9DTzMdgitajgFxgJtbTXn48R3FNYfUB1ujP6k5c3nGpDA=="
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Inditex reported strong Q3 performance while Massimo Dutti executes a major global flagship expansion in key luxury shopping districts.",
+        "items": [
+          {
+            "summary": "Parent company Inditex reported 9-month sales up 8.4% to €30.5B, driven by positive reception for autumn/winter lines and strong holiday quarter entry.",
+            "date_or_window": "Dec 02, 2026",
+            "source_title": "Inditex Nine-Month Net Income Rises 7.8% to €5 Billion - OSF",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkv7x0i_Ep1qIH5J3RRsuvxLraGTLnnlZQWhAiSbT0n3f5pXAK215LHhkX_UKif0dHyUsRPQXFc2EuUN1HCO_xQ8uKYlDOY3SRNEr8UK5WJlbJu_mFhM9isyE5SpPiey1y747djTlrYjmwjCfGSnCy"
+          },
+          {
+            "summary": "Massimo Dutti launched flagship locations in Rome (Palazzo Ruspoli), Milan, Copenhagen, and NYC SoHo (575 Broadway).",
+            "date_or_window": "October - November 2026",
+            "source_title": "Massimo Dutti opens Rome and Milan flagships, then New York's SoHo",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8KQFkeAJE93A6Lvlv_OQEz13P8X6ZxFpviHa-XyBDsbHlmgiFIC4-k251OosuN0rKVGzgN-IJywsnFfu9kRcdz4ENkQ8kiOwSYdCOBbPko--c2Rj5FlzwZQVB2P5eDldGjSPcENj-aTc2ispU23iTTQ8g"
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Integrating cultural art partnerships into flagship store debuts through the 'Art in Progress' initiative.",
+        "items": [
+          {
+            "summary": "Curated an exclusive Patti Smith photographic exhibition with artist Steven Sebring for the New York Broadway store launch.",
+            "date_or_window": "Late October - November 2026",
+            "source_title": "Massimo Dutti lands in New York with SoHo store and Patti Smith exhibition",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCDX3gddiLmNvmCS4gZU287J8Evl7U7qGH6v8K4zyS3QRhONCvz2jgM14XcvKZucWcONbSyBAygMROE69Bj28RVYwRLUM6pa2VmBY7UP5aQn6SSCyX-TwSsetQJXZs_LQWbcouQJ5bpTe2qv4BeEzT-qoGjaymBSvv9xJtJKd_tYMILQF4fw=="
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Massimo Dutti sales grew over 10% in H1, outperforming broader Inditex group growth by leaning into quiet luxury positioning.",
+        "items": [
+          {
+            "summary": "Strategic brand elevation and store optimization delivered double-digit growth despite a slight consolidation of physical doors.",
+            "date_or_window": "Dec 02, 2026",
+            "source_title": "IDEXY Q3 FY2027 earnings call - BigGo Finance",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqtNjs1qebaXPRVuT8PC4hUY9sXrhN_N5oQT5XETESfrBTKKcVfJ8BrsmY4r5U_8CRdmzKshLKFVlvoOuKN1g5dBcl0e6ocMiiUz0Ytm-0y9oQFbpTHD5OXXQgeLCD4b8HrCDC9ivyszpwOKsHqgMtk2FRN-DGc_QSDE-my-D8V3pIpuuudJlWshHBPzeLNZ_nHpKJSEN-U-WJYss-APwAhFBxJubVIkDRCRihbibu1f-2Taw="
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "Strong customer satisfaction on tailored coats, high-grade knits, and premium fabric drape.",
+        "items": [
+          {
+            "summary": "Consumer feedback praised the elevated tailoring quality, wool coats, and versatile business casual aesthetics compared to mass-market high-street peers.",
+            "date_or_window": "Dec 01 - Dec 04, 2026",
+            "source_title": "11 Must-Have Pieces from Massimo Dutti's Black Friday Sale | Who What Wear",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx-PeEU6Ncoh34k5Z9gCD2NjTAMCmFxO_49Zd20oTRCVmtj8fF0iWAmhA3T2wBFiGRb5jZQNKNLD5qflRcuSNiLJJkHlaz7waQYMok0VVChJJKCssDtbTxSMCaD7tixkOwuhL35OLflI_rl6vDNBC_4WcJ_XwROSQt3QaTIJeoTTm2-Mcq6x7tlQ93vUAwVs7gUWW9CAEi7V9o_R0daWqu5M_ZhHRxp6kY_n42xB83-UAtDzCXNuwzrfoR57lPPRZqX-uWC8AQnUc="
+          }
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "slug": "uniqlo",
+      "brand": "UNIQLO",
+      "tier": "fast",
+      "regions_label": "Global (Asia, North America, Europe)",
+      "positioning": "Mass-market, value-for-money",
+      "core_categories": "Basics, casualwear, outerwear",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "Holiday Gift Guide & HEATTECH Promos",
+      "headline_signal": "UNIQLO announced a major U.S. expansion with 9 new store openings planned across Atlanta, Portland, Austin, and San Antonio while launching a global 1-million-item HEATTECH donation initiative.",
+      "marketing_outlook": {
+        "trend_trajectory": "UNIQLO is doubling down on functional thermal tech (HEATTECH Extra Warm Cashmere Blend, packable PUFFTECH outerwear) paired with relaxed urban silhouettes like wide-barrel denim and genderless culottes for effortless winter layering.",
+        "audience_shift": "The core audience is expanding into high-growth Sunbelt and Pacific Northwest suburban markets in the U.S. while value-sensitive shoppers globally coalesce around practical holiday gifting campaigns.",
+        "giordano_play": "Giordano should launch an immediate 'Smart Luxury Heat & Cashmere' campaign, countering UNIQLO's synthetic-blend thermal basics with elevated natural wool-cashmere knitwear and structured outerwear targeted at urban professionals seeking refined style at accessible premium pricing."
+      },
+      "canada_market": {
+        "est_cad_millions": 480,
+        "share_of_watchlist_pct": 9.3,
+        "share_of_canada_total_pct": 1.2,
+        "canada_stores": "38 stores (late 2026)",
+        "basis": "Store Expansion & NA Est.",
+        "note": "Expanded from 31 to 38 Canadian stores by late 2026 (+37k sq ft Vancouver 2027 flagship planned).",
+        "source_title": "Retail Insider — UNIQLO Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX7QSDlJGNczuidxOG5VSUF_xiQ3ObQOjjygJar5XcE4tUmZyY1aKdSifIogdjaRJe1rSpOA5hIC7JOqhx5EKxnVO1ErZEIBt6CG5ihNgDnpJRzJVsnC6FF3vaSrJvw9A8KKcQVwgax9pIds75poCJ08VXtwnvZQb0zhekoPvp-7l2WpqYFoZ93ho_L_iT3N_VbClNrzQPdaEPD-6GfJc6_U33nUCCAVh7jUboobZPY99RM9xyfHNsUQ=="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "Strong social engagement across Instagram, TikTok, and Reddit centered on winter thermal layering guides and holiday gift photo contests.",
+        "items": [
+          {
+            "summary": "Reddit fashion subreddits actively compare Black Friday and Arigato Festival savings while discussing fit and layering techniques for HEATTECH Extra Warm and PUFFTECH jackets.",
+            "date_or_window": "Late November - December 2026",
+            "source_title": "Reddit - r/uniqlo Arigato Festival & Winter Layering Discussions",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpuUjfmjqK_bkzdWGLHWCQtWrmP1NGpfsoq8oCLdWGw4NA7ydcuwkpO4lDoymdFgMZ54KOHBila6rWgdBy19riKFLqpksvr_h3eM-KdMRETgwOB33eOcIgncjFHneF3Mc3C7NKeeKcsYArd0pfPgQFE3DpucRdn1bbuTGdKPowq7k_5qN9"
+          },
+          {
+            "summary": "UNIQLO launched interactive social media campaigns like 'The Gifts that Bring Us Together' and 'Find Your Holiday Gift' on Instagram featuring UGC photo contests and daily giveaways.",
+            "date_or_window": "December 2026",
+            "source_title": "UNIQLO Holiday Gift Promotion & Campaign Announcements",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0HPzBWNUVU50tbEgkSG6wng_-MWZQpiZp1Tx5DI1LDW-3N4u1LmD0mzNtdKtkJjtgJZHwYx0odyo2o80xbOVtPWJ3xID0DmXB1tOOdcr5FmbUp8imOL1GjBvJyLCNr6bNzXgg7GO4fVT6NfJM9O02CAOSaTlrjjzirZRwBNkyiSMch_pU_u0VNbARJ5GgViy6M6yrYrW_cK6zs-1V5tYRZPl6ImI8p6fM6OBRMfI-tL0-_DCxgf9mrxg="
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Active holiday gift promotions featuring daily giveaways, seasonal outerwear discounts, and app-exclusive member perks.",
+        "items": [
+          {
+            "summary": "UNIQLO is running its '12 Days of Giveaways' and Holiday Gift Guide promotions featuring limited-time deals across fleece, down parkas, and cashmere knits.",
+            "date_or_window": "December 2026",
+            "source_title": "UNIQLO Holiday Deals & Gift Guide",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOhIMvBdNDwZVw8BY9jk5rAtmpJG5TFmbEn0V0FlbkRlinHNG4t_2U06kF7DO66qQGWvXtbaliFtdknxfJtEltpnpJ1qtn_3-BWLX2eC3iFUzlL1RuHJNsv4Vyq9jGCGFCDOuP0Co5YnO94UyFL30LeK5WXIwwkwVuNZJffQSGbxnVDZaNYR_YzTIPiMwl7iyA-mB3k-0QWG7ujvRtsQ=="
+          },
+          {
+            "summary": "UNIQLO launched a joint app-exclusive HEATTECH promotion with KLOOK offering member reward coupons.",
+            "date_or_window": "December 07, 2026",
+            "source_title": "UNIQLO x KLOOK HEATTECH Campaign",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfSwH1URO21CdhMrKjBHT9p2HS5z9g-Oomy4Nsp-tVWcBE0EGOmE2ZRGvUDawJn8x9StF5i8pT8QKPFpZcZNAlY_mN9puNyIN1hiKWwxTUQ9xGpAPJFX0BgJgYqjfs2WljbR18R_JTZFvQ_GJWWrd-h6RWoikHyf4D96ls0dmzBJdL-kbcdzw6CRdxsyXMZlNE9sH8G9dh04poZN0iXYiu8tcvUCD6u8mTZu0lYz6Q5P8w16rHwizAuB3iKsUMnmPW7HSdctDEW6Sk-Zz-X_iFgWRQXR23RvQ4NcsxFw=="
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Significant North American retail footprint growth alongside global social responsibility announcements.",
+        "items": [
+          {
+            "summary": "UNIQLO USA officially announced plans to open 9 new stores in 2027—surpassing 100 U.S. locations—entering new major markets including Atlanta, Portland, Austin, San Antonio, and Los Angeles.",
+            "date_or_window": "December 02, 2026",
+            "source_title": "Forbes - Uniqlo Announces 2027 U.S. Store Openings To Extend The 'LifeWear' Philosophy",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpuUjfmjqK_bkzdWGLHWCQtWrmP1NGpfsoq8oCLdWGw4NA7ydcuwkpO4lDoymdFgMZ54KOHBila6rWgdBy19riKFLqpksvr_h3eM-KdMRETgwOB33eOcIgncjFHneF3Mc3C7NKeeKcsYArd0pfPgQFE3DpucRdn1bbuTGdKPowq7k_5qN9"
+          },
+          {
+            "summary": "UNIQLO launched its 2026 'Heart of LifeWear' initiative, donating over 1,000,000 HEATTECH thermal items worldwide (including 76,000+ items in the U.S. via Feeding America).",
+            "date_or_window": "December 01, 2026",
+            "source_title": "PR Newswire - UNIQLO Donates Over One Million Items of HEATTECH Worldwide",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0HPzBWNUVU50tbEgkSG6wng_-MWZQpiZp1Tx5DI1LDW-3N4u1LmD0mzNtdKtkJjtgJZHwYx0odyo2o80xbOVtPWJ3xID0DmXB1tOOdcr5FmbUp8imOL1GjBvJyLCNr6bNzXgg7GO4fVT6NfJM9O02CAOSaTlrjjzirZRwBNkyiSMch_pU_u0VNbARJ5GgViy6M6yrYrW_cK6zs-1V5tYRZPl6ImI8p6fM6OBRMfI-tL0-_DCxgf9mrxg="
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Fresh graphic tee capsule drops and ongoing designer capsule availability.",
+        "items": [
+          {
+            "summary": "UNIQLO : C (Clare Waight Keller) launched an early Spring/Summer 2027 pre-collection drop available through December and January.",
+            "date_or_window": "December 2026",
+            "source_title": "UNIQLO Special Collaborations Overview",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOhIMvBdNDwZVw8BY9jk5rAtmpJG5TFmbEn0V0FlbkRlinHNG4t_2U06kF7DO66qQGWvXtbaliFtdknxfJtEltpnpJ1qtn_3-BWLX2eC3iFUzlL1RuHJNsv4Vyq9jGCGFCDOuP0Co5YnO94UyFL30LeK5WXIwwkwVuNZJffQSGbxnVDZaNYR_YzTIPiMwl7iyA-mB3k-0QWG7ujvRtsQ=="
+          },
+          {
+            "summary": "UT Graphic Tee drops for December included new Peanuts, New York Pop Art, and Miffy collections.",
+            "date_or_window": "December 2026",
+            "source_title": "JustFresh - Uniqlo Collaborations 2026",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfSwH1URO21CdhMrKjBHT9p2HS5z9g-Oomy4Nsp-tVWcBE0EGOmE2ZRGvUDawJn8x9StF5i8pT8QKPFpZcZNAlY_mN9puNyIN1hiKWwxTUQ9xGpAPJFX0BgJgYqjfs2WljbR18R_JTZFvQ_GJWWrd-h6RWoikHyf4D96ls0dmzBJdL-kbcdzw6CRdxsyXMZlNE9sH8G9dh04poZN0iXYiu8tcvUCD6u8mTZu0lYz6Q5P8w16rHwizAuB3iKsUMnmPW7HSdctDEW6Sk-Zz-X_iFgWRQXR23RvQ4NcsxFw=="
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Fast Retailing continues closing the competitive brand gap with Zara and H&M.",
+        "items": [
+          {
+            "summary": "Interbrand's 2026 rankings showcase UNIQLO's brand value rising directly behind Zara as Fast Retailing accelerates store footprint expansion in suburban North American markets.",
+            "date_or_window": "December 2026",
+            "source_title": "Forbes - Uniqlo Brand Positioning Analysis",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpuUjfmjqK_bkzdWGLHWCQtWrmP1NGpfsoq8oCLdWGw4NA7ydcuwkpO4lDoymdFgMZ54KOHBila6rWgdBy19riKFLqpksvr_h3eM-KdMRETgwOB33eOcIgncjFHneF3Mc3C7NKeeKcsYArd0pfPgQFE3DpucRdn1bbuTGdKPowq7k_5qN9"
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "Positive consumer response toward practical, accessible winter gifting and community donation outreach.",
+        "items": [
+          {
+            "summary": "Consumer and media sentiment remains highly positive regarding UNIQLO's focus on affordable winter essentials and community-focused humanitarian donation drives.",
+            "date_or_window": "December 2026",
+            "source_title": "ABS-CBN News & Consumer Signal Coverage",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0HPzBWNUVU50tbEgkSG6wng_-MWZQpiZp1Tx5DI1LDW-3N4u1LmD0mzNtdKtkJjtgJZHwYx0odyo2o80xbOVtPWJ3xID0DmXB1tOOdcr5FmbUp8imOL1GjBvJyLCNr6bNzXgg7GO4fVT6NfJM9O02CAOSaTlrjjzirZRwBNkyiSMch_pU_u0VNbARJ5GgViy6M6yrYrW_cK6zs-1V5tYRZPl6ImI8p6fM6OBRMfI-tL0-_DCxgf9mrxg="
+          }
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "slug": "aritzia",
+      "brand": "Aritzia",
+      "tier": "premium",
+      "regions_label": "North America (Canada, US)",
+      "positioning": "Mid-high, trendy womenswear",
+      "core_categories": "Women's apparel, outerwear",
+      "filter_regions": [
+        "North America"
+      ],
+      "promotional_intensity": 2,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "Ongoing web markdowns post-Black Friday",
+      "headline_signal": "Aritzia updates Q3 guidance following its strategic 5-year growth plan to double revenue through aggressive U.S. boutique expansion and hero outerwear campaigns.",
+      "marketing_outlook": {
+        "trend_trajectory": "Aritzia is prioritizing technical 800+ fill-power Super Puff outerwear in cliMATTE and glossy finishes alongside architectural tailoring and pre-spring trench coats. The positioning continues to bridge Everyday Luxury with high-street viral outerwear aesthetics.",
+        "audience_shift": "The brand is rapidly expanding its Gen-Z and younger millennial reach through K-pop pop-culture integrations while sustaining strong engagement among professional women seeking elevated workwear.",
+        "giordano_play": "Capitalize on Aritzia's post-Cyber Monday promotional lull prior to Boxing Day by launching a 'Pre-Holiday Premium Outerwear & Smart Tailoring' campaign highlighting high-fill down puffers and sleek trousers at accessible price points with guaranteed holiday delivery."
+      },
+      "canada_market": {
+        "est_cad_millions": 1420,
+        "share_of_watchlist_pct": 27.6,
+        "share_of_canada_total_pct": 3.56,
+        "canada_stores": "~68 boutiques",
+        "basis": "Reported FY26 Filing",
+        "note": "Reported FY26 Canada & Other net revenue of $1.42B CAD (38.5% of $3.70B CAD).",
+        "source_title": "Aritzia FY26 Filing (q4cdn.com)",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7Cb7BNpiBwrRc1LLM8MBT-j8ug6PMY5hGJPR7hErBfmi3QL9Tovzw42zglZ2m4e6wRG11oV9CdB4RxTjsmuqH7cNNbeUcTkMlZizY6ibXd1vTlEQN0liv6PzpWKyB9J3Eb4MSRfd9nWf2SUXRpAUSWmMBIVKtkwldVBoH-q3Jr7Y-12YHL7uwtG-Lnwl"
+      },
+      "active_regions": [
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "Strong social engagement fueled by viral NYC out-of-home installations and robust ad library volume.",
+        "items": [
+          {
+            "summary": "Aritzia generated widespread TikTok and Instagram coverage with a giant 'Super Giant Puff' physical jacket installation on New York's Lower East Side to promote its upgraded 800+ fill-power down jacket.",
+            "date_or_window": "Late 2026",
+            "source_title": "Aritzia turns its cult puffer jacket into a giant New York installation | Famous Campaigns",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          },
+          {
+            "summary": "Active social advertising remains elevated with over 1,000 active Meta video and image ads running across Facebook and Instagram targeting winter holiday styling.",
+            "date_or_window": "December 2026",
+            "source_title": "Aritzia Ads: 1,340 Meta Ads, Hooks & Data (Dec 2026) - AdManage.ai",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Post-Cyber Monday cool down with standard web markdowns active until post-Christmas clearance events.",
+        "items": [
+          {
+            "summary": "Following the conclusion of the sitewide 20–50% off Black Fiveday and Cyber Monday event, Aritzia reverted hero items to full price while maintaining an active web sale section with select seasonal markdowns up to 50% off.",
+            "date_or_window": "December 2026",
+            "source_title": "Aritzia Black Friday Sale 2026: 20–50% Off and When the U.S. Sale Ends | Phia",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Aggressive U.S. brick-and-mortar expansion driving mid-teens long-term growth.",
+        "items": [
+          {
+            "summary": "Aritzia reiterated Q3 guidance of $1.275B–$1.325B CAD net revenue as part of its five-year strategic growth plan aiming for $9.5B–$10.5B CAD in net revenue by FY2032 through 12–14 annual U.S. boutique openings and category expansion into accessories and footwear.",
+            "date_or_window": "December 2026",
+            "source_title": "WHAT Has Aritzia Guided for Its Fiscal Third Quarter, and When Could Results Arrive?",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Key celebrity talent partnership leading seasonal outerwear push.",
+        "items": [
+          {
+            "summary": "KATSEYE member Yoonchae headlines Aritzia's 'Get Caught in the Moment. Not The Weather' campaign, styling the Super Puff collection across various colorways and cropped silhouettes.",
+            "date_or_window": "Late 2026",
+            "source_title": "KATSEYE's Yoonchae Fronts Aritzia's Super Puff Campaign - The Cool Hour",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Physical store strategy proving to directly amplify digital sales channel performance.",
+        "items": [
+          {
+            "summary": "Retail analysis shows opening physical boutiques in expansion markets like St. Louis, Fort Worth, and Atlanta produces a sustained double-digit lift in regional e-commerce orders.",
+            "date_or_window": "Late 2026",
+            "source_title": "Aritzia is achieving double-digit e-commerce growth in new markets - Glossy",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "High engagement on Reddit with users discussing styling choices and upcoming sale dates.",
+        "items": [
+          {
+            "summary": "Community discussions on r/Aritzia focus on winter haul fit pics, styling core lounge pieces like the Lodge Pant, and anticipating upcoming Boxing Day and Winter Clearance events.",
+            "date_or_window": "December 2026",
+            "source_title": "It's time ! The 2026 Winter Clientele Sale : r/Aritzia - Reddit",
+            "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvbKQOLVW4T6vRA0osYWf0xOHDMtAxfPP3FWS65tuFa9vwIbyXg_F0DjF9OybIKhiptOcIvrie0gyTc5sf-0ENMsl0ocihmIPt3ezz2x-yCVWn34GR8vLf63WS9UHE4KghC4FoFpfoJPkKS-18if4Gha6JTdUHb5eic_Yh03WF7biBMDOEiC5LukAcNybHODi3h9irnAzHhxO62_SfgbFy2mw="
+          }
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "slug": "roots",
+      "brand": "Roots",
+      "tier": "mid",
+      "regions_label": "Canada, US, Asia",
+      "positioning": "Mid-range, heritage casual",
+      "core_categories": "Casualwear, sportswear, leather goods",
+      "filter_regions": [
+        "Asia",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "40% off sweaters and accessories sitewide",
+      "headline_signal": "Roots pushes aggressive Q4 holiday discounts with 40% off sweaters and accessories while executing post-privatization expansion plans under Marquee Brands.",
+      "marketing_outlook": {
+        "trend_trajectory": "Silhouettes remain anchored in heavy-weight knitwear, classic Salt & Pepper fleece, and cabin-to-city casualwear. High demand for textured layering and heritage winter outdoor aesthetics continues across key North American and Asian markets.",
+        "audience_shift": "The audience is consolidating around cozy holiday gift-seekers and lifestyle apparel consumers, expanding beyond core loyalists toward younger demographics seeking retro varsity and outdoorsy heritage style.",
+        "giordano_play": "Giordano should launch a 'Luxe Warmth' winter campaign emphasizing smart-casual merino wool knitwear and structured outerwear, positioning against Roots' soft lounge fleece by offering elevated, office-to-weekend versatility."
+      },
+      "canada_market": {
+        "est_cad_millions": 235,
+        "share_of_watchlist_pct": 4.6,
+        "share_of_canada_total_pct": 0.59,
+        "canada_stores": "~100+ NA stores (mostly CA)",
+        "basis": "Reported FY25 Sales Est.",
+        "note": "Reported FY25 total sales $277.7M CAD across Canada DTC, US & Asia partner channels.",
+        "source_title": "Roots FY25 Filing (roots.com)",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGclubUl_Rne0lXXQ3nb-JePHqRgl9BqO9wikxZc_EzMCaBXi82RuPxQhC9XODM2BQVRYR3-IXPBfEHv31QzNv7HXFzuaLEkU5TrJCjsRDi6r826A87ueZxRFYJ9-jQzaLbuYz2kmvTY3JUcP5esrstwN54KnFGcfy2gm8JTokIVKw2lWW3_Fzjz4uqQIKxrFN4Wwg1cS_yLs9EkR10J9xXxUuHfdzM4IXrUgm2Pl2ORCbnFd6MLU8I55Xl3qIr6Ed99IAqOtk19-T8e1PM_Hnfc4gC-24="
+      },
+      "active_regions": [
+        "Asia",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "High engagement on winter cabin aesthetics, gifting guides, and seasonal fleece styling across TikTok and Instagram.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Active holiday promotional push with substantial sitewide markdowns on core sweater and accessory categories.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Major corporate milestone completed as Roots transitions into a private entity for international scale.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "Targeted sportswear and fan apparel collaboration active for the current season.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Canadian lifestyle apparel landscape experiences elevated Q4 promotional cadence during peak holiday shopping.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Positive reception for winter gifting quality, though consumers track promotional discount exclusions and final-sale terms.",
+        "items": []
+      }
+    },
+    {
+      "rank": 7,
+      "slug": "zara",
+      "brand": "Zara",
+      "tier": "fast",
+      "regions_label": "Global",
+      "positioning": "Fast fashion, trend-driven",
+      "core_categories": "Apparel, footwear, accessories",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 2,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "Targeted winter Special Prices quiet markdowns",
+      "headline_signal": "Zara launched its global designer collaboration with Japanese brand Kolor while parent Inditex reported 9-month sales rising 8.4% to €30.5B.",
+      "marketing_outlook": {
+        "trend_trajectory": "Zara is prioritizing polished winter layering with textured outerwear, reversible faux fur jackets, and deconstructed luxury utility through high-concept designer collaborations.",
+        "audience_shift": "Consumers are turning to fast-fashion flagships for high-end capsule styling and festive eveningwear, seeking elevated aesthetic pieces alongside targeted mid-season markdowns.",
+        "giordano_play": "Launch a 'Refined Winter Elegance' campaign spotlighting high-quality natural knits and tailored coats, countering Zara's trend-chasing fast fashion with durable luxury casualwear."
+      },
+      "canada_market": {
+        "est_cad_millions": 600,
+        "share_of_watchlist_pct": 11.7,
+        "share_of_canada_total_pct": 1.5,
+        "canada_stores": "~30–40 large flagships",
+        "basis": "Flagship & Global Revenue Est.",
+        "note": "High-productivity flagship model (~35 Canadian stores; Zara is ~70% of Inditex's €39.9B sales).",
+        "source_title": "ECDB / Inditex Global Scale",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKNQiz6v9okhAOJ07FH1qjmrcBZAFjsrSz7psjyj8OYE5YknWurDcEp1PSWgXX7tURRyIeNRoyFUJyjEStOYS-gwzgV-wI8cCoeiXWvUFseaPxJOkBBSt4pxCzIe1PJRj1josYQIeRZ4r_"
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "Strong engagement on YouTube, Instagram, and TikTok featuring December 2026 new arrivals, coat try-on vlogs, and festive holiday haul content.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Selective 'Special Prices' quiet category markdowns on winter outerwear, knitwear, and trousers ahead of the major post-holiday sale.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Inditex reported strong Q3 and nine-month 2026 financial results with net sales reaching €30.5B.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "Zara debuted a new high-fashion collaboration with Tokyo-based brand Kolor.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Inditex absorb logistics cost surges to maintain stock availability ahead of the peak holiday trading period.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Highly positive consumer interest around Zara's festive partywear and high-end outerwear options.",
+        "items": []
+      }
+    },
+    {
+      "rank": 8,
+      "slug": "rw_and_co",
+      "brand": "RW & Co",
+      "tier": "mid",
+      "regions_label": "Canada",
+      "positioning": "Mid-range, work & casual",
+      "core_categories": "Workwear, casualwear",
+      "filter_regions": [
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 3,
+      "promo_short": "30-40% off suiting, up to 60% off sale",
+      "headline_signal": "RW&CO drives pre-holiday retail momentum with 30-40% suiting and outerwear promotions while capitalising on double-digit sales growth at renovated flagships.",
+      "marketing_outlook": {
+        "trend_trajectory": "Work-from-anywhere tailored suiting is shifting toward versatile holiday-ready blazers, funnel-neck wool coats, and soft textured layering pieces. Premium fabrics are balanced with stretch comfort to capture both corporate and casual festive occasions.",
+        "audience_shift": "Young professionals seeking accessible mid-range workwear are turning to RW&CO primarily during major discount events, while value-conscious buyers express sensitivity toward regular-price inflation and fabric longevity.",
+        "giordano_play": "Launch an immediate 'Premium Tailored Elegance' campaign highlighting superior fabric composition, refined tailoring, and elevated outerwear at transparent mid-luxury pricing to capture consumers seeking higher-quality alternatives."
+      },
+      "canada_market": {
+        "est_cad_millions": 225,
+        "share_of_watchlist_pct": 4.4,
+        "share_of_canada_total_pct": 0.56,
+        "canada_stores": "84 stores",
+        "basis": "Parent RCL Filing Est.",
+        "note": "84 RW&CO. stores inside Reitmans (Canada) Ltd.'s reported $776.8M CAD FY26 net revenue.",
+        "source_title": "Reitmans FY26 Filing (newswire.ca)",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqCWBBfokmql7Fo2mpp8ZsLmfSzWH1XoUe8Ha1DHUH9pG_ox41W87LhO04o-pq0noJtjlkZ2123SInYNrglgfGu9ANLBOFlKian-CYYjVUrHF8UP60tP0vbrWFnns5lh2QNyKAAtBtlU0-uLVR4qx-tGzj312mqmZ6iterJSHlR7PtREVsM9kurBNMrdAcTgU4VvAGtcJ7lnbRiOrDkQnZKABI7cMlnGRT_talnl609VzIzZRiyJ1nEk4trA=="
+      },
+      "active_regions": [
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "Active holiday campaigns promoting festive suiting, winter outerwear, and Klarna buy-now-pay-later financing across social platforms.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Running substantial pre-holiday discounts on tailored workwear, suits, outerwear, and clearance items.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Parent company Reitmans reported strong performance from store network reinvestment and flagship modernizations.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "Partnering with Klarna for flexible payment options and offering promotions on skincare partner brand Grown Alchemist.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Parent company executing disciplined inventory control and gross margin focus ahead of Q3 fiscal reporting.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Canadian consumers view RW&CO as a reliable choice for work suiting when discounted, though price increases prompt quality comparisons.",
+        "items": []
+      }
+    },
+    {
+      "rank": 9,
+      "slug": "hollister",
+      "brand": "Hollister",
+      "tier": "mid",
+      "regions_label": "North America, Europe, Asia",
+      "positioning": "Teen/young adult casual",
+      "core_categories": "Casualwear, denim, loungewear",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "Tiered discount up to thirty percent off",
+      "headline_signal": "Hollister expanded its physical presence by opening its first Irish outlet store while maintaining online tiered holiday promotions across North America, Europe, and Asia.",
+      "marketing_outlook": {
+        "trend_trajectory": "Hollister is leaning heavily into Y2K nostalgia, featuring low-rise bottoms, oversized fleece hoodies, and color-themed matching loungewear sets ('Merry Matcha'). The brand is also successfully bridging apparel with college/dorm lifestyle products via retail partner expansions.",
+        "audience_shift": "Gen-Z high schoolers and young adults are coalescing around long-term creator partnerships on TikTok and Instagram, prioritizing peer recommendations, comfortable everyday loungewear, and affordable Y2K casualwear.",
+        "giordano_play": "Capitalize on the young adult loungewear trend by introducing a 'Cozy Premium' bundle promo targeting mid-luxury casualwear buyers with elevated fabrications (like extra-fine cotton or merino blends) as a high-quality alternative to fast-fashion Y2K fleece."
+      },
+      "canada_market": {
+        "est_cad_millions": 150,
+        "share_of_watchlist_pct": 2.9,
+        "share_of_canada_total_pct": 0.38,
+        "canada_stores": "~13–15 mall stores",
+        "basis": "Store & ANF Regional Est.",
+        "note": "~14 Canadian mall stores + e-commerce within ANF's $5.3B USD global fleet.",
+        "source_title": "ScrapeHero — Hollister Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSA8X7I2KNp6QEDbyjTk4tuWczYZK7EiQ_vrVPJI5jN5rtln9ZVZVSV8HJAOtHfdARCo5I68FcRR4wr7QYVfBEPsCU-KW-pGqbOL6clFqQ4Ehwkb8NxDQ5LIQgWR10MVvGZ9zMpGl8apx0PQzRVoVjOKuw"
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "Active digital engagement across TikTok and Instagram driven by long-term creator partnerships and winter loungewear try-on hauls.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Active online exclusive holiday promotions structured in tiered bundle discounts across primary operating regions.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Recent physical retail footprint growth in Europe alongside parent company store optimization plans.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "Expansion of non-apparel retail wholesale partnerships for home and dorm products.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Strong financial performance confirmed in latest Q3 fiscal reports.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Positive community resonance around updated denim fits, cozy lounge matching sets, and nostalgia-driven marketing.",
+        "items": []
+      }
+    },
+    {
+      "rank": 10,
+      "slug": "banana_republic",
+      "brand": "Banana Republic",
+      "tier": "premium",
+      "regions_label": "North America, Asia, Europe",
+      "positioning": "Mid-high, elevated casual",
+      "core_categories": "Workwear, casualwear",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "40% off sitewide and holiday flash sales",
+      "headline_signal": "Banana Republic is running active December holiday promotions while scaling engagement via its TikTok original comedy series 'The Agency'.",
+      "marketing_outlook": {
+        "trend_trajectory": "Banana Republic is reinforcing its elevated positioning with high-end natural fabrications like 100% cashmere, Fair Isle knits, and premium suede outerwear set against cinematic global backdrops. Modern utility silhouettes and heritage archival revivals remain central to its design direction.",
+        "audience_shift": "The brand is deliberately targeting younger digitally native professionals through satirical TikTok programming while capturing value-conscious mid-luxury shoppers seeking refined elevated casualwear during peak holiday sales.",
+        "giordano_play": "Launch an immediate Giordano 'Elevated Winter Essentials' campaign showcasing premium merino wool and structured tailored coats, offering a targeted 30-35% holiday bundle deal to counter Banana Republic's cashmere promotional drive."
+      },
+      "canada_market": {
+        "est_cad_millions": 310,
+        "share_of_watchlist_pct": 6.0,
+        "share_of_canada_total_pct": 0.78,
+        "canada_stores": "~52 stores",
+        "basis": "Store & Gap Canada Est.",
+        "note": "~52 Canadian stores (~48% in Ontario) inside Gap Inc.'s ~$1.6B CAD total Canadian sales.",
+        "source_title": "ScrapeHero / Gap Inc. Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg9YUztAx6AMGnLuRttaa-vJWc9FcuxKfLde-69-bw0GX4sJeQ_l0aBfnpcBECUhKSDobfpJz6TZ2VQff0NZDxk_DmSbLXEx4U2ZkldpTsaf5bSORcNUfnhVMw_ZADIupFvSKHWfd_LgDs9rg0HDue1x5TPBlqxgOQgBw="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "Active entertainment marketing with a TikTok sitcom series and celebrity holiday social campaigns.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Widespread December holiday promotional push across main retail and factory outlets.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Strategic executive positioning under Gap Inc. turnaround efforts.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "Recent capsule collaborations with contemporary fashion brands Zankov and La Ligne.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Industry analysts highlighting Gap Inc.'s 'Fashiontainment' strategy and social-first customer acquisition.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Positive reception for winter wardrobe staples and high promo availability.",
+        "items": []
+      }
+    },
+    {
+      "rank": 11,
+      "slug": "american_eagle",
+      "brand": "American Eagle",
+      "tier": "mid",
+      "regions_label": "Global (US, Canada, Asia, Europe)",
+      "positioning": "Mid-range, youth-focused",
+      "core_categories": "Denim, casualwear, intimates",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 3,
+      "promo_short": "30-50% off sitewide holiday sale",
+      "headline_signal": "American Eagle reported Q3 2026 revenue of $1.43B with Aerie comps jumping 18% while namesake denim fell 1%, driving aggressive 30-50% off Q4 holiday promotions.",
+      "marketing_outlook": {
+        "trend_trajectory": "Consumer demand is rapidly shifting toward cozy fleece, plush loungewear, and active bottoms (OFFL/NE), while traditional rigid denim sees mild cooling across core youth demographics.",
+        "audience_shift": "Gen Z and young millennial shoppers are forming around un-retouched, authentic lifestyle aesthetics and high-stretch comfort wear, defecting from stiff denim to everyday active loungewear.",
+        "giordano_play": "Launch an immediate 'Pure Comfort & Natural Fiber' holiday campaign for Giordano, highlighting premium cotton-rich lounge sets and relaxed smart-casuals to counter competitor synthetic blends and win over comfort-seeking youth."
+      },
+      "canada_market": {
+        "est_cad_millions": 615,
+        "share_of_watchlist_pct": 11.9,
+        "share_of_canada_total_pct": 1.54,
+        "canada_stores": "Dozens of mall doors (2nd largest int'l mkt)",
+        "basis": "Regional Revenue Share Est.",
+        "note": "Canada represents ~8% of AEO's $5.55B USD (~$7.7B CAD) revenue across AE & Aerie.",
+        "source_title": "ECDB / AEO Canada Footprint",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_uF-yjXAzoQxKVwovHSWrX1SNl3CCv39Z01isr4L9KRXuzqi2kz6f7odrtuLbES0CxcPchUc_7moCfKvCFNuWEkhLZOLvTPI3mGmWYGK0IEadJXloKfvofY3B9EuvBRmqS8nDFVOmsg=="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "Strong social traction surrounding December coupon code sharing on Reddit and ongoing engagement around Aerie's anti-AI body authenticity narrative.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "AEO launched a deep sitewide Q4 Holiday Deal event across web and retail channels.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "AEO released Q3 2026 financial results showing a surge in Aerie offsetting core AE brand softness, alongside insider share filings.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "No major new activity detected",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Management insights point toward strong Q4 momentum driven by fleece, active bottoms, and loungewear categories.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Community buzz is focused on maximizing Q4 holiday discounts alongside minor user feedback on synthetic fabric ratios.",
+        "items": []
+      }
+    },
+    {
+      "rank": 12,
+      "slug": "hm",
+      "brand": "H&M",
+      "tier": "fast",
+      "regions_label": "Global",
+      "positioning": "Fast fashion, affordable",
+      "core_categories": "Apparel, accessories, basics",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 3,
+      "social_activity_level": 4,
+      "sentiment_score": 3,
+      "promo_short": "Winter arrivals and holiday collections active",
+      "headline_signal": "H&M launched its H&M Atelier Holiday 2026 collection alongside high-end winter staples reminiscent of quiet luxury.",
+      "marketing_outlook": {
+        "trend_trajectory": "Silhouettes lean heavily toward elevated, expensive-looking winter staples, premium outerwear, and Row-coded minimalist designs.",
+        "audience_shift": "Consumers are actively hunting for sophisticated cold-weather pieces, looking for affordable alternatives to luxury tailoring and outerwear.",
+        "giordano_play": "Giordano should leverage its core competency in clean, high-quality essentials by launching a 'Quiet Comfort' winter basics campaign that counters fast-fashion wear-and-tear."
+      },
+      "canada_market": {
+        "est_cad_millions": 670,
+        "share_of_watchlist_pct": 13.0,
+        "share_of_canada_total_pct": 1.68,
+        "canada_stores": "~80–90 stores",
+        "basis": "Store & Global Revenue Est.",
+        "note": "~85 Canadian stores within ~4,050 global fleet (~$32B CAD global sales).",
+        "source_title": "H&M Group Annual Results",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNQOM9B4PqVItZ6M-0n_hP6H3OrWorGgTpiR4QTj6yRLesKGtjDZUfHsLXpbRmQkveSiBCdjvxOeVM00hJBLwzuAohfFQRL9J8VpclcmzEFDPHS70sJrR1qBa6g0Hbz_DifU4-IdG70DcDVmbAzfKxwTE2JZnsp6z2ZqY="
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "active",
+        "note": "Social channels and fashion media are highlighting H&M's high-end-looking winter arrivals.",
+        "items": [
+          {
+            "summary": "Fashion media spotlights Row-coded new arrivals from H&M and COS driving high consumer interest.",
+            "date_or_window": "Dec 2026",
+            "source_title": "30 The Row–Coded New Arrivals From Zara, COS, and H&M That Will Fly Out of Stock",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUd2bVJTdWstakpRRzhaZWNZWGVpTzdCNW5QVEhDM0c5ZTNxTzFlamVJbl9fWUhCRTVPYWRtbGE0dElwYW9kMWpBeDA1aGFxZzVacjVkalBsVTgxa0hyRDNXMUFIYkF3UE1pMnIzYnV0cHE4amI1Z1BMOG1aekVhQ1ZKak51N012bXNaMUtzNTdfQQ?oc=5"
+          },
+          {
+            "summary": "H&M quietly drops expensive-looking winter staples targeting minimalist aesthetic trends.",
+            "date_or_window": "Dec 2026",
+            "source_title": "H&M Just Quietly Dropped the Most Expensive-Looking Winter Staples",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iSVh6cFRwMEI1VXpJMFh0QjRHR0wyLTVDbHdvTEx4NDNONTF3cTJGOUk1aU1pTXkwNXhzRHZaSmRxNTFRdjBqN05sUFEtc2NHeXk4RHc5SkkxQQ?oc=5"
+          }
+        ]
+      },
+      "discounts_promotions": {
+        "status": "active",
+        "note": "Transitioning from Black Friday promotions toward holiday gifting and seasonal collections.",
+        "items": [
+          {
+            "summary": "Black Friday sales offered up to 40% off on dresses, coats, and holiday essentials.",
+            "date_or_window": "Late Nov 2026",
+            "source_title": "H&M’s up to 40% off Black Friday sale is live – these are the expensive-looking dresses and coats to shop first",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VdkdSZkVYX3NKTnVJUmt3NkxJS0FnajdKZnItYTRHczRJWkpIY3pWOGU5TkZrT1Z6SFkwVzUxdXZ4RHd3dk9oZVVaMjF0RkdiNjI4UGNWbUJ6R3NLdzlpc1JPTUt3S3I1MW9qcktSXzNLRjA?oc=5"
+          }
+        ]
+      },
+      "pr_corporate_expansion": {
+        "status": "active",
+        "note": "Store footprint adjustments including upcoming closures and ongoing protests.",
+        "items": [
+          {
+            "summary": "H&M announced the shutdown of its flagship Perth CBD store scheduled for New Year's Eve.",
+            "date_or_window": "Nov-Dec 2026",
+            "source_title": "Fashion giant H&M to shut flagship Perth CBD store on New Year's Eve",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3hIQ2J4THh5OFVsTzRfWlNjVjBXMVREbjd4UV95NG1Sa01qZHhVYVh6Ukk5UV9GcHVRd19vTjVaTmdWSUVSQUVCQ0Jua3VvQlV4U25CZmVueDdlQU5USmpsakFOc3QxLWZKMjFXTVhqVWFETWVUX1RnVDRadGprRDNSSkhRZ0VIRW5ocENlU18yXzBMci0wMkNlNHZTN0d3Z20zMG9yQkI1bmQtV2lRMA?oc=5"
+          },
+          {
+            "summary": "PETA organized protests targeting H&M locations over material sourcing.",
+            "date_or_window": "Late Nov 2026",
+            "source_title": "PETA Plans Gruesome Props For East Bay H&M Protest",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFhSWkNNVk9XeVpzdUl3VkhkRUpSbXVxd21yN1pVVS1JNU5YNWtzWUxWLXFkeTNXTkpIc195WU9oMlEtVjREOVpjaEpVSUtBaUxiS2dreW9DU1pLaFVYRUNmc1NBYlR0elhNQTFVdnhQZy1kQjlySDZDanR1V1Y0VDQxc3F4VlJreUwwekNMQldCRHhvdHc?oc=5"
+          }
+        ]
+      },
+      "partnerships_collabs": {
+        "status": "active",
+        "note": "Focus on in-house premium lines like Atelier alongside historic retrospectives.",
+        "items": [
+          {
+            "summary": "H&M officially launched its Atelier Holiday 2026 collection emphasizing poetic winter tailoring.",
+            "date_or_window": "Dec 2026",
+            "source_title": "H&M ATELIER HOLIDAY 2026: A POETIC WINTER",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zM01vUGhRWFk3RkNMRk5jelBQVlhxMTduaTVHMWZfTHVsUGJSVXFvcTYxWUJLRExsUUZJZ2Vac2Flc0oxam03bWhPSkdHcnh6MnpURzE0TVZZSUV5aHFXQmdkSHJqWWJKWTd3TlRPYlVJV1NvQ0tqdlNhYXVfdmc?oc=5"
+          },
+          {
+            "summary": "Retrospective event held celebrating the landmark Alexander Wang x H&M collaboration in New York.",
+            "date_or_window": "Dec 2026",
+            "source_title": "La soirée Alexander Wang x H&M à New York",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEVSaDdBVGJwa1F6ZUZRdDBudURZcmE0STdkTzFuQm9pYWwwVE8zR0NMcHYyR0xFWG5ybFJLTHBHeExfWTNWOW5DS29zZ3NYbW1XVzJuRUJsRlFzM09OT25kc2JGYS1QUWZ6azhYTnpHTnJ3T0phU1drTW53R3pXVWhZN0o1QWZjTm5EMk9Fb25uTEY3d2FLdHV5aw?oc=5"
+          }
+        ]
+      },
+      "industry_insights": {
+        "status": "active",
+        "note": "Global fashion supply chains face shifts as brands alter sourcing locations.",
+        "items": [
+          {
+            "summary": "Global fashion brands are shifting production orders away from Bangladesh toward India due to regional unrest.",
+            "date_or_window": "Late Nov 2026",
+            "source_title": "EXCLUSIVE: Global fashion brands shift orders from Bangladesh to India amid unrest - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQWJhaVBEcEFiX2hwb0lHanFvdTJncnpwM3JVMEh6WTUxSmhaWjV6MHcwdGJueHd5M1pmcVB2VG9UbGxKbzlseklNR2FjNHFWMlFLbmxLQkxxeXptM1VWUVRkWngxS2dwNTVWTng2NXcyUlo4NHM5OFM3NWNsNUY2WkdJblJmcVFRaVV4X1IweXZQWUJya01ZVi1qc19IVjF1OGEtQU9aVDd0eW5xYnBkQkxhcWg0dHFUWEwyYzlPdkdqZw?oc=5"
+          }
+        ]
+      },
+      "community_sentiment": {
+        "status": "active",
+        "note": "Consumer reception is strong for minimalist, higher-end aesthetic drops but encounters localized activist pressure.",
+        "items": [
+          {
+            "summary": "Shoppers express high demand for H&M pieces that mimic luxury quiet-luxury aesthetics at lower price points.",
+            "date_or_window": "Dec 2026",
+            "source_title": "30 The Row–Coded New Arrivals From Zara, COS, and H&M That Will Fly Out of Stock",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUd2bVJTdWstakpRRzhaZWNZWGVpTzdCNW5QVEhDM0c5ZTNxTzFlamVJbl9fWUhCRTVPYWRtbGE0dElwYW9kMWpBeDA1aGFxZzVacjVkalBsVTgxa0hyRDNXMUFIYkF3UE1pMnIzYnV0cHE4amI1Z1BMOG1aekVhQ1ZKak51N012bXNaMUtzNTdfQQ?oc=5"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "slug": "mango",
+      "brand": "Mango",
+      "tier": "fast",
+      "regions_label": "Europe, North America, Asia",
+      "positioning": "Affordable fast fashion",
+      "core_categories": "Apparel, womenswear, accessories",
+      "filter_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "promotional_intensity": 4,
+      "social_activity_level": 4,
+      "sentiment_score": 4,
+      "promo_short": "30% off select holiday winter collection",
+      "headline_signal": "Mango officially launched 'Rilly by MANGO', repositioning its teen business into an endorsed standalone brand targeting young adults up to age 25.",
+      "marketing_outlook": {
+        "trend_trajectory": "Winter silhouettes lean into softer tailoring and tactile luxury, featuring shaggy green faux-fur jackets, lace-trimmed slips, and structured coats with detachable fur lapels. Dark winter florals, deep burgundy accents, and versatile day-to-night partywear dominate current merchandising.",
+        "audience_shift": "Mango is expanding heavily into Gen Z young adults (ages 18–25) transitioning from university into early careers via the standalone Rilly brand. This move captures younger consumers early while maintaining its core aspirational womenswear demographic looking for affordable European tailoring.",
+        "giordano_play": "Launch an immediate 'Work-to-Weekend Premium Knitwear' holiday push for Giordano, emphasizing high-grade wool blends and clean tailoring at accessible prices to directly counter Mango's synthetic fast-fashion winter drops."
+      },
+      "canada_market": {
+        "est_cad_millions": 85,
+        "share_of_watchlist_pct": 1.7,
+        "share_of_canada_total_pct": 0.21,
+        "canada_stores": "~10–12 standalone stores",
+        "basis": "Store Expansion Est.",
+        "note": "Rapid Canadian re-entry via Fox Group (~10–12 GTA & Quebec mall flagships + e-commerce).",
+        "source_title": "Retail Insight Network — Mango Canada",
+        "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAu9FtO-CLZj0vulLf62aVToVO87uDNfQgIVQt0_gtN8lfe2ktc7-7H6A9S013S36o5bEtvDwH6FJXBalsfn6MZcGsqoF7uMaJPBdtXJeoTZ4cRg5fW7FHWEnBK9o6CF67TmTfI8vKozcejqQjzeV3LOqt7Gx9BC_0bYQs"
+      },
+      "active_regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "social_media": {
+        "status": "no_major_activity",
+        "note": "High engagement around Winter 2026 collection hauls, quiet store walkthroughs, and festive partywear try-ons on YouTube and TikTok.",
+        "items": []
+      },
+      "discounts_promotions": {
+        "status": "no_major_activity",
+        "note": "Active holiday e-commerce promos offering up to 30% off select winter outerwear and festive partywear.",
+        "items": []
+      },
+      "pr_corporate_expansion": {
+        "status": "no_major_activity",
+        "note": "Major corporate brand evolution announced with the relaunch of MANGO Teen into Rilly by MANGO.",
+        "items": []
+      },
+      "partnerships_collabs": {
+        "status": "no_major_activity",
+        "note": "No major new activity detected in the last 24-72 hours.",
+        "items": []
+      },
+      "industry_insights": {
+        "status": "no_major_activity",
+        "note": "Industry analysts highlight Mango's endorsed-brand strategy to drive market share in young adult lifestyle retail.",
+        "items": []
+      },
+      "community_sentiment": {
+        "status": "no_major_activity",
+        "note": "Positive sentiment around winter outerwear quality and enthusiasm for the elevated young adult line.",
+        "items": []
+      }
+    }
+  ]
+}

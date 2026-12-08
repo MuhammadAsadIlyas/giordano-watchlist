@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-06T22:20:31.162998+00:00",
-  "latest_date": "2026-12-06",
+  "updated_at": "2026-12-08T04:10:41.059245+00:00",
+  "latest_date": "2026-12-08",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "week_label": "Week of Dec 07 – Dec 13, 2026",
+      "file": "data/daily/2026-12-08.json",
+      "brands_count": 13,
+      "citations_count": 51,
+      "avg_promo": 3.15,
+      "avg_social": 4.0,
+      "avg_sentiment": 3.85,
+      "headline": "As global retail rivals balance heavy pre-holiday discounting with physical flagship expansions, Giordano must capture mid-luxury demand by positioning natural-fiber knitwear and structured outerwear against fast-fashion synthetic basics."
+    },
     {
       "date": "2026-12-06",
       "month": "2026-12",
