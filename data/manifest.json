@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-08T04:10:41.059245+00:00",
-  "latest_date": "2026-12-08",
+  "updated_at": "2026-12-09T01:15:58.552763+00:00",
+  "latest_date": "2026-12-09",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-09",
+      "month": "2026-12",
+      "week_label": "Week of Dec 07 – Dec 13, 2026",
+      "file": "data/daily/2026-12-09.json",
+      "brands_count": 13,
+      "citations_count": 33,
+      "avg_promo": 3.38,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.92,
+      "headline": "Global apparel competitors are driving aggressive holiday markdowns and footprint expansions, opening a strategic window for Giordano to capture aspirational shoppers with premium natural fibers and elevated smart-casual bundling."
+    },
     {
       "date": "2026-12-08",
       "month": "2026-12",
