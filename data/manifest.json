@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-11T07:33:41.383567+00:00",
-  "latest_date": "2026-12-11",
+  "updated_at": "2026-12-12T07:34:01.395661+00:00",
+  "latest_date": "2026-12-12",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-12",
+      "month": "2026-12",
+      "week_label": "Week of Dec 07 – Dec 13, 2026",
+      "file": "data/daily/2026-12-12.json",
+      "brands_count": 13,
+      "citations_count": 53,
+      "avg_promo": 3.62,
+      "avg_social": 4.08,
+      "avg_sentiment": 3.69,
+      "headline": "As competitors heavily discount and scale localized activations across Asia and North America, Giordano must leverage elevated natural knits, express delivery, and social micro-dramas to capture mid-luxury gifting demand."
+    },
     {
       "date": "2026-12-11",
       "month": "2026-12",
