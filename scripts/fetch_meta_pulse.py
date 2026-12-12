@@ -10,7 +10,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v21.0")
+GRAPH_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")
 TIMEFRAME_PRESETS = [
     ("24H", "24 Hours", "today", False),
     ("48H", "48 Hours", "last_2d", True),
@@ -23,14 +23,18 @@ TIMEFRAME_PRESETS = [
 
 
 def graph_get(path: str, params: dict, token: str) -> dict:
-    query = dict(params)
-    query["access_token"] = token
-    encoded = urllib.parse.urlencode(query)
+    # Token travels in a header, never in the URL (URLs end up in proxy and error logs).
+    encoded = urllib.parse.urlencode(params)
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{path}?{encoded}"
-    req = urllib.request.Request(url, headers={"Accept": "application/json"})
+    req = urllib.request.Request(
+        url, headers={"Accept": "application/json", "Authorization": f"Bearer {token}"}
+    )
     try:
         with urllib.request.urlopen(req, timeout=25) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+            body = json.loads(resp.read().decode("utf-8"))
+            if "error" in body or not isinstance(body.get("data"), list):
+                raise RuntimeError(f"Unexpected Meta API response: {str(body)[:300]}")
+            return body
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", errors="replace")
         raise RuntimeError(f"Meta API HTTP {exc.code}: {body}") from exc
@@ -40,8 +44,10 @@ def extract_roas(row: dict) -> float:
     for key in ("purchase_roas", "website_purchase_roas"):
         items = row.get(key) or []
         if items and isinstance(items, list):
+            # Prefer the de-duplicated omni_purchase value over pixel/app-specific ones.
+            chosen = next((i for i in items if i.get("action_type") == "omni_purchase"), items[0])
             try:
-                return round(float(items[0].get("value", 0)), 2)
+                return round(float(chosen.get("value", 0)), 2)
             except (TypeError, ValueError):
                 pass
     return 0.0
@@ -82,7 +88,7 @@ def fetch_timeframe(account_id: str, token: str, tf_key: str, tf_label: str, pre
             "level": "campaign",
             "date_preset": preset,
             "limit": "50",
-            "fields": "campaign_name,spend,ctr,cpc,frequency,purchase_roas,website_purchase_roas,actions",
+            "fields": "campaign_name,spend,ctr,cpc,frequency,purchase_roas,website_purchase_roas,actions,account_currency",
         },
         token,
     )
@@ -142,8 +148,8 @@ def fetch_timeframe(account_id: str, token: str, tf_key: str, tf_label: str, pre
         "blendedCtr": blended_ctr,
         "avgCpc": avg_cpc,
         "cac": cac,
-        "ltv": round(cac * 2.8, 2) if cac > 0 else 0.0,
         "activeCampaignCount": len(campaigns),
+        "currency": next((r.get("account_currency") for r in rows if r.get("account_currency")), None),
         "series": series,
         "campaigns": campaigns,
     }
@@ -241,17 +247,21 @@ def main() -> int:
         except Exception as exc:
             print(f"Warning: failed timeframe {key}: {exc}", file=sys.stderr)
 
+    if not timeframes:
+        # Never publish an all-failed fetch as "LIVE" zeros; keep the previous feed.
+        print("[error] Every Meta timeframe request failed; leaving the existing feed untouched.", file=sys.stderr)
+        return 1
+
     launched_ads, flagged_issues = fetch_ads_and_issues(account_id, token)
     today_tf = timeframes.get("24H") or timeframes.get("1W") or {}
     month_tf = timeframes.get("1M") or today_tf
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "currency": "CAD",
+        "currency": today_tf.get("currency") or month_tf.get("currency") or "CAD",
         "dataSourceStatus": "LIVE_META_API",
         "accountIdMasked": f"act_••••{account_id[-4:]}" if len(account_id) >= 4 else "act_live",
         "activeCampaignsThisMonth": month_tf.get("activeCampaignCount", 0),
-        "customerLtv": month_tf.get("ltv", 0.0),
         "blendedCac": month_tf.get("cac", 0.0),
         "timeframes": timeframes,
         "campaigns": today_tf.get("campaigns", []),
