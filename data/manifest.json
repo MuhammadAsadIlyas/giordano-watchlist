@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-12T07:34:01.395661+00:00",
-  "latest_date": "2026-12-12",
+  "updated_at": "2026-12-13T05:54:38.838574+00:00",
+  "latest_date": "2026-12-13",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-13",
+      "month": "2026-12",
+      "week_label": "Week of Dec 07 – Dec 13, 2026",
+      "file": "data/daily/2026-12-13.json",
+      "brands_count": 13,
+      "citations_count": 34,
+      "avg_promo": 3.62,
+      "avg_social": 4.0,
+      "avg_sentiment": 3.92,
+      "headline": "As global competitors drive aggressive mid-December markdowns and flash sales, Giordano can capture market share by countering fast-fashion partywear with natural, high-durability winter staples and rapid urban fulfillment."
+    },
     {
       "date": "2026-12-12",
       "month": "2026-12",
