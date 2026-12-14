@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-13T05:54:38.838574+00:00",
-  "latest_date": "2026-12-13",
+  "updated_at": "2026-12-14T05:33:40.798656+00:00",
+  "latest_date": "2026-12-14",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-14",
+      "month": "2026-12",
+      "week_label": "Week of Dec 14 – Dec 20, 2026",
+      "file": "data/daily/2026-12-14.json",
+      "brands_count": 13,
+      "citations_count": 24,
+      "avg_promo": 3.54,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.77,
+      "headline": "Global casualwear rivals are driving aggressive 40-50% markdowns and designer capsules, opening a strategic window for Giordano to capture holiday shoppers through premium natural-blend essentials."
+    },
     {
       "date": "2026-12-13",
       "month": "2026-12",
