@@ -1,100 +1,288 @@
 {
-  "updatedAt": "2026-12-07T18:45:00Z",
-  "sourceCount": 24,
-  "industryShares": [
-    {"sector": "Grocery & Supermarket Retail", "sharePct": 41.2, "yoyGrowthPct": 3.8, "annualRevenue": "$154B CAD", "keyPlayers": "Loblaw, Sobeys, Metro, Costco, Walmart"},
-    {"sector": "Quick-Service Restaurants (QSR)", "sharePct": 21.5, "yoyGrowthPct": 5.4, "annualRevenue": "$44.8B CAD", "keyPlayers": "Tim Hortons, McDonald's, A&W, Chipotle"},
-    {"sector": "Full-Service & Casual Dining", "sharePct": 14.8, "yoyGrowthPct": 1.9, "annualRevenue": "$31.2B CAD", "keyPlayers": "Recipe Unlimited, Earls, Cactus Club, Joeys"},
-    {"sector": "Packaged CPG & Functional Foods", "sharePct": 9.6, "yoyGrowthPct": 4.2, "annualRevenue": "$22.4B CAD", "keyPlayers": "Maple Leaf, Saputo, McCain, Lactalis"},
-    {"sector": "Beverage, Craft & Functional RTD", "sharePct": 6.4, "yoyGrowthPct": 6.1, "annualRevenue": "$14.9B CAD", "keyPlayers": "Lassonde, Molson Coors, Athletic, Poppi"},
-    {"sector": "Specialty Coffee, Bakery & Cafe", "sharePct": 4.1, "yoyGrowthPct": 7.3, "annualRevenue": "$9.6B CAD", "keyPlayers": "Starbucks CA, Second Cup, Balzac's, COBS"},
-    {"sector": "Ghost Kitchens & Meal Kits", "sharePct": 2.4, "yoyGrowthPct": 2.7, "annualRevenue": "$5.5B CAD", "keyPlayers": "HelloFresh CA, Goodfood, Uber Eats Hubs"}
-  ],
-  "cityUpdates": [
-    {
-      "city": "Vancouver",
-      "province": "BC",
-      "xPct": 0.16,
-      "yPct": 0.68,
-      "marketSharePct": 15.8,
-      "headline": "Port Dwell Times & Specialty Beverage Boom Reshape Lower Mainland Margins",
-      "detail": "Metro Vancouver leads Canada in functional RTD beverage velocity (+14% YoY) and Asian-fusion fast-casual openings, while cold-chain drayage fees at Port of Vancouver rose 6.5%.",
-      "topTrend": "Plant-forward QSR & zero-proof RTDs"
-    },
-    {
-      "city": "Toronto",
-      "province": "ON",
-      "xPct": 0.67,
-      "yPct": 0.77,
-      "marketSharePct": 34.6,
-      "headline": "GTA Suburban Power Centres Outperform Downtown Core on Rent-to-Revenue",
-      "detail": "Greater Toronto accounts for over a third of national F&B spend. Suburban Mississauga, Vaughan, and Markham pads beat downtown core unit economics by 310 bps.",
-      "topTrend": "Private-label value packs & suburban QSR"
-    },
-    {
-      "city": "Montreal",
-      "province": "QC",
-      "xPct": 0.76,
-      "yPct": 0.70,
-      "marketSharePct": 19.2,
-      "headline": "Quebec Local-Sourcing Mandate & Bakery Specialty Growth Hold 19.2% Share",
-      "detail": "Aliments du Québec shelf callouts lift local CPG conversion by 22% across Metro and IGA banners; artisan bakery & café concepts lead foot-traffic recovery.",
-      "topTrend": "Local provenance & artisan café retail"
-    },
-    {
-      "city": "Calgary",
-      "province": "AB",
-      "xPct": 0.29,
-      "yPct": 0.64,
-      "marketSharePct": 11.4,
-      "headline": "Population Inflow Fuels Alberta Foodservice & Warehouse Club Gains",
-      "detail": "Interprovincial migration pushed Calgary-Edmonton grocery & club basket volume up +6.8% YoY, outpacing the national average.",
-      "topTrend": "Bulk family packs & protein-focused menus"
-    },
-    {
-      "city": "Ottawa",
-      "province": "ON",
-      "xPct": 0.72,
-      "yPct": 0.73,
-      "marketSharePct": 6.2,
-      "headline": "Hybrid Office Cadence Shifts Lunch Spend to Tue–Thu Peak Windows",
-      "detail": "Downtown Ottawa operators report 72% of weekly lunch revenue concentrated Tuesday through Thursday, driving dynamic labor scheduling.",
-      "topTrend": "Mid-week catering & grab-and-go"
-    },
-    {
-      "city": "Halifax",
-      "province": "NS",
-      "xPct": 0.89,
-      "yPct": 0.69,
-      "marketSharePct": 4.9,
-      "headline": "Atlantic Seafood Export Rebound & Regional Grocer Investments",
-      "detail": "East Coast cold-storage upgrades and rising Halifax metro population support 5.1% YoY growth in specialty grocery.",
-      "topTrend": "Traceable seafood & coastal CPG"
-    }
-  ],
+  "updatedAt": "2026-12-08T03:00:08Z",
+  "dataSourceStatus": "LIVE_RSS",
+  "sourceCount": 22,
   "articles": [
-    {"tag": "MARKET SHARE", "contentType": "REPORT", "headline": "Canadian Grocer Annual Report: Private-Label & Value-Tier F&B Hit 39% Basket Share", "source": "Canadian Grocer", "keyStat": "39% Basket Share", "takeaway": "Position premium CPG SKUs around clear functional value and multi-pack pantry economics.", "deepSummary": "National grocers expanded private-label facings across pantry staples, frozen meals, and functional beverages. Branded suppliers holding velocity did so via club-size value packs and clean-label differentiation.", "url": "https://canadiangrocer.com/", "publishedAt": "2026-12-07T14:00:00Z"},
-    {"tag": "STATISTICS", "contentType": "STATISTICS", "headline": "StatCan Retail Trade: Canadian Food & Beverage Store Sales Climb +3.8% YoY", "source": "Statistics Canada", "keyStat": "+3.8% YoY", "takeaway": "Volume growth is stabilizing as food inflation cools toward 2.4%, shifting focus to unit volume.", "deepSummary": "Statistics Canada monthly retail trade survey shows supermarket and specialty food store receipts rose across Ontario, BC, and Alberta, with discounters capturing 61% of incremental trips.", "url": "https://www150.statcan.gc.ca/", "publishedAt": "2026-12-07T12:30:00Z"},
-    {"tag": "TAX / POLICY", "contentType": "REPORT", "headline": "Dalhousie Canada Food Price Report 2026: Household Food Spend Forecast Up 3–5%", "source": "Dalhousie Agri-Food Lab", "keyStat": "+3–5% Forecast", "takeaway": "Expect continued shopper sensitivity on center-store pricing and higher demand for value bundles.", "deepSummary": "Researchers at Dalhousie, Guelph, UBC, and Saskatchewan project meat, bakery, and restaurant categories will lead modest 2026–2027 price increases amid climate and freight pressures.", "url": "https://www.dal.ca/sites/agri-food.html", "publishedAt": "2026-12-07T11:00:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "INSIGHT", "headline": "Restaurants Canada Outlook: QSR Drive-Thru & Digital Ordering Drive 64% of Traffic", "source": "Restaurants Canada", "keyStat": "64% Digital/DT", "takeaway": "Loyalty app integration and speed-of-service remain the highest-ROI levers for Canadian foodservice.", "deepSummary": "Full-service dining faces persistent menu-price resistance, while QSR operators using mobile order-ahead and bundled value meals gained 280 bps of sector share.", "url": "https://www.restaurantscanada.org/", "publishedAt": "2026-12-07T10:15:00Z"},
-    {"tag": "TAX / POLICY", "contentType": "REPORT", "headline": "Federal Packaging EPR & Beverage Container Rules Reshape 2027 Landed Unit Margins", "source": "Food in Canada", "keyStat": "2027 EPR Compliance", "takeaway": "Audit SKU-level Extended Producer Responsibility fee schedules before locking 2027 wholesale cards.", "deepSummary": "Ontario's Circular Materials transition and BC's expanded packaging tiers impose higher per-gram fees on multi-layer films and non-recyclable plastics.", "url": "https://www.foodincanada.com/", "publishedAt": "2026-12-06T18:20:00Z"},
-    {"tag": "SUPPLY CHAIN", "contentType": "INSIGHT", "headline": "Cold-Chain Rail & West Coast Port Dwell Times Tighten Ahead of Winter Replenishment", "source": "Food in Canada", "keyStat": "+6 Days Buffer", "takeaway": "Add 6-day safety buffer on GTA-bound LTL reefer lanes and pre-book Vancouver drayage.", "deepSummary": "Winter weather slowdowns through the Rockies and container bunching at Deltaport and Centerm are extending inland transit times for imported ingredients.", "url": "https://www.foodincanada.com/supply-chain/", "publishedAt": "2026-12-06T16:40:00Z"},
-    {"tag": "EXPANSION", "contentType": "INSIGHT", "headline": "Suburban Toronto, Calgary & Ottawa Power Centres Lead New F&B Pad Openings", "source": "Retail Insider", "keyStat": "+310 bps Rent Ratio", "takeaway": "Suburban pad sites beat downtown cores on rent-to-revenue ratio by 310 bps for emerging F&B.", "deepSummary": "Lower NNN occupancy costs and ample parking for delivery couriers have made suburban lifestyle centres the top expansion target for fast-casual chains.", "url": "https://retail-insider.com/", "publishedAt": "2026-12-06T15:00:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "OPINION", "headline": "Opinion: Why Canada's Grocery Code of Conduct Needs Teeth to Protect Challenger Brands", "source": "Globe & Mail Business", "keyStat": "Code of Conduct", "takeaway": "Mid-sized CPG suppliers should document unilateral chargebacks and listing-fee disputes under the new code.", "deepSummary": "Industry columnists argue voluntary dispute resolution must be backed by transparent penalty tracking so regional Canadian food makers aren't squeezed out by megabrand slotting fees.", "url": "https://www.theglobeandmail.com/business/", "publishedAt": "2026-12-06T13:10:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "STATISTICS", "headline": "Loblaw & Metro Q4 Check-In: Discount Banners Outpace Conventional Stores by 420 bps", "source": "Financial Post", "keyStat": "+420 bps Discount", "takeaway": "Ensure core SKUs have pack-size formats tailored for No Frills, Maxi, and FreshCo.", "deepSummary": "No Frills, Food Basics, and Maxi continue converting conventional shoppers, pushing CPG teams to build dedicated discount-channel price-pack architectures.", "url": "https://financialpost.com/", "publishedAt": "2026-12-06T11:30:00Z"},
-    {"tag": "EXPANSION", "contentType": "INSIGHT", "headline": "Vancouver Functional Beverage & Zero-Proof Cocktail Category Surges +14% YoY", "source": "Business in Vancouver", "keyStat": "+14% YoY RTD", "takeaway": "Test functional, low-sugar RTD SKUs in BC natural-channel grocers before national rollout.", "deepSummary": "Prebiotic sodas, adaptogenic teas, and zero-proof aperitifs are capturing prime endcap space in Whole Foods, Choices, and Urban Fare across Metro Vancouver.", "url": "https://biv.com/", "publishedAt": "2026-12-05T19:00:00Z"},
-    {"tag": "SUPPLY CHAIN", "contentType": "REPORT", "headline": "CFIA Front-of-Package Nutrition Symbol Deadline Approaches for High-Sodium & Sugar SKUs", "source": "Food in Canada", "keyStat": "Jan 2026–27 Rollout", "takeaway": "Complete label plate revisions and reformulation trials early to avoid print-run bottlenecks.", "deepSummary": "Health Canada's mandatory FOP magnifying-glass symbol for saturated fat, sugars, and sodium is prompting CPG brands to tweak recipes below thresholds.", "url": "https://inspection.canada.ca/", "publishedAt": "2026-12-05T17:15:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "INSIGHT", "headline": "RestoBiz Survey: 58% of Canadian Operators Deploying AI Forecasting to Cut Food Waste", "source": "RestoBiz Canada", "keyStat": "58% Adoption", "takeaway": "Automated prep-sheet and POS demand forecasting can recover 1.8–2.5% of restaurant EBITDA.", "deepSummary": "With prime costs (food + labor) hovering near 67%, multi-unit Canadian operators are investing in kitchen display and automated supplier ordering.", "url": "https://www.restobiz.ca/", "publishedAt": "2026-12-05T15:30:00Z"},
-    {"tag": "EXPANSION", "contentType": "INSIGHT", "headline": "Toronto Hospitality Report: Boutique Coffee & Matcha Concepts Expand Into High-Density Condos", "source": "Toronto Star Business", "keyStat": "24 New Openings", "takeaway": "Small-footprint 450 sq ft espresso/matcha bars achieve payback under 11 months in transit-linked towers.", "deepSummary": "Lower buildout capex and high morning ticket frequency make compact specialty beverage kiosks resilient against commercial rent inflation.", "url": "https://www.thestar.com/business/", "publishedAt": "2026-12-05T13:45:00Z"},
-    {"tag": "SUPPLY CHAIN", "contentType": "STATISTICS", "headline": "Canadian Dairy & Protein Processing Capacity Hits 94% Utilization in Ontario & Quebec", "source": "DairyReporter", "keyStat": "94% Utilization", "takeaway": "Lock co-packing slots 16 weeks out for high-protein yogurt, kefir, and dairy-based RTDs.", "deepSummary": "Surge in high-protein snacking has tightened co-manufacturing capacity across Eastern Canada, raising minimum order quantities.", "url": "https://www.dairyreporter.com/", "publishedAt": "2026-12-05T11:20:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "OPINION", "headline": "Opinion: Why 'Shrinkflation' Backlash Is Driving Consumers Back to Transparent Bulk Formats", "source": "Foodservice & Hospitality", "keyStat": "Consumer Trust", "takeaway": "Highlight net weight per dollar clearly on front-of-pack to win skeptical Canadian shoppers.", "deepSummary": "Shoppers actively call out gram reductions on Reddit and TikTok; brands maintaining standard weights or offering bonus-pack value are gaining earned media.", "url": "https://www.foodserviceandhospitality.com/", "publishedAt": "2026-12-04T20:00:00Z"},
-    {"tag": "EXPANSION", "contentType": "REPORT", "headline": "Bakery & Snacks North America: Clean-Label Frozen Bakery Grows +8.9% in Canadian Clubs", "source": "Bakery & Snacks", "keyStat": "+8.9% Club Growth", "takeaway": "Artisan sourdough, high-fiber wraps, and mini-pastry club packs remain top warehouse club winners.", "deepSummary": "Costco Canada's bakery and frozen sections continue driving trial for emerging Canadian food manufacturers.", "url": "https://www.bakeryandsnacks.com/", "publishedAt": "2026-12-04T18:10:00Z"},
-    {"tag": "TAX / POLICY", "contentType": "INSIGHT", "headline": "Federal GST/HST Holiday Relief & Provincial Rebates Temporarily Lift Prepared Food Spend", "source": "Financial Post", "keyStat": "Tax Relief Lift", "takeaway": "Track post-holiday demand normalization closely so Q1 inventory doesn't over-index on temporary spikes.", "deepSummary": "Prepared meals, snacks, and select beverages saw short-term basket size increases during temporary GST relief windows.", "url": "https://financialpost.com/", "publishedAt": "2026-12-04T16:00:00Z"},
-    {"tag": "SUPPLY CHAIN", "contentType": "INSIGHT", "headline": "Western Producer: Prairie Oat & Pulse Processing Investments Lower Plant-Protein Costs", "source": "Western Producer", "keyStat": "-7% Input Cost", "takeaway": "Domestic Canadian oat and pea protein isolates offer tariff-insulated formulation stability.", "deepSummary": "New fractionation plants in Saskatchewan and Alberta are expanding domestic supply of clean-label plant proteins.", "url": "https://www.producer.com/", "publishedAt": "2026-12-04T14:20:00Z"},
-    {"tag": "MARKET SHARE", "contentType": "STATISTICS", "headline": "BeverageDaily: Low-ABV & Non-Alcoholic Beer Reaches 4.6% of Canadian Beer Category", "source": "BeverageDaily", "keyStat": "4.6% Category Share", "takeaway": "Allocate dedicated chill-box facings to 0.0% craft SKUs for January dry-month demand.", "deepSummary": "Non-alcoholic craft beer is the fastest-growing beverage alcohol adjacency in Ontario LCBO and BC Liquor Stores.", "url": "https://www.beveragedaily.com/", "publishedAt": "2026-12-04T12:00:00Z"},
-    {"tag": "OPINION", "contentType": "OPINION", "headline": "Opinion: Tipping Fatigue & Service Charges Are Reshaping Casual Dining Check Averages", "source": "RestoBiz Canada", "keyStat": "Check Elasticity", "takeaway": "Simplify menu pricing and focus on perceived value rather than hidden kitchen surcharges.", "deepSummary": "Operators testing hospitality-included pricing report higher repeat guest scores among urban millennials and Gen Z.", "url": "https://www.restobiz.ca/", "publishedAt": "2026-12-03T19:30:00Z"},
-    {"tag": "EXPANSION", "contentType": "REPORT", "headline": "FoodNavigator NA: Cross-Border US-Canada Tariff Scenarios Prompt Dual-Sourcing Plans", "source": "FoodNavigator-USA", "keyStat": "Dual Sourcing", "takeaway": "Map US-origin ingredients and co-packers to identify Canadian domestic backups if tariffs shift.", "deepSummary": "CPG executives are stress-testing cross-border finished goods flows between Ontario/Quebec and Midwest/Northeast US plants.", "url": "https://www.foodnavigator-usa.com/", "publishedAt": "2026-12-03T16:45:00Z"},
-    {"tag": "STATISTICS", "contentType": "STATISTICS", "headline": "AAFC Agri-Food Trade Snapshot: Canadian Processed Food Exports Hit Record $58B", "source": "Agriculture & Agri-Food Canada", "keyStat": "$58B Exports", "takeaway": "Leverage federal trade-commissioner grants for Indo-Pacific and US specialty food trade shows.", "deepSummary": "Processed bakery, confectionery, and value-added grain exports posted strong gains despite currency volatility.", "url": "https://agriculture.canada.ca/", "publishedAt": "2026-12-03T14:00:00Z"}
+    {
+      "tag": "EXPANSION",
+      "contentType": "INSIGHT",
+      "headline": "Cargill to close Quebec plant",
+      "source": "Food in Canada",
+      "takeaway": "Cargill plans to close its Chambly, Que., facility, impacting ….",
+      "deepSummary": "Cargill plans to close its Chambly, Que., facility, impacting …",
+      "url": "https://www.foodincanada.com/food-business/cargill-to-close-quebec-plant-165189/",
+      "publishedAt": "2026-12-07T14:32:02Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Hershey to acquire Built Brands",
+      "source": "Food in Canada",
+      "takeaway": "The Hershey Company enters into a definitive agreement to ….",
+      "deepSummary": "The Hershey Company enters into a definitive agreement to …",
+      "url": "https://www.foodincanada.com/food-business/hershey-to-acquire-built-brands-165167/",
+      "publishedAt": "2026-12-04T05:00:54Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Conagra Brands to restructure business",
+      "source": "Food in Canada",
+      "takeaway": "Conagra Brands will reorganize its structure into three businesses ….",
+      "deepSummary": "Conagra Brands will reorganize its structure into three businesses …",
+      "url": "https://www.foodincanada.com/food-business/conagra-brands-to-restructure-business-165164/",
+      "publishedAt": "2026-12-03T17:42:40Z"
+    },
+    {
+      "tag": "EXPANSION",
+      "contentType": "INSIGHT",
+      "headline": "Govt. funding helps Aliya’s Foods expand operations",
+      "source": "Food in Canada",
+      "takeaway": "Alberta and Ottawa are partnering to provide up to ….",
+      "deepSummary": "Alberta and Ottawa are partnering to provide up to …",
+      "url": "https://www.foodincanada.com/food-business/govt-funding-helps-aliyas-foods-expand-operations-165160/",
+      "publishedAt": "2026-12-02T15:04:22Z"
+    },
+    {
+      "tag": "TAX / POLICY",
+      "contentType": "INSIGHT",
+      "headline": "Competition Bureau says Canadians concerned about complex grocery pricing practices",
+      "source": "Food in Canada",
+      "takeaway": "Increasingly complex grocery pricing practices could be making it ….",
+      "deepSummary": "Increasingly complex grocery pricing practices could be making it …",
+      "url": "https://www.foodincanada.com/food-business/competition-bureau-says-canadians-concerned-about-complex-grocery-pricing-practices-165154/",
+      "publishedAt": "2026-12-01T17:22:57Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Meet this year’s winners of the Rise Awards",
+      "source": "Food in Canada",
+      "takeaway": "BC Food & Beverage (BCFB) recently celebrated the province’s ….",
+      "deepSummary": "BC Food & Beverage (BCFB) recently celebrated the province’s …",
+      "url": "https://www.foodincanada.com/food-in-canada/meet-this-years-winners-of-the-rise-awards-165149/",
+      "publishedAt": "2026-11-30T15:18:35Z"
+    },
+    {
+      "tag": "SUPPLY CHAIN",
+      "contentType": "STATISTICS",
+      "headline": "Canadian Food Innovation Network supports four food-related cleantech projects",
+      "source": "Food in Canada",
+      "takeaway": "Four foodtech companies will use nearly $2 million from ….",
+      "deepSummary": "Four foodtech companies will use nearly $2 million from …",
+      "url": "https://www.foodincanada.com/food-in-canada/canadian-food-innovation-network-supports-four-food-related-cleantech-projects-165135/",
+      "publishedAt": "2026-11-27T05:00:08Z"
+    },
+    {
+      "tag": "SUPPLY CHAIN",
+      "contentType": "REPORT",
+      "headline": "Consumers moving away from diet fads to outcome-based systems: Nourish reports",
+      "source": "Food in Canada",
+      "takeaway": "The 2027 Nourish Trend Report highlights a cultural pivot ….",
+      "deepSummary": "The 2027 Nourish Trend Report highlights a cultural pivot …",
+      "url": "https://www.foodincanada.com/food-trends/consumers-moving-away-from-diet-fads-to-outcome-based-systems-nourish-reports-165132/",
+      "publishedAt": "2026-11-26T15:48:01Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Duravant to acquire FlexXray",
+      "source": "Food in Canada",
+      "takeaway": "Duravant is set to acquire FlexXray, a technology provider ….",
+      "deepSummary": "Duravant is set to acquire FlexXray, a technology provider …",
+      "url": "https://www.foodincanada.com/food-business/duravant-to-acquire-flexxray-165127/",
+      "publishedAt": "2026-11-25T15:40:55Z"
+    },
+    {
+      "tag": "EXPANSION",
+      "contentType": "INSIGHT",
+      "headline": "Changes to inspection rules at food plants putting food safety at risk: union",
+      "source": "Food in Canada",
+      "takeaway": "A federal union is warning about risks to food ….",
+      "deepSummary": "A federal union is warning about risks to food …",
+      "url": "https://www.foodincanada.com/food-safety/changes-to-inspection-rules-at-food-plants-putting-food-safety-at-risk-union-165120/",
+      "publishedAt": "2026-11-24T15:03:33Z"
+    },
+    {
+      "tag": "SUPPLY CHAIN",
+      "contentType": "INSIGHT",
+      "headline": "Crush Dynamics fermented ingredient deemed safe by FDA",
+      "source": "Food in Canada",
+      "takeaway": "Crush Dynamics, a B.C.-based fermented ingredients manufacturer innovation, says ….",
+      "deepSummary": "Crush Dynamics, a B.C.-based fermented ingredients manufacturer innovation, says …",
+      "url": "https://www.foodincanada.com/regulation/crush-dynamics-fermented-ingredient-deemed-safe-by-fda-165095/",
+      "publishedAt": "2026-11-19T15:18:12Z"
+    },
+    {
+      "tag": "EXPANSION",
+      "contentType": "INSIGHT",
+      "headline": "Semican acquires Sno Dairy Free",
+      "source": "Food in Canada",
+      "takeaway": "Semican, a Quebec-based company specializing in seeds, grains and ….",
+      "deepSummary": "Semican, a Quebec-based company specializing in seeds, grains and …",
+      "url": "https://www.foodincanada.com/food-business/semican-acquires-sno-dairy-free-165086/",
+      "publishedAt": "2026-11-18T14:51:39Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Ravyx taps Yan Bélanger to lead Canadian business",
+      "source": "Canadian Grocer",
+      "takeaway": "Executive will continue to oversee North American operations.",
+      "deepSummary": "Executive will continue to oversee North American operations",
+      "url": "https://canadiangrocer.com/ravyx-taps-yan-belanger-lead-canadian-business",
+      "publishedAt": "2026-12-08T00:31:14Z"
+    },
+    {
+      "tag": "EXPANSION",
+      "contentType": "INSIGHT",
+      "headline": "Red Apple Stores to open new store in Alberta",
+      "source": "Canadian Grocer",
+      "takeaway": "Retailer readies Elk Point location for 2027.",
+      "deepSummary": "Retailer readies Elk Point location for 2027",
+      "url": "https://canadiangrocer.com/red-apple-stores-open-new-store-alberta",
+      "publishedAt": "2026-12-08T00:20:53Z"
+    },
+    {
+      "tag": "TAX / POLICY",
+      "contentType": "INSIGHT",
+      "headline": "Quebec to restore sales tax on some groceries and reinvest money for food security",
+      "source": "Canadian Grocer",
+      "takeaway": "Money will go toward meal delivery programs, food banks, breakfast clubs and students.",
+      "deepSummary": "Money will go toward meal delivery programs, food banks, breakfast clubs and students",
+      "url": "https://canadiangrocer.com/quebec-restore-sales-tax-some-groceries-and-reinvest-money-food-security",
+      "publishedAt": "2026-12-07T23:46:39Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Carney blinked on industrial carbon pricing. Canada’s food industry noticed",
+      "source": "Canadian Grocer",
+      "takeaway": "Ottawa still can’t show how much the industrial carbon charge itself cut emissions.",
+      "deepSummary": "Ottawa still can’t show how much the industrial carbon charge itself cut emissions",
+      "url": "https://canadiangrocer.com/carney-blinked-industrial-carbon-pricing-canadas-food-industry-noticed",
+      "publishedAt": "2026-12-07T23:19:25Z"
+    },
+    {
+      "tag": "SUPPLY CHAIN",
+      "contentType": "REPORT",
+      "headline": "Office demand expected to rise in 2027: Avison Young report",
+      "source": "Canadian Grocer",
+      "takeaway": "One-quarter of Avison Young representatives believe activity in retail will rise next year.",
+      "deepSummary": "One-quarter of Avison Young representatives believe activity in retail will rise next year",
+      "url": "https://canadiangrocer.com/office-demand-expected-rise-2027-avison-young-report",
+      "publishedAt": "2026-12-07T23:12:40Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "OPINION",
+      "headline": "Why private labels must respond to a more discerning consumer",
+      "source": "Canadian Grocer",
+      "takeaway": "Grocers react to evolving shopper demands by pushing their bands beyond budget options.",
+      "deepSummary": "Grocers react to evolving shopper demands by pushing their bands beyond budget options",
+      "url": "https://canadiangrocer.com/why-private-labels-must-respond-more-discerning-consumer",
+      "publishedAt": "2026-12-07T23:02:00Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "GroceryConnex ’26: Quick quotes from experts and leaders",
+      "source": "Canadian Grocer",
+      "takeaway": "From inflation to discount growth, here's a look at what attendees heard this year.",
+      "deepSummary": "From inflation to discount growth, here's a look at what attendees heard this year",
+      "url": "https://canadiangrocer.com/groceryconnex-26-quick-quotes-experts-and-leaders",
+      "publishedAt": "2026-12-05T01:33:41Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Walmart Canada debuts ‘What a Feeling’ platform ahead of the holidays",
+      "source": "Canadian Grocer",
+      "takeaway": "Retailer rolls out new creative direction.",
+      "deepSummary": "Retailer rolls out new creative direction",
+      "url": "https://canadiangrocer.com/walmart-canada-debuts-what-feeling-platform-ahead-holidays",
+      "publishedAt": "2026-12-04T23:35:23Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "How Tsuut’ina Nation helped shape a new Real Canadian Superstore",
+      "source": "Canadian Grocer",
+      "takeaway": "",
+      "deepSummary": "Loblaw and Taza Development Corp. leaders on collaborating to create Buffalo Run location",
+      "url": "https://canadiangrocer.com/how-tsuutina-nation-helped-shape-new-real-canadian-superstore",
+      "publishedAt": "2026-12-04T21:56:01Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "This B.C. grocer starts his day by meditating",
+      "source": "Canadian Grocer",
+      "takeaway": "The Old Farm Market’s Chris Steel on staying even-keeled and generating social media buzz.",
+      "deepSummary": "The Old Farm Market’s Chris Steel on staying even-keeled and generating social media buzz",
+      "url": "https://canadiangrocer.com/bc-grocer-starts-his-day-meditating",
+      "publishedAt": "2026-12-04T21:07:31Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Sobeys’ Star of Christmas ornament returns to Atlantic Canada",
+      "source": "Canadian Grocer",
+      "takeaway": "Proceeds will be donated to local food banks.",
+      "deepSummary": "Proceeds will be donated to local food banks",
+      "url": "https://canadiangrocer.com/sobeys-star-christmas-ornament-returns-atlantic-canada",
+      "publishedAt": "2026-12-04T02:41:58Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "OPINION",
+      "headline": "Canadian Grocer wins two Eddie & Ozzie awards",
+      "source": "Canadian Grocer",
+      "takeaway": "Publication recognized for editorial and design excellence.",
+      "deepSummary": "Publication recognized for editorial and design excellence",
+      "url": "https://canadiangrocer.com/canadian-grocer-wins-two-eddie-ozzie-awards",
+      "publishedAt": "2026-12-04T01:41:58Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "INSIGHT",
+      "headline": "Small Retailers and Video Branding: Using an AI Intro Maker for Product and Promo Clips",
+      "source": "Retail Insider",
+      "takeaway": "A shopper scrolls past dozens of videos in a single minute.",
+      "deepSummary": "A shopper scrolls past dozens of videos in a single minute. The post Small Retailers and Video Branding: Using an AI Intro Maker for Product and Promo Clips appeared first on Retail Insider .",
+      "url": "https://retail-insider.com/articles/2026/12/small-retailers-and-video-branding-using-an-ai-intro-maker-for-product-and-promo-clips/",
+      "publishedAt": "2026-12-08T01:06:49Z"
+    },
+    {
+      "tag": "SUPPLY CHAIN",
+      "contentType": "OPINION",
+      "headline": "Best Payment Processing Solutions for Retailers in Canada and the U.S.: What Businesses Should Look for in 2027",
+      "source": "Retail Insider",
+      "takeaway": "From rising operating expenses to increasingly sophisticated payment fraud, The post Best Payment Processing Solutions for Retailers in Canada and the U.S.: What Businesses Should Look for in 2027.",
+      "deepSummary": "From rising operating expenses to increasingly sophisticated payment fraud, The post Best Payment Processing Solutions for Retailers in Canada and the U.S.: What Businesses Should Look for in 2027 appeared first on Retail Insider .",
+      "url": "https://retail-insider.com/articles/2026/12/best-payment-processing-solutions-for-retailers-in-canada-and-the-u-s-what-businesses-should-look-for-in-2027/",
+      "publishedAt": "2026-12-08T01:04:54Z"
+    },
+    {
+      "tag": "TAX / POLICY",
+      "contentType": "INSIGHT",
+      "headline": "Daily Synopsis: December 7, 2026",
+      "source": "Retail Insider",
+      "takeaway": "Retailers opening and closing in Canada, Interac data compromised in cyber attack, Quebec restores some grocery sales tax to reinvest in food security, various retailers open stores, and other news.",
+      "deepSummary": "Retailers opening and closing in Canada, Interac data compromised in cyber attack, Quebec restores some grocery sales tax to reinvest in food security, various retailers open stores, and other news. The post Daily Synopsis: December 7, 2026 appeared first on Retail Insider .",
+      "url": "https://retail-insider.com/daily-news/2026/12/daily-synopsis-december-7-2026/",
+      "publishedAt": "2026-12-07T21:54:44Z"
+    },
+    {
+      "tag": "MARKET SHARE",
+      "contentType": "STATISTICS",
+      "headline": "Nearly 4 in 10 Canadians would struggle to cover unexpected $1,000 expense: study",
+      "source": "Retail Insider",
+      "takeaway": "A new financial health survey finds many Canadians are relying on credit to manage everyday costs, cutting back on savings and planning smaller holiday budgets.",
+      "deepSummary": "A new financial health survey finds many Canadians are relying on credit to manage everyday costs, cutting back on savings and planning smaller holiday budgets. The post Nearly 4 in 10 Canadians would struggle to cover unexpected $1,000 expense: study appeared first on Retail Insider .",
+      "url": "https://retail-insider.com/retail-insider/2026/12/nearly-4-in-10-canadians-would-struggle-to-cover-unexpected-1000-expense-study/",
+      "publishedAt": "2026-12-07T21:00:00Z"
+    }
   ],
   "governmentReports": [
     {
@@ -107,22 +295,13 @@
       "url": "https://www150.statcan.gc.ca/n1/en/subjects/prices_and_price_indexes/consumer_price_indexes"
     },
     {
-      "agency": "AGRICULTURE & AGRI-FOOD CANADA (AAFC)",
-      "title": "Food Processing & Retail Sector Economic Outlook",
-      "reportDate": "Quarterly · Q4 2026",
-      "impactLevel": "HIGH",
-      "summary": "Official federal analysis of Canadian food & beverage manufacturing GDP, export flows, and domestic cold-chain capacity.",
-      "businessImpact": "Identifies federal innovation grants (AgriInnovate) and export-market diversification targets.",
-      "url": "https://agriculture.canada.ca/en/sector/food-processing"
-    },
-    {
       "agency": "HEALTH CANADA / CFIA",
       "title": "Front-of-Package (FOP) Nutrition Labelling & Supplemented Foods Regulations",
-      "reportDate": "Enforcement Active",
+      "reportDate": "In force since Jan 1, 2026",
       "impactLevel": "CRITICAL",
-      "summary": "Mandates front-of-pack warning symbols for products exceeding thresholds in saturated fat, sugars, or sodium, plus caffeinated/functional beverage rules.",
+      "summary": "Prepackaged foods meeting or exceeding set levels of saturated fat, sugars or sodium must carry the front-of-package nutrition symbol. Health Canada sets the rules; CFIA enforces them.",
       "businessImpact": "Requires packaging compliance audits on all Canadian retail CPG SKUs.",
-      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/food-labelling/front-package.html"
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/nutrition-labelling/front-package/front-package-nutrition-labelling.html"
     },
     {
       "agency": "ENVIRONMENT & CLIMATE CHANGE CANADA",

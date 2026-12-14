@@ -7,13 +7,16 @@ Aggregates Canadian Food & Beverage intelligence RSS feeds from:
   - Google News Canada (F&B market share, supply chain, tax/policy, expansion)
 
 Classifies each article into MARKET SHARE, TAX / POLICY, SUPPLY CHAIN, or EXPANSION,
-generates a concise 1-sentence strategic takeaway, and writes feed/fnb-canada.json.
+uses the first sentence of the publisher's own summary as the takeaway (blank when the
+feed has none: no generic advice is invented), and writes feed/fnb-canada.json.
+Only https article links are kept; dates are normalised to ISO-8601 UTC.
 """
 
 from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import html
 import json
 from pathlib import Path
@@ -141,21 +144,6 @@ TAG_KEYWORDS: dict[str, tuple[str, ...]] = {
     ),
 }
 
-STRATEGIC_FALLBACKS: dict[str, str] = {
-    "MARKET SHARE": (
-        "Benchmark category price-pack architecture and promotional cadence to defend shelf and digital share."
-    ),
-    "TAX / POLICY": (
-        "Model compliance timing and landed unit-cost exposure ahead of upcoming Canadian regulatory deadlines."
-    ),
-    "SUPPLY CHAIN": (
-        "Review safety stock buffers, supplier redundancy, and freight lead times across key Canadian lanes."
-    ),
-    "EXPANSION": (
-        "Track regional store openings and channel partnerships for early wholesale and distribution leverage."
-    ),
-}
-
 USER_AGENT = (
     "Mozilla/5.0 (Linux; Android 16; Pixel 10) CommandOS-FeedAggregator/1.0"
 )
@@ -194,7 +182,30 @@ def build_takeaway(tag: str, headline: str, summary: str) -> str:
             truncated = first_sentence[:204].rsplit(" ", 1)[0].rstrip(",;:") + "."
             return truncated
 
-    return STRATEGIC_FALLBACKS[tag]
+    # No usable publisher summary: leave blank rather than present generic advice as analysis.
+    return ""
+
+
+def is_https_url(url: str) -> bool:
+    parsed = urllib.parse.urlparse(url.strip())
+    return parsed.scheme == "https" and bool(parsed.netloc) and "@" not in parsed.netloc
+
+
+def to_iso_utc(raw: str) -> str:
+    """RFC-822 (RSS) or ISO-8601 (Atom) -> 'YYYY-MM-DDTHH:MM:SSZ'; '' if unparseable."""
+    raw = (raw or "").strip()
+    if not raw:
+        return ""
+    try:
+        parsed = parsedate_to_datetime(raw)
+    except (TypeError, ValueError):
+        try:
+            parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except ValueError:
+            return ""
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def fetch_bytes(url: str, timeout: int = 15) -> bytes:
@@ -285,6 +296,8 @@ def aggregate_feeds(max_articles: int = 28) -> dict:
             continue
 
         for entry in entries:
+            if not is_https_url(entry["url"]):
+                continue
             dedup_key = normalize_key(entry["headline"])
             if not dedup_key or dedup_key in seen:
                 continue
@@ -302,7 +315,7 @@ def aggregate_feeds(max_articles: int = 28) -> dict:
                     "takeaway": takeaway,
                     "deepSummary": entry["summary"][:500] if entry["summary"] else takeaway,
                     "url": entry["url"],
-                    "publishedAt": entry["publishedAt"],
+                    "publishedAt": to_iso_utc(entry["publishedAt"]),
                 }
             )
             if len(articles) >= max_articles:
@@ -313,6 +326,7 @@ def aggregate_feeds(max_articles: int = 28) -> dict:
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     return {
         "updatedAt": now_iso,
+        "dataSourceStatus": "LIVE_RSS",
         "sourceCount": len(RSS_SOURCES),
         "articles": articles,
     }
@@ -342,7 +356,8 @@ def main() -> int:
             existing = {}
 
     payload = aggregate_feeds(max_articles=args.max_articles)
-    for preserve_key in ("industryShares", "cityUpdates", "governmentReports"):
+    # Only hand-maintained, sourced reference links are carried over between runs.
+    for preserve_key in ("governmentReports",):
         if preserve_key in existing:
             payload[preserve_key] = existing[preserve_key]
 

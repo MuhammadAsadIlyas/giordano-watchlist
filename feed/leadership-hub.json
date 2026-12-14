@@ -1,5 +1,6 @@
 {
   "updatedAt": "2026-12-07T18:45:00Z",
+  "dataSourceStatus": "STATIC_EDITORIAL",
   "principleTitle": "Second-Order Thinking & Leverage Filter",
   "domain": "EXECUTIVE STRATEGY & GOVERNANCE",
   "coreInsight": "First-order decisions solve the immediate symptom in the next 60 minutes; second-order operators ask what compounding system state that decision creates at 90 days.",
@@ -8,136 +9,22 @@
   "reflectionPrompt": "Which single bottleneck today deserves architectural fixing rather than heroic manual intervention? Capture a 60-second voice note.",
   "executivePlatforms": [
     {
-      "platform": "McKinsey Insights",
-      "focusArea": "CEO Leadership & Governance",
-      "headline": "What Separates Top-Quintile CEOs: Bold Capital Reallocation Over Incrementalism",
-      "summary": "McKinsey's multi-decade CEO excellence study shows leaders who reallocate 50%+ of capital across business units over 10 years outperform peers by 2.3x in total shareholder return.",
-      "historicalLesson": "Historically, conglomerates like GE under early decentralization or Danaher's BDS system succeeded by treating capital allocation as a disciplined weekly discipline rather than an annual budget ritual.",
-      "actionTakeaway": "Review your top 3 budget lines monthly and ask: 'If we were starting today, would we allocate the same dollars here?'",
-      "url": "https://www.mckinsey.com/featured-insights"
+      "platform": "Bain & Company",
+      "focusArea": "Founder's Mentality & Growth",
+      "headline": "Most growth barriers are internal, executives say",
+      "summary": "In Bain's Founder's Mentality research, about 85% of executives said the main barriers to achieving their growth objectives were inside their own companies; the share rose to 94% at companies with more than $5B in revenue.",
+      "historicalLesson": "Bain links the decline of founder-style insurgency and frontline obsession to growing size and complexity.",
+      "actionTakeaway": "Audit one internal approval chain this week and remove a sign-off that adds no information.",
+      "url": "https://www.bain.com/insights/founders-mentality-barriers-and-pathways-to-sustainable-growth/"
     },
     {
-      "platform": "WPP Media (GroupM)",
-      "focusArea": "Brand Equity & Media Scale",
-      "headline": "Why Long-Term Brand Building Protects Pricing Power When Performance Ad Costs Spike",
-      "summary": "WPP Media research highlights that brands balancing 60% brand storytelling with 40% performance capture lower blended CAC by 24% over 12-month horizons.",
-      "historicalLesson": "Classic FMCG leaders (Procter & Gamble, Unilever) survived recessions not by cutting brand media to zero, but by maintaining share-of-voice above share-of-market.",
-      "actionTakeaway": "Pair Meta Advantage+ conversion campaigns with consistent editorial brand narratives that justify full-price margins.",
-      "url": "https://www.wpp.com/en/wpp-iq"
-    },
-    {
-      "platform": "Harvard Business Review (HBR)",
-      "focusArea": "Self-Development & Org Design",
-      "headline": "From Heroic Operator to System Architect: Scaling Beyond Founder-Led Execution",
-      "summary": "HBR's leadership transitions research notes that 70% of growth-stage bottlenecks happen when executives keep solving level-1 operational problems instead of building decision rights.",
-      "historicalLesson": "Alfred Sloan's reorganization of General Motors in the 1920s created 'decentralized operations with coordinated policy control'—the blueprint for modern multi-brand governance.",
-      "actionTakeaway": "Write down the 5 recurring decisions you make weekly and hand ownership + clear thresholds to functional leads.",
-      "url": "https://hbr.org/"
-    },
-    {
-      "platform": "BCG Henderson Institute",
-      "focusArea": "Competitive Advantage & Resilience",
-      "headline": "Designing 'Bionic' Organizations That Pair AI Speed With Human Strategic Judgment",
-      "summary": "BCG finds companies that redesign workflows around rapid telemetry loops—rather than bolting AI onto old org charts—capture 3x the productivity gains.",
-      "historicalLesson": "Toyota's Production System (TPS) empowered frontline workers to pull the Andon cord; modern bionic orgs give every team live telemetry to spot anomalies early.",
-      "actionTakeaway": "Build automated anomaly alerts into daily ops reviews instead of waiting for month-end post-mortems.",
-      "url": "https://www.bcg.com/henderson-institute"
-    },
-    {
-      "platform": "Bain Insights",
-      "focusArea": "Customer Loyalty & Founder's Mentality",
-      "headline": "Maintaining 'Founder's Mentality' as Complexity and Headcount Grow",
-      "summary": "Bain's study of 300+ global companies shows internal bureaucracy—not external competition—kills 85% of growth stalls.",
-      "historicalLesson": "IKEA and Costco scaled globally while preserving obsessive unit-cost discipline and frontline obsession through simple, non-negotiable operating principles.",
-      "actionTakeaway": "Audit one internal approval chain this week and cut unnecessary sign-offs.",
-      "url": "https://www.bain.com/insights/"
-    },
-    {
-      "platform": "Deloitte Insights",
-      "focusArea": "Compliance, Risk & Board Governance",
-      "headline": "Modern Boardrooms Shift From Backward-Looking Compliance to Predictive Risk Sensing",
-      "summary": "Deloitte's Global Governance report highlights rising board scrutiny on supply-chain traceability, data privacy, and AI compliance.",
-      "historicalLesson": "Post-2002 Sarbanes-Oxley reforms transformed financial controls; today's regulatory wave (EPR, labelling, privacy) demands the same rigor in product and data pipelines.",
-      "actionTakeaway": "Maintain a quarterly compliance calendar covering Canadian labelling, EPR packaging, and ad-claim substantiation.",
-      "url": "https://www2.deloitte.com/us/en/insights.html"
-    },
-    {
-      "platform": "PwC Strategy+Business",
-      "focusArea": "Operating Model & Margin Discipline",
-      "headline": "Fit for Growth: Cutting 'Bad Costs' While Doubling Down on Differentiating Capabilities",
-      "summary": "PwC emphasizes that across-the-board 10% budget cuts starve the few capabilities that actually drive customer preference.",
-      "historicalLesson": "Apple's 1997 turnaround under Steve Jobs cut 70% of SKUs to concentrate engineering and marketing on 4 core products.",
-      "actionTakeaway": "Identify your top 20% highest-margin SKUs/campaigns and shield their budget from generic cost-cutting.",
-      "url": "https://www.strategy-business.com/"
-    },
-    {
-      "platform": "MIT Sloan Management Review",
-      "focusArea": "Decision Science & Culture",
-      "headline": "Why High-Velocity Teams Measure 'Time-to-Truth' Instead of Busyness",
-      "summary": "MIT Sloan research shows teams that run small, falsifiable experiments weekly outperform consensus-heavy committees by 40% on new-product hit rates.",
-      "historicalLesson": "Amazon's 'two-way door' vs. 'one-way door' decision framework prevented slow, committee-driven paralysis as headcount passed 100,000.",
-      "actionTakeaway": "Classify every major decision this week as Type 1 (irreversible) or Type 2 (reversible in 48 hours).",
-      "url": "https://sloanreview.mit.edu/"
-    },
-    {
-      "platform": "Stanford GSB Insights",
-      "focusArea": "Executive Communication & Self-Mastery",
-      "headline": "The Power of 'Strategic Silence' and Clear Narrative Framing in Leadership",
-      "summary": "Stanford GSB faculty highlight that great leaders repeat a 3-sentence strategic narrative 10x more often than they think necessary.",
-      "historicalLesson": "Lou Gerstner's turnaround of IBM succeeded because he simplified a sprawling enterprise around a single customer-centric narrative.",
-      "actionTakeaway": "Before your next team sync, distill the goal into one crisp sentence everyone can repeat.",
-      "url": "https://www.gsb.stanford.edu/insights"
-    },
-    {
-      "platform": "INSEAD Knowledge",
-      "focusArea": "Global Expansion & Cross-Border Leadership",
-      "headline": "Leading Multi-Market Expansion Without Losing Local Cultural Fit",
-      "summary": "INSEAD studies on international retail show brands fail abroad when they copy-paste HQ playbooks without adapting local supply chains and pricing psychology.",
-      "historicalLesson": "Target's 2013–2015 Canada exit remains the textbook case study on underestimating local supply-chain readiness and price-perception gaps.",
-      "actionTakeaway": "Validate local 3PL lead times, duty structures, and Canadian shopper expectations before scaling store or wholesale commitments.",
-      "url": "https://knowledge.insead.edu/"
-    }
-  ],
-  "ceoConversations": [
-    {
-      "ceoName": "Satya Nadella / Global Tech CEOs",
-      "company": "Microsoft & Enterprise Leaders",
-      "source": "McKinsey CEO Insights",
-      "topic": "Cultural Renewal & Growth Mindset at Scale",
-      "quote": "Culture is not something you dictate in a memo; it is shaped by what you tolerate, what you reward, and how you respond to bad news.",
-      "keyLesson": "Shift teams from 'know-it-all' defensiveness to 'learn-it-all' curiosity so bad metrics surface early.",
-      "watchOut": "Watch for filtered reporting where mid-level managers hide early campaign or supply-chain misses.",
-      "questionAsked": "How do you keep a 100,000+ person company from becoming risk-averse and bureaucratic?"
-    },
-    {
-      "ceoName": "Fran Horowitz / Retail CEOs",
-      "company": "Abercrombie & Fitch / Apparel Turnarounds",
-      "source": "McKinsey & HBR Interviews",
-      "topic": "Brand Elevation & Full-Price Discipline",
-      "quote": "We stopped chasing every promotional holiday spike and rebuilt our product around who our customer actually is today.",
-      "keyLesson": "Walking away from low-margin promotional volume restores brand equity and gross margin simultaneously.",
-      "watchOut": "Avoid training your best customers to wait for 50% off sitewide codes.",
-      "questionAsked": "What was the hardest trade-off when pulling back from heavy discounting?"
-    },
-    {
-      "ceoName": "Mark Read & WPP Media Leaders",
-      "company": "WPP",
-      "source": "WPP Media / Cannes Briefings",
-      "topic": "AI Creative Scale vs. Human Brand Taste",
-      "quote": "AI can generate ten thousand variations in a minute, but taste, cultural timing, and brand restraint are still the moat.",
-      "keyLesson": "Use automation for speed and testing, but keep editorial curation human-led.",
-      "watchOut": "Generic AI-looking creative erodes luxury and heritage brand perception fast.",
-      "questionAsked": "Where does human creative judgment still beat algorithmic optimization?"
-    },
-    {
-      "ceoName": "Governance & Compliance Roundtables",
-      "company": "FTSE / TSX / S&P 500 Boards",
-      "source": "McKinsey & Deloitte Board Briefs",
-      "topic": "Compliance, Supply-Chain Traceability & Risk",
-      "quote": "Boards are no longer asking 'Are we compliant today?'—they are asking 'How fast will we know if a supplier or ad claim breaks compliance tomorrow?'",
-      "keyLesson": "Build compliance checks directly into vendor onboarding and creative sign-off workflows.",
-      "watchOut": "Canadian EPR packaging rules, CFIA labelling, and Meta policy flags can stall revenue overnight if reactive.",
-      "questionAsked": "What single regulatory or operational blind spot keeps audit committees awake?"
+      "platform": "McKinsey & Company",
+      "focusArea": "Capital Allocation",
+      "headline": "Companies that reallocate resources more actively tend to earn higher shareholder returns",
+      "summary": "McKinsey's research on resource reallocation finds that companies moving more capital between business units over time delivered higher average total shareholder returns than low reallocators.",
+      "historicalLesson": "Annual budgets that mostly copy last year's allocation are the pattern McKinsey's work argues against.",
+      "actionTakeaway": "Review your top 3 budget lines monthly and ask whether you would fund them at today's level if starting fresh.",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-nimble-resource-allocation-can-double-your-companys-value"
     }
   ],
   "governanceOutlook": [
