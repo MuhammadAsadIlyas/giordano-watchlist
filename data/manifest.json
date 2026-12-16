@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:22:44.820151+00:00",
+  "updated_at": "2026-12-16T22:35:52.854834+00:00",
   "latest_date": "2026-12-16",
   "latest_month": "2026-11",
   "daily": [
@@ -9,11 +9,11 @@
       "week_label": "Week of Dec 14 – Dec 20, 2026",
       "file": "data/daily/2026-12-16.json",
       "brands_count": 13,
-      "citations_count": 17,
+      "citations_count": 39,
       "avg_promo": 3.62,
-      "avg_social": 3.92,
-      "avg_sentiment": 3.69,
-      "headline": "Aggressive mid-December discounting and flagship expansion across fast-fashion and mid-luxury rivals create a strategic opening for Giordano to capture quality-conscious gift shoppers via elevated natural fabrics and tailored essentials."
+      "avg_social": 4.0,
+      "avg_sentiment": 3.77,
+      "headline": "As legacy mid-luxury brands execute heavy holiday markdowns and fast-fashion giants expand globally, Giordano can capture value-seeking aspirational consumers through premium fabric positioning at sharp price points."
     },
     {
       "date": "2026-12-15",
