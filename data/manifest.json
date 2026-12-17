@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-16T22:35:52.854834+00:00",
-  "latest_date": "2026-12-16",
+  "updated_at": "2026-12-17T19:39:45.134169+00:00",
+  "latest_date": "2026-12-17",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-17",
+      "month": "2026-12",
+      "week_label": "Week of Dec 14 – Dec 20, 2026",
+      "file": "data/daily/2026-12-17.json",
+      "brands_count": 13,
+      "citations_count": 41,
+      "avg_promo": 3.69,
+      "avg_social": 3.85,
+      "avg_sentiment": 3.85,
+      "headline": "As global apparel competitors rely on deep mid-December clearance discounts and synthetic volume, Giordano can capture premium market share by emphasizing natural-fabric luxury at accessible price points."
+    },
     {
       "date": "2026-12-16",
       "month": "2026-12",
