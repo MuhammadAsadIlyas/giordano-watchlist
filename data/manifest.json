@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-17T19:39:45.134169+00:00",
-  "latest_date": "2026-12-17",
+  "updated_at": "2026-12-18T19:39:08.867963+00:00",
+  "latest_date": "2026-12-18",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-18",
+      "month": "2026-12",
+      "week_label": "Week of Dec 14 – Dec 20, 2026",
+      "file": "data/daily/2026-12-18.json",
+      "brands_count": 13,
+      "citations_count": 46,
+      "avg_promo": 3.69,
+      "avg_social": 3.85,
+      "avg_sentiment": 3.85,
+      "headline": "As global fashion competitors push aggressive 30–70% mid-December markdowns and retail flagship expansions, Giordano must capture holiday demand by highlighting natural fabric quality, price-advantaged tailoring, and rapid delivery."
+    },
     {
       "date": "2026-12-17",
       "month": "2026-12",
