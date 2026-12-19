@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-18T19:39:08.867963+00:00",
-  "latest_date": "2026-12-18",
+  "updated_at": "2026-12-19T19:04:56.557754+00:00",
+  "latest_date": "2026-12-19",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-19",
+      "month": "2026-12",
+      "week_label": "Week of Dec 14 – Dec 20, 2026",
+      "file": "data/daily/2026-12-19.json",
+      "brands_count": 13,
+      "citations_count": 50,
+      "avg_promo": 3.54,
+      "avg_social": 3.85,
+      "avg_sentiment": 3.77,
+      "headline": "As competitors rely on heavy late-season markdowns and store expansions, Giordano must capture value-seeking mid-luxury shoppers by highlighting premium natural fabrics, superior fit, and timeless tailoring."
+    },
     {
       "date": "2026-12-18",
       "month": "2026-12",
