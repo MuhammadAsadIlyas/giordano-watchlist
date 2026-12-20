@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-19T19:04:56.557754+00:00",
-  "latest_date": "2026-12-19",
+  "updated_at": "2026-12-20T19:12:12.914460+00:00",
+  "latest_date": "2026-12-20",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-20",
+      "month": "2026-12",
+      "week_label": "Week of Dec 14 – Dec 20, 2026",
+      "file": "data/daily/2026-12-20.json",
+      "brands_count": 13,
+      "citations_count": 17,
+      "avg_promo": 3.69,
+      "avg_social": 4.0,
+      "avg_sentiment": 3.92,
+      "headline": "Aggressive pre-holiday markdowns reaching up to 70% off across heritage and fast-fashion rivals create an immediate opportunity for Giordano to capture value-seeking luxury casualwear shoppers through high-grade natural fabrics and curated winter bundles."
+    },
     {
       "date": "2026-12-19",
       "month": "2026-12",
