@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-21T22:29:21.715857+00:00",
-  "latest_date": "2026-12-21",
+  "updated_at": "2026-12-22T20:46:44.642098+00:00",
+  "latest_date": "2026-12-22",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-22",
+      "month": "2026-12",
+      "week_label": "Week of Dec 21 – Dec 27, 2026",
+      "file": "data/daily/2026-12-22.json",
+      "brands_count": 13,
+      "citations_count": 43,
+      "avg_promo": 3.69,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.92,
+      "headline": "As global apparel rivals execute aggressive 30-70% holiday discounts and elevated seasonal campaigns, Giordano has a prime opportunity to capture market share by positioning natural-fiber luxury and smart tailoring against mass discount noise."
+    },
     {
       "date": "2026-12-21",
       "month": "2026-12",
