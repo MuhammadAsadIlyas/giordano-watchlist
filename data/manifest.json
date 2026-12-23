@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-22T20:46:44.642098+00:00",
-  "latest_date": "2026-12-22",
+  "updated_at": "2026-12-23T20:32:36.098402+00:00",
+  "latest_date": "2026-12-23",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-23",
+      "month": "2026-12",
+      "week_label": "Week of Dec 21 – Dec 27, 2026",
+      "file": "data/daily/2026-12-23.json",
+      "brands_count": 13,
+      "citations_count": 24,
+      "avg_promo": 3.69,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.77,
+      "headline": "As global fashion competitors push aggressive holiday markdowns and elevated tailoring, Giordano can capture mid-luxury market share by highlighting natural winter fibers and structured workwear at accessible prices."
+    },
     {
       "date": "2026-12-22",
       "month": "2026-12",
