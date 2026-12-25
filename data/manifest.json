@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-24T20:32:57.496027+00:00",
-  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-25T20:30:26.219447+00:00",
+  "latest_date": "2026-12-25",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-25",
+      "month": "2026-12",
+      "week_label": "Week of Dec 21 – Dec 27, 2026",
+      "file": "data/daily/2026-12-25.json",
+      "brands_count": 13,
+      "citations_count": 28,
+      "avg_promo": 4.08,
+      "avg_social": 4.08,
+      "avg_sentiment": 3.85,
+      "headline": "As global fashion rivals unleash 40–70% Boxing Day markdowns, Giordano can win mid-luxury shoppers by emphasizing superior fabric durability, transparent pricing, and refined post-holiday essentials."
+    },
     {
       "date": "2026-12-24",
       "month": "2026-12",
