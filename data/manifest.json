@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-25T20:30:26.219447+00:00",
-  "latest_date": "2026-12-25",
+  "updated_at": "2026-12-26T19:22:25.748008+00:00",
+  "latest_date": "2026-12-26",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-26",
+      "month": "2026-12",
+      "week_label": "Week of Dec 21 – Dec 27, 2026",
+      "file": "data/daily/2026-12-26.json",
+      "brands_count": 13,
+      "citations_count": 29,
+      "avg_promo": 4.0,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.69,
+      "headline": "Global apparel competitors activate aggressive Boxing Day clearance sales up to 60% off, creating a prime strategic opening for Giordano to counter fast-fashion synthetics with high-density natural fabrics and refined casualwear."
+    },
     {
       "date": "2026-12-25",
       "month": "2026-12",
