@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-26T19:22:25.748008+00:00",
-  "latest_date": "2026-12-26",
+  "updated_at": "2026-12-27T19:32:35.150454+00:00",
+  "latest_date": "2026-12-27",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "week_label": "Week of Dec 21 – Dec 27, 2026",
+      "file": "data/daily/2026-12-27.json",
+      "brands_count": 13,
+      "citations_count": 33,
+      "avg_promo": 4.08,
+      "avg_social": 3.85,
+      "avg_sentiment": 3.92,
+      "headline": "Widespread post-holiday markdowns up to 60% across apparel rivals create a strategic opening for Giordano to counter fast-fashion synthetic clearance with durable, natural-fiber premium essentials."
+    },
     {
       "date": "2026-12-26",
       "month": "2026-12",
