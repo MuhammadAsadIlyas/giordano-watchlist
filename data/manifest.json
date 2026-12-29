@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-27T19:32:35.150454+00:00",
-  "latest_date": "2026-12-27",
+  "updated_at": "2026-12-29T00:09:52.123215+00:00",
+  "latest_date": "2026-12-29",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "week_label": "Week of Dec 28 – Jan 03, 2027",
+      "file": "data/daily/2026-12-29.json",
+      "brands_count": 13,
+      "citations_count": 31,
+      "avg_promo": 3.92,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.85,
+      "headline": "Global retailers are driving heavy year-end markdowns up to 70%, creating an strategic opportunity for Giordano to capture mid-luxury market share through natural fabric upgrades and transparent policies."
+    },
     {
       "date": "2026-12-27",
       "month": "2026-12",
