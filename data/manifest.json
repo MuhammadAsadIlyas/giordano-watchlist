@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-29T21:49:10.424743+00:00",
-  "latest_date": "2026-12-29",
+  "updated_at": "2026-12-30T23:37:33.332301+00:00",
+  "latest_date": "2026-12-30",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "week_label": "Week of Dec 28 – Jan 03, 2027",
+      "file": "data/daily/2026-12-30.json",
+      "brands_count": 13,
+      "citations_count": 28,
+      "avg_promo": 4.15,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.62,
+      "headline": "As global apparel rivals deploy deep 50%-70% year-end markdowns and expand North American footprints, Giordano must counter synthetic clearance noise by aggressively championing natural-fiber quality, flexible return policies, and versatile smart-casual layering."
+    },
     {
       "date": "2026-12-29",
       "month": "2026-12",
