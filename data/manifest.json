@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-30T23:37:33.332301+00:00",
-  "latest_date": "2026-12-30",
+  "updated_at": "2026-12-31T21:18:41.194234+00:00",
+  "latest_date": "2026-12-31",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2026-12-31",
+      "month": "2026-12",
+      "week_label": "Week of Dec 28 – Jan 03, 2027",
+      "file": "data/daily/2026-12-31.json",
+      "brands_count": 13,
+      "citations_count": 49,
+      "avg_promo": 4.0,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.77,
+      "headline": "As global apparel competitors aggressively drive 40% to 70% year-end clearance markdowns, Giordano can capture market share by positioning its natural-blend, modern essentials as elevated, high-durability alternatives."
+    },
     {
       "date": "2026-12-30",
       "month": "2026-12",
