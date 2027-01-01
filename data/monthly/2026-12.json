@@ -1,0 +1,91 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "status": "final",
+  "status_note": "Finalized month-end executive rollup compiled automatically from 29 archived daily briefings.",
+  "days_covered": 29,
+  "date_range": "2026-12-01 to 2026-12-31",
+  "executive_headline": "December 2026 saw global retail rivals navigate deep post-Cyber Week discounting (avg promo intensity 3.76/5) while driving growth through quiet luxury aesthetics, high-spec winter outerwear, and localized APAC flagship expansions.",
+  "kpis": [
+    {
+      "label": "Avg. Promo Intensity",
+      "value": "3.76 / 5",
+      "sub": "Across 29 daily snapshots"
+    },
+    {
+      "label": "Avg. Social Velocity",
+      "value": "3.91 / 5",
+      "sub": "Campaign & creator tempo"
+    },
+    {
+      "label": "Avg. Community Sentiment",
+      "value": "3.82 / 5",
+      "sub": "Shopper & forum pulse"
+    },
+    {
+      "label": "Leading Growth Vector",
+      "value": "Asia-Pacific",
+      "sub": "Driven by record $1.53B APAC sales from UNIQLO and aggressive regional flagship expansions by Lacoste, Ralph Lauren, and Massimo Dutti."
+    }
+  ],
+  "top_themes": [
+    {
+      "category": "Pricing & Margin",
+      "title": "Discount Fatigue vs. Premium Natural Fiber Positioning",
+      "summary": "Aggressive 30% to 70% holiday markdowns by fast-fashion and mid-tier rivals created promotional fatigue among consumers. Brands maintaining strong gross margins focused on elevated natural fabrications, high-loft outerwear, and full-price quiet luxury edits."
+    },
+    {
+      "category": "Product & Sentiment",
+      "title": "Quiet Luxury, Soft Tailoring, and High-Loft Outerwear",
+      "summary": "Consumer preferences shifted decisively toward tactile wool/cashmere knits, relaxed suiting, and functional cold-weather down outerwear. Mainstream rigid denim saw demand cooling as shoppers prioritized versatile loungewear and elevated everyday luxury."
+    },
+    {
+      "category": "Regional Expansion",
+      "title": "Experiential APAC Flagships & Sub-Tier Growth",
+      "summary": "Global leaders accelerated physical retail expansion across Asian fashion hubs including Seoul and Shanghai alongside secondary market openings. Experiential flagship formats featuring localized cultural capsules and café concepts drove high engagement and brand heat."
+    },
+    {
+      "category": "Marketing & Audience",
+      "title": "Channel-First Content & Micro-Fulfillment Innovation",
+      "summary": "Competitors captured Gen Z and Millennial audiences through short-form scripted entertainment, local creator partnerships, and pop-culture capsules. Delivery speed also became a strategic holiday differentiator, highlighted by quick-commerce on-demand apparel partnerships."
+    }
+  ],
+  "brand_movers": {
+    "highest_momentum": [
+      {
+        "brand": "Ralph Lauren",
+        "reason": "Achieved gross margin expansion to 70.2% and strong revenue growth by leaning into quiet luxury aesthetics, full-price selling, and global experiential activations."
+      },
+      {
+        "brand": "UNIQLO",
+        "reason": "Hit a record $1.53B in South Korea sales while executing major US and APAC footprint expansions paired with viral designer fleece collaborations."
+      }
+    ],
+    "heaviest_discounting": [
+      {
+        "brand": "Banana Republic",
+        "reason": "Ran prolonged sitewide markdowns of 40% to 50% to clear winter inventory and counter underlying sales softness."
+      },
+      {
+        "brand": "American Eagle",
+        "reason": "Deployed deep 40% to 50% off sitewide promos to shore up underperforming core denim sales despite strong Aerie loungewear growth."
+      }
+    ],
+    "watch_risks": [
+      {
+        "brand": "American Eagle",
+        "reason": "Faces strategic headwinds as flagship core denim demand softens and consumer fatigue grows over erratic sizing and fabric quality."
+      },
+      {
+        "brand": "H&M",
+        "reason": "Balances aggressive global store restructuring (~170 planned closures) and heavy clearance discounting with scrutiny over garment durability."
+      }
+    ]
+  },
+  "giordano_executive_priorities": [
+    "Emphasize Premium Fabrications Over Deep Discounts: Position Giordano's core winter lineup around natural-fiber knits and structured outerwear as high-durability, timeless alternatives to fast-fashion synthetic markdowns.",
+    "Expand Smart-Casual Bundling in Core Asian Markets: Capitalize on consumer demand for soft tailoring and versatile office-to-weekend layers by introducing curated capsule bundles in high-traffic APAC retail locations.",
+    "Accelerate Quick-Commerce and Micro-Fulfillment Partnerships: Partner with regional express delivery platforms to capture last-minute, convenience-driven gift buyers during peak seasonal windows.",
+    "Pilot Localized Culture Capsules & Scripted Social Content: Elevate brand heat among younger demographics by introducing localized city-themed capsules and engaging audiences through short-form digital entertainment."
+  ]
+}

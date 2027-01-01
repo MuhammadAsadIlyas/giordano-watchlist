@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T21:40:38.303315+00:00",
+  "updated_at": "2027-01-01T21:47:15.842162+00:00",
   "latest_date": "2027-01-01",
-  "latest_month": "2026-11",
+  "latest_month": "2026-12",
   "daily": [
     {
       "date": "2027-01-01",
@@ -389,6 +389,14 @@
     }
   ],
   "monthly": [
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "status": "final",
+      "file": "data/monthly/2026-12.json",
+      "days_covered": 29,
+      "executive_headline": "December 2026 saw global retail rivals navigate deep post-Cyber Week discounting (avg promo intensity 3.76/5) while driving growth through quiet luxury aesthetics, high-spec winter outerwear, and localized APAC flagship expansions."
+    },
     {
       "month": "2026-11",
       "label": "November 2026",
