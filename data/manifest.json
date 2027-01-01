@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-31T21:18:41.194234+00:00",
-  "latest_date": "2026-12-31",
+  "updated_at": "2027-01-01T21:40:38.303315+00:00",
+  "latest_date": "2027-01-01",
   "latest_month": "2026-11",
   "daily": [
+    {
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "week_label": "Week of Dec 28 – Jan 03, 2027",
+      "file": "data/daily/2027-01-01.json",
+      "brands_count": 13,
+      "citations_count": 72,
+      "avg_promo": 4.0,
+      "avg_social": 3.92,
+      "avg_sentiment": 3.85,
+      "headline": "As global competitors launch aggressive post-holiday markdowns reaching up to 80% off, Giordano has a prime opportunity to capture quality-seeking shoppers by spotlighting premium natural fabrics and affordable quiet-luxury layering."
+    },
     {
       "date": "2026-12-31",
       "month": "2026-12",
